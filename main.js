@@ -1,5 +1,5 @@
 // ========================================
-// JAIBROS - CARBIDE CUTTERS DATA & LOGIC
+// MK TOOLING - CARBIDE CUTTERS DATA & LOGIC
 // ========================================
 
 const categories = [
@@ -840,6 +840,8 @@ function updateQuantity(productId, delta) {
     updateCartUI();
   }
 }
+window.updateQuantity = updateQuantity;
+window.removeFromCart = removeFromCart;
 
 function updateCartUI() {
   const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
