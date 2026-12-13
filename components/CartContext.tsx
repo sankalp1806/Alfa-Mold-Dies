@@ -20,7 +20,12 @@ interface CartContextType {
   cartSubtotal: number;
   isCartOpen: boolean;
   setIsCartOpen: (open: boolean) => void;
-  addToCart: (product: Product, variant: ProductVariant, quantity?: number) => void;
+  addToCart: (
+    product: Product,
+    variant: ProductVariant,
+    quantity?: number,
+    options?: { openDrawer?: boolean; showGlobalToast?: boolean }
+  ) => void;
   updateQuantity: (cartId: string, quantity: number) => void;
   removeFromCart: (cartId: string) => void;
   clearCart: () => void;
@@ -125,7 +130,12 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     }, 3500);
   };
 
-  const addToCart = (product: Product, variant: ProductVariant, quantity = 1) => {
+  const addToCart = (
+    product: Product,
+    variant: ProductVariant,
+    quantity = 1,
+    options: { openDrawer?: boolean; showGlobalToast?: boolean } = { openDrawer: true, showGlobalToast: true }
+  ) => {
     const lineId = `${product.id}-${variant.id}`;
     setCart((prev) => {
       const existing = prev.find((item) => item.id === lineId);
@@ -149,8 +159,13 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         ];
       }
     });
-    showToast(`Added "${product.title.slice(0, 30)}..." to your cart!`);
-    setIsCartOpen(true);
+    if (options.showGlobalToast !== false) {
+      showToast(`Added "${product.title.slice(0, 30)}..." to your cart!`);
+    }
+    if (options.openDrawer !== false) {
+      setSelectedProductForModal(null);
+      setIsCartOpen(true);
+    }
   };
 
   const updateQuantity = (cartId: string, quantity: number) => {
@@ -173,6 +188,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   const openChooseOptionsModal = (product: Product) => {
     setSelectedProductForModal(product);
+    setIsCartOpen(true);
   };
 
   const closeChooseOptionsModal = () => {

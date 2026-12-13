@@ -1,19 +1,27 @@
 import type { Metadata } from 'next';
+import { DM_Sans } from 'next/font/google';
 import './globals.css';
 import { CartProvider } from '@/components/CartContext';
 import { AuthProvider } from '@/components/AuthContext';
+import MotionProvider from '@/components/MotionProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import CartDrawer from '@/components/CartDrawer';
-import ChooseOptionsModal from '@/components/ChooseOptionsModal';
 import FloatingWidgets from '@/components/FloatingWidgets';
 import FilterSidebar from '@/components/FilterSidebar';
 import AuthModal from '@/components/AuthModal';
 
+const dmSans = DM_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-dm-sans',
+  display: 'swap',
+});
+
 export const metadata: Metadata = {
-  title: 'Carbide Cutters & Precision Tooling - MK Tooling | High-Speed Milling',
+  title: 'MK Tooling | Precision Solid Carbide CNC Cutters & Endmills',
   description:
-    'MK Tooling manufactures high-speed precision carbide cutters, endmills, ballnoses, plastic injection molds, and die-casting tooling in New Delhi, India. 18% GST invoice credit available. Order now.',
+    'MK Tooling manufactures and supplies high-precision Solid Carbide CNC Cutters, 55 HRC & 65 HRC Endmills, Ballnose Cutters, and 3-Flute Aluminum Cutters in Noida & New Delhi, India. 18% GST invoice credit available.',
   icons: {
     icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🔧</text></svg>",
   },
@@ -25,27 +33,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className="min-h-screen flex flex-col antialiased selection:bg-[#FBB03B] selection:text-neutral-900">
-        <AuthProvider>
-          <CartProvider>
-            {/* Header */}
-            <Header />
+    <html lang="en" className={dmSans.variable}>
+      <body className="min-h-screen flex flex-col antialiased bg-white text-[#2a2b2a] selection:bg-[#ffd20a] selection:text-black">
+        <MotionProvider>
+          <AuthProvider>
+            <CartProvider>
+              {/* Header */}
+              <Header />
 
-            {/* Main Content */}
-            <main className="flex-1">{children}</main>
+              {/* Main Content */}
+              <main className="flex-1 w-full min-w-0">{children}</main>
 
-            {/* Global Interactive Overlays, Drawers & Modals */}
-            <CartDrawer />
-            <ChooseOptionsModal />
-            <FilterSidebar isMobileDrawer={true} />
-            <AuthModal />
-            <FloatingWidgets />
+              {/* Global Interactive Overlays, Drawers & Modals */}
+              <CartDrawer />
+              <FilterSidebar isMobileDrawer={true} />
+              <AuthModal />
+              <FloatingWidgets />
 
-            {/* Footer */}
-            <Footer />
-          </CartProvider>
-        </AuthProvider>
+              {/* Footer */}
+              <Footer />
+            </CartProvider>
+          </AuthProvider>
+        </MotionProvider>
       </body>
     </html>
   );

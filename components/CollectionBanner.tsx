@@ -13,49 +13,46 @@ export default function CollectionBanner({ totalItems = 50 }: CollectionBannerPr
   const hasFilters = searchQuery || selectedCategory || selectedBrands.length > 0;
 
   return (
-    <div className="bg-[#FAF8F5] relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-5">
-        {/* Breadcrumb Row matching reference */}
-        <nav aria-label="Breadcrumb" className="mb-2">
-          <ol className="flex items-center text-[13px] text-neutral-600 font-normal">
+    <div className="bg-gradient-to-b from-white to-[#f5f5f7] border-b border-black/[0.06]">
+      <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-7">
+        <nav aria-label="Breadcrumb" className="mb-2.5">
+          <ol className="flex items-center text-sm text-[#6e6e73] font-normal">
             <li>
               <Link href="/" className="hover:text-black transition-colors">
                 Home
               </Link>
             </li>
             <li className="text-neutral-400 mx-2 select-none">›</li>
-            <li className="text-neutral-700 font-normal select-none" aria-current="page">
+            <li className="text-[#1d1d1f] font-medium select-none" aria-current="page">
               Carbide Cutters
             </li>
           </ol>
         </nav>
 
-        {/* Collection Heading: Carbide Cutters (50 Items) */}
         <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
-          <h1 className="text-2xl sm:text-[28px] font-bold text-[#1f2022] tracking-tight flex items-baseline gap-2.5">
+          <h1 className="font-heading text-[28px] sm:text-[36px] font-bold text-[#2a2b2a] flex items-baseline gap-3 leading-[1.25]">
             <span>Carbide Cutters</span>
-            <span className="text-sm sm:text-base font-normal text-neutral-500">
+            <span className="text-base sm:text-lg font-normal text-[#555555]">
               ({totalItems} Items)
             </span>
           </h1>
 
-          {/* Filter Reset if filter active */}
           {hasFilters && (
-            <div className="flex items-center gap-2 text-xs">
+            <div className="flex flex-wrap items-center gap-2 text-sm">
               {searchQuery && (
-                <span className="bg-white border border-neutral-300 px-2 py-0.5 rounded text-neutral-700">
+                <span className="bg-white border border-black/[0.1] px-3 py-1 rounded-full text-neutral-700">
                   Search: {searchQuery}
                 </span>
               )}
               {selectedCategory && (
-                <span className="bg-amber-100/70 border border-amber-300 px-2 py-0.5 rounded text-amber-900 font-medium">
+                <span className="bg-amber-100/80 border border-amber-300 px-3 py-1 rounded-full text-amber-900 font-medium">
                   {selectedCategory}
                 </span>
               )}
               <button
                 type="button"
                 onClick={resetFilters}
-                className="text-red-600 hover:underline font-semibold"
+                className="text-red-600 hover:underline font-semibold apple-press"
               >
                 Clear filter
               </button>
@@ -66,4 +63,3 @@ export default function CollectionBanner({ totalItems = 50 }: CollectionBannerPr
     </div>
   );
 }
-

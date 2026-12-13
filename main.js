@@ -1410,7 +1410,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initSearchAnimation();
   initShowMore();
   initNewsletter();
-  initPriceDropPrompt();
 
   // Cart Drawer triggers
   document.getElementById('cart-btn')?.addEventListener('click', openCartDrawer);
