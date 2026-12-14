@@ -1,7 +1,7 @@
 'use client';
 
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import { Product, ProductVariant } from '@/lib/jaibros-data';
+import { Product, ProductVariant } from '@/lib/catalog-data';
 
 export interface CartItem {
   id: string; // unique cart line id: productId + variantId
@@ -11,6 +11,17 @@ export interface CartItem {
   quantity: number;
   image: string;
   price: string;
+  numericPrice: number;
+}
+
+export interface CheckoutLineItem {
+  id: string;
+  productId: number;
+  title: string;
+  variantLabel: string;
+  sku: string;
+  quantity: number;
+  image: string;
   numericPrice: number;
 }
 
@@ -29,16 +40,20 @@ interface CartContextType {
   updateQuantity: (cartId: string, quantity: number) => void;
   removeFromCart: (cartId: string) => void;
   clearCart: () => void;
-  
+
   // Quick View / Choose options modal
   selectedProductForModal: Product | null;
   openChooseOptionsModal: (product: Product) => void;
   closeChooseOptionsModal: () => void;
 
-  // Wishlist
-  wishlist: number[]; // product ids
-  toggleWishlist: (productId: number) => void;
-  isInWishlist: (productId: number) => boolean;
+  // Express Checkout popup modal
+  isCheckoutOpen: boolean;
+  checkoutItems: CheckoutLineItem[];
+  checkoutSource: 'buy-now' | 'cart';
+  checkoutInitialCoupon: string | null;
+  openBuyNowCheckout: (product: Product, variant: ProductVariant, quantity?: number) => void;
+  openCartCheckout: (appliedCoupon?: string | null) => void;
+  closeCheckoutModal: () => void;
 
   // Toast notification
   toastMessage: string | null;
@@ -70,7 +85,10 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [selectedProductForModal, setSelectedProductForModal] = useState<Product | null>(null);
-  const [wishlist, setWishlist] = useState<number[]>([]);
+  const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
+  const [checkoutItems, setCheckoutItems] = useState<CheckoutLineItem[]>([]);
+  const [checkoutSource, setCheckoutSource] = useState<'buy-now' | 'cart'>('buy-now');
+  const [checkoutInitialCoupon, setCheckoutInitialCoupon] = useState<string | null>(null);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [isLoaded, setIsLoaded] = useState(false);
 
@@ -87,15 +105,9 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   // Load from localStorage only after initial client hydration to prevent SSR mismatch
   useEffect(() => {
     try {
-      const savedCart = localStorage.getItem('mktooling_cart') || localStorage.getItem('alfamold_cart') || localStorage.getItem('jaibros_cart');
+      const savedCart = localStorage.getItem('mktooling_cart') || localStorage.getItem('alfamold_cart');
       if (savedCart) {
         setCart(JSON.parse(savedCart));
-      }
-      const savedWishlist = localStorage.getItem('mktooling_wishlist') || localStorage.getItem('alfamold_wishlist') || localStorage.getItem('jaibros_wishlist');
-      if (savedWishlist) {
-        setWishlist(JSON.parse(savedWishlist));
-      } else {
-        setWishlist([1, 4]);
       }
     } catch {
       // ignore
@@ -113,15 +125,6 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       // ignore
     }
   }, [cart, isLoaded]);
-
-  useEffect(() => {
-    if (!isLoaded) return;
-    try {
-      localStorage.setItem('mktooling_wishlist', JSON.stringify(wishlist));
-    } catch {
-      // ignore
-    }
-  }, [wishlist, isLoaded]);
 
   const showToast = (message: string) => {
     setToastMessage(message);
@@ -195,19 +198,55 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     setSelectedProductForModal(null);
   };
 
-  const toggleWishlist = (productId: number) => {
-    setWishlist((prev) => {
-      if (prev.includes(productId)) {
-        showToast('Removed from your Wishlist');
-        return prev.filter((id) => id !== productId);
-      } else {
-        showToast('Added to your Wishlist!');
-        return [...prev, productId];
-      }
-    });
+  const formatCheckoutVariantLabel = (variantTitle: string, productTitle: string): string => {
+    if (variantTitle.includes(' - ')) {
+      return variantTitle.split(' - ').slice(1).join(' - ').trim();
+    }
+    if (variantTitle.trim().toLowerCase() === productTitle.trim().toLowerCase()) {
+      return 'Standard Size';
+    }
+    return variantTitle;
   };
 
-  const isInWishlist = (productId: number) => wishlist.includes(productId);
+  const openBuyNowCheckout = (product: Product, variant: ProductVariant, quantity = 1) => {
+    setCheckoutItems([
+      {
+        id: `${product.id}-${variant.id}`,
+        productId: product.id,
+        title: product.title,
+        variantLabel: formatCheckoutVariantLabel(variant.title, product.title),
+        sku: variant.sku || `MK-${product.id}`,
+        quantity,
+        image: product.image,
+        numericPrice: variant.numericPrice,
+      },
+    ]);
+    setCheckoutSource('buy-now');
+    setCheckoutInitialCoupon(null);
+    setIsCheckoutOpen(true);
+  };
+
+  const openCartCheckout = (appliedCoupon: string | null = null) => {
+    setCheckoutItems(
+      cart.map((item) => ({
+        id: item.id,
+        productId: item.productId,
+        title: item.title,
+        variantLabel: formatCheckoutVariantLabel(item.variant.title, item.title),
+        sku: item.variant.sku || `MK-${item.productId}`,
+        quantity: item.quantity,
+        image: item.image,
+        numericPrice: item.numericPrice,
+      }))
+    );
+    setCheckoutSource('cart');
+    setCheckoutInitialCoupon(appliedCoupon);
+    setIsCheckoutOpen(true);
+  };
+
+  const closeCheckoutModal = () => {
+    setIsCheckoutOpen(false);
+  };
 
   const toggleBrand = (brand: string) => {
     setSelectedBrands((prev) =>
@@ -251,9 +290,13 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         selectedProductForModal,
         openChooseOptionsModal,
         closeChooseOptionsModal,
-        wishlist,
-        toggleWishlist,
-        isInWishlist,
+        isCheckoutOpen,
+        checkoutItems,
+        checkoutSource,
+        checkoutInitialCoupon,
+        openBuyNowCheckout,
+        openCartCheckout,
+        closeCheckoutModal,
         toastMessage,
         showToast,
         searchQuery,

@@ -237,28 +237,6 @@ export const SPECIALTY_PEDESTALS: PedestalCard[] = [
   },
 ];
 
-export const CLIENTELE_BADGES = [
-  { name: 'CNC VMC Machine Shops', tag: 'High-Speed Milling' },
-  { name: 'Precision Engineering Units', tag: 'Noida & NCR' },
-  { name: 'Aerospace Component Makers', tag: '65 HRC Cutters' },
-  { name: 'Aluminum Machining Centers', tag: '3-Flute DLC' },
-  { name: 'Stainless Steel Job Shops', tag: 'DSM Coated' },
-  { name: 'Industrial Tool Rooms', tag: '55 HRC Endmills' },
-  { name: 'Batch Production Facilities', tag: 'Bulk Packs' },
-  { name: '5-Axis Contouring Workshops', tag: 'Ballnose Series' },
-];
-
-export const BRAND_PARTNER_LOGOS = [
-  { name: 'TABIKUT', sub: 'Solid Carbide Series' },
-  { name: 'MK TOOLING', sub: 'Noida · Est. 2010' },
-  { name: '55 HRC SERIES', sub: 'General Steel Milling' },
-  { name: '65 HRC NANO', sub: 'Hardened Steel Grade' },
-  { name: 'AlTiN / TiSiN', sub: 'PVD Arc Coating' },
-  { name: 'DLC RAINBOW', sub: 'Aluminum Spec' },
-  { name: 'DSM GOLD', sub: 'Titanium & SS Grade' },
-  { name: '18% GST ITC', sub: '09AARFA4712C1ZM' },
-];
-
 export const TESTIMONIALS = [
   {
     name: 'Dhaval Patel',
@@ -283,94 +261,5 @@ export const TESTIMONIALS = [
     quote:
       'Every flute geometry and shank tolerance is verified before dispatch, plus prompt 18% GST invoices for our workshop.',
     avatar: '',
-  },
-];
-
-export const CUTTER_SPOTLIGHT_REELS = [
-  {
-    title: '55 & 60 HRC Solid Carbide Endmills',
-    subtitle: '±0.005mm TIR Runout Verified',
-    videoImage: '/images/categories/endmill-55-hrc.jpg',
-    thumb: '/images/categories/endmill-60-hrc.jpg',
-    itemLabel: 'Shop 55–60 HRC Endmills',
-    categoryFilter: 'Endmill - 55 HRC',
-    href: '/carbide-cutters?category=endmill-55-hrc',
-  },
-  {
-    title: '55, 60 & 65 HRC Ballnose Cutters',
-    subtitle: '3D Contouring & Mirror Finishing',
-    videoImage: '/images/categories/ballnose-55-hrc.jpg',
-    thumb: '/images/categories/ballnose-4-flute-55hrc.jpg',
-    itemLabel: 'Shop Ballnose Series',
-    categoryFilter: 'Ballnose (55 HRC)',
-    href: '/carbide-cutters?category=ballnose-55-hrc',
-  },
-  {
-    title: '3-Flute DLC & DSM Specialty Cutters',
-    subtitle: 'Aluminum, Titanium & Stainless Steel',
-    videoImage: '/images/categories/endmill-3-flute-dlc.jpg',
-    thumb: '/images/categories/dsm-titanium-ss.png',
-    itemLabel: 'Shop DLC & DSM Series',
-    categoryFilter: 'Endmill (3 Flute) DLC',
-    href: '/carbide-cutters?category=endmill-3-flute-dlc',
-  },
-];
-
-export const DIRECTORY_GROUPS = [
-  {
-    title: 'Endmills (45–65 HRC):',
-    links: [
-      { label: 'Endmill - 55 HRC', category: 'Endmill - 55 HRC', href: '/carbide-cutters?category=endmill-55-hrc' },
-      { label: 'Endmill - 60 HRC', category: 'Endmill - 60 HRC', href: '/carbide-cutters?category=endmill-60-hrc' },
-      { label: 'Endmill (65 HRC)', category: 'Endmill (65 HRC)', href: '/carbide-cutters?category=endmill-65-hrc' },
-      { label: 'HRC63 (Nano Coated)', category: 'HRC63 (Nano Coated)', href: '/carbide-cutters?category=hrc63nano-coated' },
-      { label: '45 HRC Endmill & Ballnose', category: '45 HRC Endmill & Ballnose', href: '/carbide-cutters?category=45-hrc-cutters' },
-    ],
-  },
-  {
-    title: 'Ballnose Cutters:',
-    links: [
-      { label: 'Ballnose (55 HRC)', category: 'Ballnose (55 HRC)', href: '/carbide-cutters?category=ballnose-55-hrc' },
-      { label: 'Ballnose (60 HRC)', category: 'Ballnose (60 HRC)', href: '/carbide-cutters?category=ballnose-60-hrc' },
-      { label: 'Ballnose (65 HRC)', category: 'Ballnose (65 HRC)', href: '/carbide-cutters?category=ballnose-65-hrc' },
-      { label: 'Ballnose 4 Flute (55HRC)', category: 'Ballnose 4 Flute (55HRC)', href: '/carbide-cutters?category=ballnose-4-flute-55hrc' },
-      { label: 'Micro Endmill Ballnose', category: 'Micro Endmill Ballnose', href: '/carbide-cutters?category=micro-endmill-ballnose' },
-    ],
-  },
-  {
-    title: 'Aluminum & Non-Ferrous:',
-    links: [
-      { label: 'Endmill (3 Flute) DLC', category: 'Endmill (3 Flute) DLC', href: '/carbide-cutters?category=endmill-3-flute-dlc' },
-      { label: 'Single Flute Endmill', category: 'Single Flute Endmill', href: '/carbide-cutters?category=single-flute-endmill' },
-      { label: 'Uncoated End & Ball', category: 'Uncoated End & Ball', href: '/carbide-cutters?category=uncoated-end-ball' },
-      { label: 'Endmill 2 Flute', category: 'Endmill 2 Flute', href: '/carbide-cutters?category=endmill-2-flute' },
-    ],
-  },
-  {
-    title: 'Specialty Geometries:',
-    links: [
-      { label: 'Long Neck Cutters', category: 'Long Neck Cutters', href: '/carbide-cutters?category=long-neck-cutters' },
-      { label: 'Rougher Endmills', category: 'Rougher Endmills', href: '/carbide-cutters?category=rough-endmills' },
-      { label: 'Corner Radius Endmill', category: 'Corner Radius Endmill', href: '/carbide-cutters?category=corner-radius-endmill' },
-      { label: 'Non Standard Endmills', category: 'Non Standard Endmills', href: '/carbide-cutters?category=non-standard-endmills' },
-    ],
-  },
-  {
-    title: 'Precision Profile Tools:',
-    links: [
-      { label: 'Chamfer Cutter', category: 'Chamfer Cutter', href: '/carbide-cutters?category=chamfer-cutter' },
-      { label: 'DSM (Titanium/SS)', category: 'DSM (Titanium/SS)', href: '/carbide-cutters?category=dsm-titanium-ss' },
-      { label: 'Thread Mill', category: 'Thread Mill', href: '/carbide-cutters?category=thread-mill' },
-      { label: 'Carbide Burrs', category: 'Carbide Burrs', href: '/carbide-cutters?category=carbide-burrs' },
-      { label: 'D-Cut & Helical Cutters', category: 'D-Cut Carbide Cutters', href: '/carbide-cutters?category=d-cut' },
-    ],
-  },
-  {
-    title: 'Bulk & B2B Cutters:',
-    links: [
-      { label: 'Wholesale Bulk Cutters', href: '/wholesale-custom-jobwork' },
-      { label: 'Custom Form & Step Cutters', href: '/wholesale-custom-jobwork' },
-      { label: '18% GST Input Credit', href: '/gst-input-credit' },
-    ],
   },
 ];

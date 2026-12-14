@@ -28,16 +28,16 @@ export default function ValuePropositions() {
   ];
 
   return (
-    <section className="bg-white border-t border-neutral-200 py-10 sm:py-12">
+    <section className="bg-white border-t border-neutral-200 py-4 sm:py-6">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-7 sm:gap-10 text-center">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 text-center">
           {propositions.map((item) => {
             const Icon = item.icon;
             return (
-              <div key={item.title} className="flex flex-col items-center space-y-2.5 px-2">
-                <Icon className="w-7 h-7 sm:w-8 sm:h-8 text-[#2a2b2a] stroke-[1.6]" />
-                <h3 className="font-heading text-[16px] sm:text-[17px] font-bold text-[#2a2b2a]">{item.title}</h3>
-                <p className="text-[13.5px] sm:text-[14.5px] text-[#555555] leading-[1.55] max-w-[260px]">
+              <div key={item.title} className="flex flex-col items-center space-y-1 px-2">
+                <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-[#2a2b2a] stroke-[1.6]" />
+                <h3 className="font-heading text-[14.5px] sm:text-[15px] font-bold text-[#2a2b2a]">{item.title}</h3>
+                <p className="text-[12.5px] sm:text-[13px] text-[#555555] leading-[1.35] max-w-[270px]">
                   {item.desc}
                 </p>
               </div>

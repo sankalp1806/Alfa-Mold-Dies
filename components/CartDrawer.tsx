@@ -16,7 +16,7 @@ import {
   ReceiptText,
   CheckCircle2,
 } from 'lucide-react';
-import { PRODUCTS, Product, ProductVariant } from '@/lib/jaibros-data';
+import { PRODUCTS, Product, ProductVariant } from '@/lib/catalog-data';
 import { SPRING_DEFAULT, SPRING_SNAPPY, projectVelocity } from '@/lib/apple-motion';
 import { useCart } from './CartContext';
 import { useAuth } from './AuthContext';
@@ -182,6 +182,9 @@ export default function CartDrawer() {
     openChooseOptionsModal,
     selectedProductForModal,
     closeChooseOptionsModal,
+    openBuyNowCheckout,
+    openCartCheckout,
+    isCheckoutOpen,
   } = useCart();
 
   // In-drawer Choose Options state
@@ -239,19 +242,21 @@ export default function CartDrawer() {
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') closeDrawerCompletely();
+      if (e.key === 'Escape' && !isCheckoutOpen) closeDrawerCompletely();
     };
     if (isCartOpen) {
       document.body.style.overflow = 'hidden';
       window.addEventListener('keydown', handleKeyDown);
-    } else {
+    } else if (!isCheckoutOpen) {
       document.body.style.overflow = '';
     }
     return () => {
-      document.body.style.overflow = '';
+      if (!isCheckoutOpen) {
+        document.body.style.overflow = '';
+      }
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [isCartOpen]);
+  }, [isCartOpen, isCheckoutOpen]);
 
   const handleApplyCoupon = (e: React.FormEvent) => {
     e.preventDefault();
@@ -283,6 +288,11 @@ export default function CartDrawer() {
 
   const handleDrawerBuyNow = () => {
     if (!selectedProductForModal || !selectedVariant) return;
+    openBuyNowCheckout(selectedProductForModal, selectedVariant, optionQty);
+  };
+
+  const handleDrawerWhatsAppOrder = () => {
+    if (!selectedProductForModal || !selectedVariant) return;
     requireAuthForAction(() => {
       addToCart(selectedProductForModal, selectedVariant, optionQty, {
         openDrawer: false,
@@ -305,26 +315,7 @@ export default function CartDrawer() {
   };
 
   const handleProceedCheckout = () => {
-    requireAuthForAction(() => {
-      const customerInfo = user
-        ? `\nCustomer: ${user.name} (${user.phone})${user.companyName ? `\nCompany: ${user.companyName}` : ''}${user.gstin ? `\nGSTIN: ${user.gstin}` : ''}`
-        : '';
-      const message = encodeURIComponent(
-        `Hello MK Tooling, I want to place an order for:\n` +
-          cart
-            .map(
-              (c) =>
-                `- ${c.title} (${formatVariantLabel(c.variant.title, c.title)}) x ${c.quantity} = ₹${
-                  c.numericPrice * c.quantity
-                }`
-            )
-            .join('\n') +
-          (appliedCoupon ? `\nCoupon Discount (${appliedCoupon}): -₹${couponDiscount}` : '') +
-          `\nGrand Total: ₹${grandTotal}` +
-          customerInfo
-      );
-      window.open(`https://wa.me/919654592803?text=${message}`, '_blank');
-    });
+    openCartCheckout(appliedCoupon);
   };
 
   const activeOptionPrice = selectedVariant?.numericPrice || selectedProductForModal?.numericPrice || 0;
@@ -642,7 +633,7 @@ export default function CartDrawer() {
                       <button
                         type="button"
                         disabled={!selectedVariant}
-                        onClick={handleDrawerBuyNow}
+                        onClick={handleDrawerWhatsAppOrder}
                         className="w-[56px] bg-[#0f5132] hover:bg-[#0b3d26] text-white flex items-center justify-center transition-colors cursor-pointer disabled:cursor-not-allowed"
                         aria-label="Order via WhatsApp"
                         title="Order via WhatsApp"

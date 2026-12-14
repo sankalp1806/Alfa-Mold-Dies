@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ChevronDown, ChevronUp, X, RotateCcw, Filter } from 'lucide-react';
-import { PRODUCTS, SUB_COLLECTIONS } from '@/lib/jaibros-data';
+import { PRODUCTS, SUB_COLLECTIONS } from '@/lib/catalog-data';
 import { SPRING_DEFAULT, SPRING_SNAPPY, projectVelocity } from '@/lib/apple-motion';
 import { useCart } from './CartContext';
 

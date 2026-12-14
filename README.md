@@ -1,12 +1,12 @@
 # Carbide Cutters - High-Speed Precision Milling
 
-A pixel-perfect, responsive e-commerce web application replica of the [Jaibros Carbide Cutters](https://www.jaibros.com/collections/carbide-cutters) collection page.
+A responsive e-commerce web application for the **MK Tooling** Carbide Cutters & Precision CNC Milling catalog.
 
 ## Features
 
 - **Visual Fidelity**:
   - Exact promotional announcement bar with discount banner.
-  - Custom vector SVG rendition of the official **JAIBROS** logo with embedded gear design.
+  - Custom vector SVG rendition of the **MK TOOLING** geometric hex logo.
   - Studio 3D pedestal category slider with authentic metallic endmills and ballnose cutters.
   - Custom double-line rounded photo frames matching industrial tool photography.
   - Comprehensive trust badges section (GST Input Credit, 7-Day Return, Lowest Prices, Highest Quality).
@@ -26,17 +26,16 @@ A pixel-perfect, responsive e-commerce web application replica of the [Jaibros C
 
 ## Tech Stack
 
-- **HTML5**: Semantic markup, embedded SVG icons, accessible dialogs.
-- **Vanilla CSS3**: Design system variables, grid & flexbox layouts, animations.
-- **Vanilla JavaScript**: State management for cart, filtering, search, and UI interactions.
+- **Next.js (App Router)** & **React**: Dynamic product catalog, category filtering, search, cart drawer, and checkout flows.
+- **TypeScript**: Strongly typed product catalog (`lib/catalog-data.ts`) and company/category metadata (`lib/mk-tooling-data.ts`).
+- **Tailwind CSS v4**: Theme tokens and responsive styling in `app/globals.css`.
 
 ## Getting Started
 
-Open `index.html` directly in any modern browser, or run a local static server:
+Run the development server:
 
 ```bash
-# Python 3
-python3 -m http.server 8080
+npm run dev
 ```
 
-Then visit `http://localhost:8080` in your browser.
+Then visit `http://localhost:3000` in your browser.

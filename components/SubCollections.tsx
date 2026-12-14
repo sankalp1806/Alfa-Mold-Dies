@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
 import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Layers, ShieldCheck, Wrench } from 'lucide-react';
-import { SUB_COLLECTIONS } from '@/lib/jaibros-data';
+import { SUB_COLLECTIONS } from '@/lib/catalog-data';
 import { SPRING_SNAPPY } from '@/lib/apple-motion';
 import { useCart } from './CartContext';
 

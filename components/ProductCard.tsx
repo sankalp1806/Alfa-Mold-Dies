@@ -4,8 +4,8 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'motion/react';
-import { Heart, Plus } from 'lucide-react';
-import { Product } from '@/lib/jaibros-data';
+import { Plus } from 'lucide-react';
+import { Product } from '@/lib/catalog-data';
 import { SPRING_SNAPPY } from '@/lib/apple-motion';
 import { useCart } from './CartContext';
 
@@ -15,8 +15,7 @@ interface ProductCardProps {
 }
 
 export default function ProductCard({ product, viewMode = 'grid' }: ProductCardProps) {
-  const { toggleWishlist, isInWishlist, openChooseOptionsModal } = useCart();
-  const wishlisted = isInWishlist(product.id);
+  const { openChooseOptionsModal } = useCart();
 
   if (viewMode === 'list') {
     return (
@@ -34,25 +33,6 @@ export default function ProductCard({ product, viewMode = 'grid' }: ProductCardP
             unoptimized
           />
 
-          <motion.button
-            type="button"
-            whileTap={{ scale: 0.84 }}
-            transition={SPRING_SNAPPY}
-            onClick={(e) => {
-              e.preventDefault();
-              e.stopPropagation();
-              toggleWishlist(product.id);
-            }}
-            className="absolute top-3 right-3 z-10 p-2 rounded-full bg-white/85 backdrop-blur-md shadow-2xs"
-            aria-label="Wishlist"
-          >
-            <Heart
-              className={`w-[18px] h-[18px] ${
-                wishlisted ? 'text-[#FBB03B] fill-[#FBB03B]' : 'text-[#FBB03B] fill-none stroke-[2.2]'
-              }`}
-            />
-          </motion.button>
-
           <div className="absolute bottom-3 left-3 z-10 flex items-center gap-1 text-[13px] font-semibold text-neutral-800 bg-white/85 backdrop-blur-md px-2.5 py-0.5 rounded-full">
             <span className="text-[#FBB03B] text-sm leading-none">★</span>
             <span>{product.rating}</span>
@@ -62,7 +42,7 @@ export default function ProductCard({ product, viewMode = 'grid' }: ProductCardP
         </Link>
 
         <div className="flex-1 w-full space-y-2.5">
-          <p className="jb-card-vendor">
+          <p className="mk-card-vendor">
             {product.vendor || 'Tabikut | HMRPL'}
           </p>
           <Link href={product.url} className="block">
@@ -88,7 +68,7 @@ export default function ProductCard({ product, viewMode = 'grid' }: ProductCardP
             )}
           </div>
           <div className="pt-2.5 flex items-center justify-between gap-3">
-            <span className="jb-card-price font-medium">
+            <span className="mk-card-price font-medium">
               {product.price}
             </span>
             <motion.button
@@ -126,28 +106,6 @@ export default function ProductCard({ product, viewMode = 'grid' }: ProductCardP
           />
         </Link>
 
-        {/* Wishlist Heart */}
-        <motion.button
-          type="button"
-          whileTap={{ scale: 0.84 }}
-          transition={SPRING_SNAPPY}
-          onClick={(e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            toggleWishlist(product.id);
-          }}
-          className="absolute top-2.5 right-2.5 z-10 p-2 rounded-full bg-white/85 backdrop-blur-md shadow-2xs cursor-pointer"
-          aria-label="Save to Wishlist"
-        >
-          <Heart
-            className={`w-[18px] h-[18px] ${
-              wishlisted
-                ? 'text-[#FBB03B] fill-[#FBB03B]'
-                : 'text-[#FBB03B] fill-none stroke-[2.2]'
-            }`}
-          />
-        </motion.button>
-
         {/* Quick Options Pill */}
         <motion.button
           type="button"
@@ -177,13 +135,13 @@ export default function ProductCard({ product, viewMode = 'grid' }: ProductCardP
       {/* 2. Text Content */}
       <div className="pt-3.5 px-1 pb-1 flex-1 flex flex-col justify-between">
         <div>
-          <p className="jb-card-vendor mb-1">
+          <p className="mk-card-vendor mb-1">
             {product.vendor || 'Tabikut | HMRPL'}
           </p>
 
           <Link href={product.url} className="block group/title">
             <h2
-              className="jb-card-title group-hover/title:text-[#FF580D] transition-colors line-clamp-2 cursor-pointer min-h-[2.7rem]"
+              className="mk-card-title group-hover/title:text-[#FF580D] transition-colors line-clamp-2 cursor-pointer min-h-[2.7rem]"
               title={product.title}
             >
               {product.title}
@@ -205,7 +163,7 @@ export default function ProductCard({ product, viewMode = 'grid' }: ProductCardP
         </div>
 
         <div className="pt-2.5 flex items-baseline justify-between">
-          <strong className="jb-card-price font-normal">
+          <strong className="mk-card-price font-normal">
             {product.price}
           </strong>
           <span className="text-xs font-normal text-[#555555]">

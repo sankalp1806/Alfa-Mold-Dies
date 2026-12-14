@@ -7,6 +7,7 @@ import MotionProvider from '@/components/MotionProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import CartDrawer from '@/components/CartDrawer';
+import CheckoutModal from '@/components/CheckoutModal';
 import FloatingWidgets from '@/components/FloatingWidgets';
 import FilterSidebar from '@/components/FilterSidebar';
 import AuthModal from '@/components/AuthModal';
@@ -46,6 +47,7 @@ export default function RootLayout({
 
               {/* Global Interactive Overlays, Drawers & Modals */}
               <CartDrawer />
+              <CheckoutModal />
               <FilterSidebar isMobileDrawer={true} />
               <AuthModal />
               <FloatingWidgets />

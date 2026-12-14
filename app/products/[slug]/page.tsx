@@ -14,7 +14,6 @@ import {
 } from 'motion/react';
 import {
   ChevronRight,
-  Heart,
   Star,
   ShoppingBag,
   Zap,
@@ -23,10 +22,9 @@ import {
   Wrench,
   Layers,
 } from 'lucide-react';
-import { PRODUCTS, SUB_COLLECTIONS, Product, ProductVariant } from '@/lib/jaibros-data';
+import { PRODUCTS, SUB_COLLECTIONS, Product, ProductVariant } from '@/lib/catalog-data';
 import { SPRING_DEFAULT, SPRING_SNAPPY } from '@/lib/apple-motion';
 import { useCart } from '@/components/CartContext';
-import { useAuth } from '@/components/AuthContext';
 import ProductCard from '@/components/ProductCard';
 
 function buildConciseMachiningNote(product: Product): string {
@@ -113,8 +111,7 @@ export default function ProductDetailPage() {
   const shouldReduceMotion = useReducedMotion();
   const productBlockRef = useRef<HTMLDivElement>(null);
 
-  const { addToCart, toggleWishlist, isInWishlist, setSelectedCategory } = useCart();
-  const { user, requireAuthForAction } = useAuth();
+  const { addToCart, setSelectedCategory, openBuyNowCheckout } = useCart();
 
   const product: Product | undefined = useMemo(() => {
     if (!slug) return PRODUCTS[0];
@@ -204,7 +201,6 @@ export default function ProductDetailPage() {
     return notFound();
   }
 
-  const wishlisted = isInWishlist(product.id);
   const activeImage = galleryImages[activeImageIdx] || product.image;
 
   const handleAddToCart = () => {
@@ -212,22 +208,7 @@ export default function ProductDetailPage() {
   };
 
   const handleBuyNow = () => {
-    requireAuthForAction(() => {
-      addToCart(product, selectedVariant, quantity);
-      const customerInfo = user
-        ? `\nCustomer: ${user.name} (${user.phone})${user.companyName ? `\nCompany: ${user.companyName}` : ''}${user.gstin ? `\nGSTIN: ${user.gstin}` : ''}`
-        : '';
-      const message = encodeURIComponent(
-        `Hello MK Tooling, I want to purchase:\n` +
-          `- ${product.title}\n` +
-          `- Variant: ${selectedVariant.title}\n` +
-          `- Quantity: ${quantity}\n` +
-          `- Total Price: ₹${(selectedVariant.numericPrice * quantity).toLocaleString('en-IN')}\n` +
-          `- SKU: ${selectedVariant.sku}` +
-          customerInfo
-      );
-      window.open(`https://wa.me/919654592803?text=${message}`, '_blank');
-    });
+    openBuyNowCheckout(product, selectedVariant, quantity);
   };
 
   const handleWhatsAppInquiry = () => {
@@ -310,19 +291,6 @@ export default function ProductDetailPage() {
                     className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(255,210,10,0.22),transparent_68%)]"
                   />
                 )}
-
-                <button
-                  type="button"
-                  onClick={() => toggleWishlist(product.id)}
-                  className={`apple-press absolute top-4 right-4 z-10 w-11 h-11 rounded-full flex items-center justify-center transition-all shadow-sm ${
-                    wishlisted
-                      ? 'bg-red-50 text-red-600'
-                      : 'bg-white/95 text-neutral-500 hover:text-red-500 hover:bg-white'
-                  }`}
-                  aria-label="Wishlist"
-                >
-                  <Heart className={`w-5 h-5 ${wishlisted ? 'fill-red-600 text-red-600' : ''}`} />
-                </button>
 
                 <div className="absolute top-4 left-4 bg-emerald-50 text-emerald-700 border border-emerald-200 px-3.5 py-1.5 rounded-full text-xs sm:text-[13px] font-semibold flex items-center gap-2 z-10">
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />

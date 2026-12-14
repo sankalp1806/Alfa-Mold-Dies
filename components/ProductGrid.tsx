@@ -3,7 +3,7 @@
 import React, { useState, useMemo } from 'react';
 import { motion } from 'motion/react';
 import { SlidersHorizontal, Grid, List, ChevronLeft, ChevronRight, PackageX } from 'lucide-react';
-import { PRODUCTS } from '@/lib/jaibros-data';
+import { PRODUCTS } from '@/lib/catalog-data';
 import { SPRING_SNAPPY } from '@/lib/apple-motion';
 import { useCart } from './CartContext';
 import ProductCard from './ProductCard';

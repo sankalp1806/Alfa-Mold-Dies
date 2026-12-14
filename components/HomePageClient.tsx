@@ -16,9 +16,8 @@ import {
   Tag,
   Zap,
   Award,
-  PlayCircle,
 } from 'lucide-react';
-import { PRODUCTS, Product } from '@/lib/jaibros-data';
+import { PRODUCTS } from '@/lib/catalog-data';
 import {
   MK_COMPANY,
   CIRCULAR_CATEGORIES,
@@ -26,16 +25,11 @@ import {
   BALLNOSE_PEDESTALS,
   HARDENED_PEDESTALS,
   SPECIALTY_PEDESTALS,
-  CLIENTELE_BADGES,
-  BRAND_PARTNER_LOGOS,
   TESTIMONIALS,
-  CUTTER_SPOTLIGHT_REELS,
-  DIRECTORY_GROUPS,
 } from '@/lib/mk-tooling-data';
 import { SPRING_DEFAULT, projectVelocity } from '@/lib/apple-motion';
 import { useCart } from './CartContext';
 import HomeSectionSlider from './HomeSectionSlider';
-import ProductCard from './ProductCard';
 import ValuePropositions from './ValuePropositions';
 
 interface SlideItem {
@@ -155,7 +149,6 @@ export default function HomePageClient() {
   const [activeSlide, setActiveSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
-  const [recentlyViewed, setRecentlyViewed] = useState<Product[]>([]);
 
   useEffect(() => {
     if (isPaused) return;
@@ -167,10 +160,6 @@ export default function HomePageClient() {
     }, 6000);
     return () => clearInterval(timer);
   }, [isPaused]);
-
-  useEffect(() => {
-    setRecentlyViewed(PRODUCTS.slice(0, 5));
-  }, []);
 
   const endmills55 = useMemo(
     () =>
@@ -591,93 +580,8 @@ export default function HomePageClient() {
         products={specialtyCutters}
       />
 
-      {/* 10. CARBIDE CUTTER SERIES SPOTLIGHT CARDS */}
-      <section className="bg-white py-10 sm:py-12">
-        <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
-            {CUTTER_SPOTLIGHT_REELS.map((reel) => (
-              <button
-                key={reel.title}
-                type="button"
-                onClick={() => {
-                  setSelectedCategory(reel.categoryFilter);
-                  router.push(reel.href);
-                }}
-                className="group relative aspect-[4/5] sm:aspect-[9/11] rounded-xl overflow-hidden bg-neutral-900 shadow-md apple-press text-left cursor-pointer"
-              >
-                <Image
-                  src={reel.videoImage}
-                  alt={reel.title}
-                  fill
-                  className="object-cover opacity-80 group-hover:scale-105 transition-transform duration-500"
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                  unoptimized
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
-
-                <div className="absolute top-4 left-4 right-4 flex items-center justify-between text-white">
-                  <span className="text-xs font-bold bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full">
-                    {reel.subtitle}
-                  </span>
-                  <PlayCircle className="w-8 h-8 text-white/90 group-hover:text-[#ffd20a] transition-colors" />
-                </div>
-
-                <div className="absolute bottom-4 left-4 right-4 flex items-center gap-3.5">
-                  <div className="relative w-16 h-16 rounded-lg bg-white p-1.5 shrink-0 shadow-md overflow-hidden">
-                    <Image
-                      src={reel.thumb}
-                      alt={reel.itemLabel}
-                      fill
-                      className="object-contain"
-                      sizes="64px"
-                      unoptimized
-                    />
-                  </div>
-                  <div className="min-w-0 text-white">
-                    <p className="text-base font-bold leading-snug line-clamp-2">{reel.title}</p>
-                    <p className="text-xs text-[#ffd20a] font-semibold mt-0.5 truncate">
-                      {reel.itemLabel} →
-                    </p>
-                  </div>
-                </div>
-              </button>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 11. OUR CLIENTELE */}
-      <section className="bg-white py-10 border-t border-neutral-100 overflow-hidden">
-        <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 mb-6">
-          <h2 className="font-heading text-[22px] sm:text-[28px] font-bold text-[#2a2b2a] leading-[1.3]">
-            Our Clientele
-          </h2>
-        </div>
-
-        <div className="relative scroll-edge-mask overflow-hidden">
-          <div className="animate-marquee gap-6 px-4">
-            {[...CLIENTELE_BADGES, ...CLIENTELE_BADGES].map((client, idx) => (
-              <div
-                key={`${client.name}-${idx}`}
-                className="shrink-0 flex items-center gap-3.5 bg-[#f4f4f4] border border-neutral-200/80 px-6 py-3.5 rounded-lg"
-              >
-                <span className="w-3 h-3 rounded-full bg-[#ffd20a] border border-neutral-900 shrink-0" />
-                <div>
-                  <p className="text-[13.5px] font-extrabold text-[#2a2b2a] whitespace-nowrap">
-                    {client.name}
-                  </p>
-                  <p className="text-[11px] font-semibold text-neutral-500 uppercase">
-                    {client.tag}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 12. CUSTOMER TESTIMONIALS */}
-      <section className="bg-white py-10 sm:py-12">
+      {/* 10. CUSTOMER TESTIMONIALS */}
+      <section className="bg-white py-10 sm:py-12 border-t border-neutral-100">
         <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
             {TESTIMONIALS.map((t) => (
@@ -738,26 +642,7 @@ export default function HomePageClient() {
         </div>
       </section>
 
-      {/* 13. CARBIDE CUTTER SERIES & GRADES MARQUEE */}
-      <section className="bg-white py-9 border-t border-neutral-100 overflow-hidden">
-        <div className="relative scroll-edge-mask overflow-hidden">
-          <div className="animate-marquee gap-8 px-4 items-center">
-            {[...BRAND_PARTNER_LOGOS, ...BRAND_PARTNER_LOGOS].map((b, idx) => (
-              <div
-                key={`${b.name}-${idx}`}
-                className="shrink-0 px-6 py-3 border border-neutral-200 rounded-lg bg-[#fafafa] text-center min-w-[160px]"
-              >
-                <span className="block text-base font-black tracking-tight text-[#2a2b2a]">
-                  {b.name}
-                </span>
-                <span className="block text-[11px] font-semibold text-neutral-500">{b.sub}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 14. FREQUENTLY ASKED QUESTIONS */}
+      {/* 11. FREQUENTLY ASKED QUESTIONS */}
       <section className="bg-[#f4f4f4] py-14 sm:py-18">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-[24px] sm:text-[32px] font-bold text-[#2a2b2a] text-center mb-9 leading-[1.3]">
@@ -805,61 +690,7 @@ export default function HomePageClient() {
         </div>
       </section>
 
-      {/* 15. RECENTLY VIEWED CARBIDE CUTTERS */}
-      {recentlyViewed.length > 0 && (
-        <section className="bg-white py-12 border-b border-neutral-100">
-          <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="font-heading text-[22px] sm:text-[26px] font-bold text-[#2a2b2a] mb-6">
-              Recently Viewed Carbide Cutters
-            </h2>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5">
-              {recentlyViewed.map((p) => (
-                <ProductCard key={p.id} product={p} viewMode="grid" />
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 16. CARBIDE CUTTER CATEGORY DIRECTORY */}
-      <section className="bg-white py-12 sm:py-14 border-t border-neutral-200">
-        <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="font-heading text-[22px] sm:text-[28px] font-bold text-[#2a2b2a] mb-7 leading-[1.3]">
-            MK Tooling &ndash; A Trusted Online Place for Buying Solid Carbide Cutters
-          </h2>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 text-[13.5px]">
-            {DIRECTORY_GROUPS.map((group) => (
-              <div key={group.title} className="space-y-2.5">
-                <span className="inline-block bg-[#f4f4f4] border border-neutral-200 px-3.5 py-1.5 rounded-[5px] font-bold text-[#2a2b2a]">
-                  {group.title}
-                </span>
-                <div className="text-neutral-600 leading-relaxed">
-                  {group.links.map((l, i) => (
-                    <React.Fragment key={l.label}>
-                      {i > 0 && <span className="mx-1.5 text-neutral-300">|</span>}
-                      <button
-                        type="button"
-                        onClick={() => {
-                          if ('category' in l && l.category) {
-                            setSelectedCategory(l.category);
-                          }
-                          router.push(l.href);
-                        }}
-                        className="hover:text-[#ff580d] hover:underline cursor-pointer text-left"
-                      >
-                        {l.label}
-                      </button>
-                    </React.Fragment>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 17. VALUE PROPOSITIONS */}
+      {/* 12. VALUE PROPOSITIONS */}
       <ValuePropositions />
     </div>
   );

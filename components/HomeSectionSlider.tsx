@@ -4,8 +4,8 @@ import React, { useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ChevronLeft, ChevronRight, Heart } from 'lucide-react';
-import { Product } from '@/lib/jaibros-data';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { Product } from '@/lib/catalog-data';
 import { PedestalCard } from '@/lib/mk-tooling-data';
 import { useCart } from './CartContext';
 
@@ -27,7 +27,7 @@ export default function HomeSectionSlider({
   const router = useRouter();
   const trackRef = useRef<HTMLDivElement>(null);
   const [scrollProgress, setScrollProgress] = useState(0);
-  const { setSelectedCategory, toggleWishlist, isInWishlist } = useCart();
+  const { setSelectedCategory } = useCart();
 
   const handleViewAll = () => {
     setSelectedCategory(viewAllCategory);
@@ -106,7 +106,7 @@ export default function HomeSectionSlider({
           <button
             type="button"
             onClick={() => scrollByAmount('left')}
-            className="hidden md:flex jb-slider-btn items-center justify-center absolute -left-3.5 top-[38%] z-10 opacity-0 group-hover/slider:opacity-100 shadow-lg cursor-pointer"
+            className="hidden md:flex mk-slider-btn items-center justify-center absolute -left-3.5 top-[38%] z-10 opacity-0 group-hover/slider:opacity-100 shadow-lg cursor-pointer"
             aria-label={`Previous ${title}`}
           >
             <ChevronLeft className="w-6 h-6" />
@@ -118,7 +118,6 @@ export default function HomeSectionSlider({
             className="flex gap-4 sm:gap-5 overflow-x-auto scrollbar-none scroll-smooth pb-4 snap-x snap-mandatory"
           >
             {products.map((product, idx) => {
-              const wishlisted = isInWishlist(product.id);
               const isNew = idx === 3;
               return (
                 <div
@@ -151,21 +150,6 @@ export default function HomeSectionSlider({
                       </span>
                     ) : null}
 
-                    <button
-                      type="button"
-                      onClick={() => toggleWishlist(product.id)}
-                      className="absolute top-2.5 right-2.5 z-10 p-1.5 rounded-full bg-white/85 hover:bg-white transition-colors apple-press cursor-pointer"
-                      aria-label="Save to Wishlist"
-                    >
-                      <Heart
-                        className={`w-[18px] h-[18px] ${
-                          wishlisted
-                            ? 'text-[#ffd20a] fill-[#ffd20a]'
-                            : 'text-[#FBB03B] fill-none stroke-[2]'
-                        }`}
-                      />
-                    </button>
-
                     <div className="absolute bottom-2.5 left-2.5 z-10 flex items-center gap-1 text-xs font-semibold text-neutral-800 bg-white/85 px-2 py-0.5 rounded">
                       <span className="text-[#ffd20a] leading-none">★</span>
                       <span>{product.rating}</span>
@@ -176,16 +160,16 @@ export default function HomeSectionSlider({
 
                   <div className="pt-3 space-y-1 flex-1 flex flex-col justify-between">
                     <div>
-                      <p className="jb-card-vendor truncate">
+                      <p className="mk-card-vendor truncate">
                         {product.vendor || 'Tabikut | MK Tooling'}
                       </p>
                       <Link href={product.url} className="block">
-                        <h3 className="jb-card-title group-hover:text-[#ff580d] transition-colors line-clamp-2 mt-0.5">
+                        <h3 className="mk-card-title group-hover:text-[#ff580d] transition-colors line-clamp-2 mt-0.5">
                           {product.title}
                         </h3>
                       </Link>
                     </div>
-                    <strong className="jb-card-price block pt-1.5 font-normal">
+                    <strong className="mk-card-price block pt-1.5 font-normal">
                       {product.price}
                     </strong>
                   </div>
@@ -197,7 +181,7 @@ export default function HomeSectionSlider({
           <button
             type="button"
             onClick={() => scrollByAmount('right')}
-            className="hidden md:flex jb-slider-btn items-center justify-center absolute -right-3.5 top-[38%] z-10 opacity-0 group-hover/slider:opacity-100 shadow-lg cursor-pointer"
+            className="hidden md:flex mk-slider-btn items-center justify-center absolute -right-3.5 top-[38%] z-10 opacity-0 group-hover/slider:opacity-100 shadow-lg cursor-pointer"
             aria-label={`Next ${title}`}
           >
             <ChevronRight className="w-6 h-6" />

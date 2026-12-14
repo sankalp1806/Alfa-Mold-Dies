@@ -5,8 +5,7 @@ import SubCollections from '@/components/SubCollections';
 import FilterSidebar from '@/components/FilterSidebar';
 import ProductGrid from '@/components/ProductGrid';
 import ValuePropositions from '@/components/ValuePropositions';
-import CollectionDescription from '@/components/CollectionDescription';
-import { PRODUCTS } from '@/lib/jaibros-data';
+import { PRODUCTS } from '@/lib/catalog-data';
 
 export const metadata: Metadata = {
   title: 'Carbide Cutters & Endmills Catalog - MK Tooling | High-Speed CNC Milling',
@@ -34,9 +33,8 @@ export default function CarbideCuttersPage() {
         </div>
       </div>
 
-      {/* 4. Value Propositions & Engineering Guide */}
+      {/* 4. Value Propositions */}
       <ValuePropositions />
-      <CollectionDescription />
     </div>
   );
 }

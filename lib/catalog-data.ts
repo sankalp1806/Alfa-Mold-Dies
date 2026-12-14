@@ -461,7 +461,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 50/75/100/150 MM - 50 LONG PACK OF 2",
         "price": "₹ 1,145.00",
         "numericPrice": 1145,
-        "sku": "JBRS0499",
+        "sku": "MKTL0499",
         "available": true
       },
       {
@@ -469,7 +469,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 50/75/100/150 MM - 75 LONG",
         "price": "₹ 816.00",
         "numericPrice": 816,
-        "sku": "JBRS0500",
+        "sku": "MKTL0500",
         "available": false
       },
       {
@@ -477,7 +477,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 50/75/100/150 MM - 100 LONG",
         "price": "₹ 1,138.00",
         "numericPrice": 1138,
-        "sku": "JBRS0501",
+        "sku": "MKTL0501",
         "available": false
       },
       {
@@ -485,7 +485,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 50/75/100/150 MM - 150 LONG",
         "price": "₹ 1,663.00",
         "numericPrice": 1663,
-        "sku": "JBRS0502",
+        "sku": "MKTL0502",
         "available": false
       }
     ]
@@ -579,7 +579,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 60/75/100/150/200 MM - 60 LONG",
         "price": "₹ 1,170.00",
         "numericPrice": 1170,
-        "sku": "JBRS0503",
+        "sku": "MKTL0503",
         "available": true
       },
       {
@@ -587,7 +587,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 60/75/100/150/200 MM - Extra Flute length 24 mm total 60 mm long",
         "price": "₹ 1,678.00",
         "numericPrice": 1678,
-        "sku": "JBRS3234",
+        "sku": "MKTL3234",
         "available": false
       },
       {
@@ -595,7 +595,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 60/75/100/150/200 MM - 75 LONG",
         "price": "₹ 2,124.00",
         "numericPrice": 2124,
-        "sku": "JBRS0504",
+        "sku": "MKTL0504",
         "available": true
       },
       {
@@ -603,7 +603,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 60/75/100/150/200 MM - 100 LONG",
         "price": "₹ 1,866.00",
         "numericPrice": 1866,
-        "sku": "JBRS0505",
+        "sku": "MKTL0505",
         "available": false
       },
       {
@@ -611,7 +611,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 60/75/100/150/200 MM - 150 LONG",
         "price": "₹ 2,855.00",
         "numericPrice": 2855,
-        "sku": "JBRS0506",
+        "sku": "MKTL0506",
         "available": true
       },
       {
@@ -619,7 +619,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 60/75/100/150/200 MM - 200 LONG",
         "price": "₹ 7,609.00",
         "numericPrice": 7609,
-        "sku": "JBRS0507",
+        "sku": "MKTL0507",
         "available": true
       }
     ]
@@ -711,7 +711,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Endmill 55 HRC 4 Flutes 50/75/100 long. - 50 LONG PACK OF 2",
         "price": "₹ 758.00",
         "numericPrice": 758,
-        "sku": "JBRS0493",
+        "sku": "MKTL0493",
         "available": true
       },
       {
@@ -719,7 +719,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Endmill 55 HRC 4 Flutes 50/75/100 long. - 75 LONG PACK OF 1",
         "price": "₹ 872.00",
         "numericPrice": 872,
-        "sku": "JBRS0494",
+        "sku": "MKTL0494",
         "available": true
       },
       {
@@ -727,7 +727,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Endmill 55 HRC 4 Flutes 50/75/100 long. - 100 LONG PACK OF 1",
         "price": "₹ 526.00",
         "numericPrice": 526,
-        "sku": "JBRS0495",
+        "sku": "MKTL0495",
         "available": false
       },
       {
@@ -735,7 +735,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Endmill 55 HRC 4 Flutes 50/75/100 long. - Extra Flute Length 12 mm total length 50 MM -PACK OF 2",
         "price": "₹ 958.00",
         "numericPrice": 958,
-        "sku": "JBRS3233",
+        "sku": "MKTL3233",
         "available": true
       }
     ]
@@ -830,7 +830,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 55 HRC 10 Mm Shank 4 Flutes Total Length Is 75/100/150/200 MM - 75 LONG",
         "price": "₹ 2,055.00",
         "numericPrice": 2055,
-        "sku": "JBRS0508",
+        "sku": "MKTL0508",
         "available": true
       },
       {
@@ -838,7 +838,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 55 HRC 10 Mm Shank 4 Flutes Total Length Is 75/100/150/200 MM - 100 LONG",
         "price": "₹ 2,945.00",
         "numericPrice": 2945,
-        "sku": "JBRS0509",
+        "sku": "MKTL0509",
         "available": false
       },
       {
@@ -846,7 +846,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 55 HRC 10 Mm Shank 4 Flutes Total Length Is 75/100/150/200 MM - 150 LONG",
         "price": "₹ 4,402.00",
         "numericPrice": 4402,
-        "sku": "JBRS0510",
+        "sku": "MKTL0510",
         "available": false
       },
       {
@@ -854,7 +854,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 55 HRC 10 Mm Shank 4 Flutes Total Length Is 75/100/150/200 MM - 200 LONG",
         "price": "₹ 10,848.00",
         "numericPrice": 10848,
-        "sku": "JBRS0511",
+        "sku": "MKTL0511",
         "available": true
       },
       {
@@ -862,7 +862,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 55 HRC 10 Mm Shank 4 Flutes Total Length Is 75/100/150/200 MM - Extra long flute length 30 mm total length 75 mm",
         "price": "₹ 3,425.00",
         "numericPrice": 3425,
-        "sku": "JBRS3235",
+        "sku": "MKTL3235",
         "available": true
       },
       {
@@ -870,7 +870,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 55 HRC 10 Mm Shank 4 Flutes Total Length Is 75/100/150/200 MM - Extra Long Flute Length 50 mm total length 100 mm",
         "price": "₹ 4,861.00",
         "numericPrice": 4861,
-        "sku": "JBRS3462",
+        "sku": "MKTL3462",
         "available": false
       }
     ]
@@ -959,7 +959,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Endmill tabikut 55 HRC - 3mm In 3 mm Shank Pack of  2",
         "price": "₹ 658.00",
         "numericPrice": 658,
-        "sku": "JBRS0491",
+        "sku": "MKTL0491",
         "available": true
       },
       {
@@ -967,7 +967,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Endmill tabikut 55 HRC - 3mm In 4 mm Shank Pack of 2",
         "price": "₹ 658.00",
         "numericPrice": 658,
-        "sku": "JBRS0492",
+        "sku": "MKTL0492",
         "available": true
       },
       {
@@ -975,7 +975,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Endmill tabikut 55 HRC - 3mm In 3 mm Shank 75 Long Pack of 1",
         "price": "₹ 872.00",
         "numericPrice": 872,
-        "sku": "JBRS0559",
+        "sku": "MKTL0559",
         "available": true
       },
       {
@@ -983,7 +983,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Endmill tabikut 55 HRC - 3mm In 4 mm Shank 75 Long Pack of 1",
         "price": "₹ 972.00",
         "numericPrice": 972,
-        "sku": "JBRS3405",
+        "sku": "MKTL3405",
         "available": true
       },
       {
@@ -991,7 +991,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Endmill tabikut 55 HRC - 3 mm in 3 mm Shank 100 Long Pack of 1",
         "price": "₹ 1,056.00",
         "numericPrice": 1056,
-        "sku": "JBRS0560",
+        "sku": "MKTL0560",
         "available": false
       },
       {
@@ -999,7 +999,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Endmill tabikut 55 HRC - 3 mm in 4 mm Shank 100 Long pack of 1",
         "price": "₹ 1,056.00",
         "numericPrice": 1056,
-        "sku": "JBRS3232",
+        "sku": "MKTL3232",
         "available": true
       }
     ]
@@ -1092,7 +1092,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 75/100/150/200 MM - 75 LONG",
         "price": "₹ 3,112.00",
         "numericPrice": 3112,
-        "sku": "JBRS0512",
+        "sku": "MKTL0512",
         "available": true
       },
       {
@@ -1100,7 +1100,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 75/100/150/200 MM - 100 LONG",
         "price": "₹ 4,168.00",
         "numericPrice": 4168,
-        "sku": "JBRS0513",
+        "sku": "MKTL0513",
         "available": false
       },
       {
@@ -1108,7 +1108,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 75/100/150/200 MM - 150 LONG",
         "price": "₹ 6,236.00",
         "numericPrice": 6236,
-        "sku": "JBRS0514",
+        "sku": "MKTL0514",
         "available": false
       },
       {
@@ -1116,7 +1116,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 75/100/150/200 MM - 200 LONG",
         "price": "₹ 12,560.00",
         "numericPrice": 12560,
-        "sku": "JBRS0515",
+        "sku": "MKTL0515",
         "available": false
       },
       {
@@ -1124,7 +1124,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Endmill 55 HRC 4 Flutes Total Length Is 75/100/150/200 MM - Flute Length 50 mm Total length 100 MM",
         "price": "₹ 3,895.00",
         "numericPrice": 3895,
-        "sku": "JBRS3463",
+        "sku": "MKTL3463",
         "available": false
       }
     ]
@@ -1213,7 +1213,7 @@ export const PRODUCTS: Product[] = [
         "title": "5mm Carbide Endmill 55 HRC 5 mm Shank 4 Flutes Total Length Is 50/75/100 MM Pack of 1 - 50MM LONG",
         "price": "₹ 500.00",
         "numericPrice": 500,
-        "sku": "JBRS0496",
+        "sku": "MKTL0496",
         "available": false
       },
       {
@@ -1221,7 +1221,7 @@ export const PRODUCTS: Product[] = [
         "title": "5mm Carbide Endmill 55 HRC 5 mm Shank 4 Flutes Total Length Is 50/75/100 MM Pack of 1 - 75MM LONG",
         "price": "₹ 816.00",
         "numericPrice": 816,
-        "sku": "JBRS0497",
+        "sku": "MKTL0497",
         "available": false
       },
       {
@@ -1229,7 +1229,7 @@ export const PRODUCTS: Product[] = [
         "title": "5mm Carbide Endmill 55 HRC 5 mm Shank 4 Flutes Total Length Is 50/75/100 MM Pack of 1 - 100MM LONG",
         "price": "₹ 2,026.00",
         "numericPrice": 2026,
-        "sku": "JBRS0498",
+        "sku": "MKTL0498",
         "available": true
       }
     ]
@@ -1313,7 +1313,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm Carbide Endmill 55 HRC PACK OF 2 - 2 MM · PACK OF 2",
         "price": "₹ 658.00",
         "numericPrice": 658,
-        "sku": "JBRS0489",
+        "sku": "MKTL0489",
         "available": true
       }
     ]
@@ -1398,7 +1398,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm Carbide Endmill 55 HRC PACK OF 2 - 1 MM · PACK OF 2",
         "price": "₹ 658.00",
         "numericPrice": 658,
-        "sku": "JBRS0487",
+        "sku": "MKTL0487",
         "available": true
       }
     ]
@@ -1483,7 +1483,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm Carbide Endmill 55 HRC PACK OF 2 - 1.5 MM · PACK OF 2",
         "price": "₹ 658.00",
         "numericPrice": 658,
-        "sku": "JBRS0488",
+        "sku": "MKTL0488",
         "available": true
       }
     ]
@@ -1567,7 +1567,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 mm Carbide Endmill 55 HRC PACK OF 2 - 2.5 MM · PACK OF 2",
         "price": "₹ 658.00",
         "numericPrice": 658,
-        "sku": "JBRS0490",
+        "sku": "MKTL0490",
         "available": true
       }
     ]
@@ -1657,7 +1657,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Carbide Endmill 55 HRC 16 MM In 16 mm Shank  4 Flutes Total Length Is 100/150/200 MM - 100 LONG",
         "price": "₹ 6,995.00",
         "numericPrice": 6995,
-        "sku": "JBRS0516",
+        "sku": "MKTL0516",
         "available": false
       },
       {
@@ -1665,7 +1665,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Carbide Endmill 55 HRC 16 MM In 16 mm Shank  4 Flutes Total Length Is 100/150/200 MM - 150 LONG",
         "price": "₹ 11,017.00",
         "numericPrice": 11017,
-        "sku": "JBRS0517",
+        "sku": "MKTL0517",
         "available": false
       },
       {
@@ -1673,7 +1673,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Carbide Endmill 55 HRC 16 MM In 16 mm Shank  4 Flutes Total Length Is 100/150/200 MM - 200 LONG",
         "price": "₹ 24,168.00",
         "numericPrice": 24168,
-        "sku": "JBRS2234",
+        "sku": "MKTL2234",
         "available": true
       }
     ]
@@ -1763,7 +1763,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 ENDMILL IN 6 mm Shank 50 long pack of 1 - 50 MM LONG",
         "price": "₹ 480.00",
         "numericPrice": 480,
-        "sku": "JBRS0291",
+        "sku": "MKTL0291",
         "available": true
       }
     ]
@@ -1848,7 +1848,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 mm Carbide Endmill 55 HRC  4 Mm Shank Length 50 Mm - 3.5 MM (4 MM Shank)",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS0561",
+        "sku": "MKTL0561",
         "available": true
       }
     ]
@@ -1932,7 +1932,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 mmx75 long Carbide Endmill 55 HRC  4 Mm Shank pack of 1 - 4 MM · Pack Of 1",
         "price": "₹ 430.00",
         "numericPrice": 430,
-        "sku": "JBRS3384",
+        "sku": "MKTL3384",
         "available": true
       }
     ]
@@ -2023,7 +2023,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 Mm Carbide Endmill 55 HRC 20 MM In 20 Mm Shank 4 Flutes Total Length Is 100/150/200 MM - 100 LONG",
         "price": "₹ 17,604.00",
         "numericPrice": 17604,
-        "sku": "JBRS0520",
+        "sku": "MKTL0520",
         "available": false
       },
       {
@@ -2031,7 +2031,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 Mm Carbide Endmill 55 HRC 20 MM In 20 Mm Shank 4 Flutes Total Length Is 100/150/200 MM - 150 LONG",
         "price": "₹ 26,372.00",
         "numericPrice": 26372,
-        "sku": "JBRS0521",
+        "sku": "MKTL0521",
         "available": true
       },
       {
@@ -2039,7 +2039,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 Mm Carbide Endmill 55 HRC 20 MM In 20 Mm Shank 4 Flutes Total Length Is 100/150/200 MM - 200 LONG",
         "price": "₹ 41,364.00",
         "numericPrice": 41364,
-        "sku": "JBRS2235",
+        "sku": "MKTL2235",
         "available": true
       }
     ]
@@ -2123,7 +2123,7 @@ export const PRODUCTS: Product[] = [
         "title": "14 mm Carbide Endmill 55hrc 4 flutes total length Is 100 Pack of 1 - 14 MM · Pack Of 1",
         "price": "₹ 5,358.00",
         "numericPrice": 5358,
-        "sku": "JBRS1664",
+        "sku": "MKTL1664",
         "available": true
       }
     ]
@@ -2944,7 +2944,7 @@ export const PRODUCTS: Product[] = [
         "title": "2mmx75mm long Carbide Endmill 55 HRC PACK OF 1 - PACK OF 1",
         "price": "₹ 826.00",
         "numericPrice": 826,
-        "sku": "JBRS3230",
+        "sku": "MKTL3230",
         "available": true
       }
     ]
@@ -3251,7 +3251,7 @@ export const PRODUCTS: Product[] = [
         "title": "18 Mm Carbide Endmill 55 HRC 18 MM In 18 Mm Shank 4 Flutes Total Length Is 100/150 MM - 100 LONG",
         "price": "₹ 14,355.00",
         "numericPrice": 14355,
-        "sku": "JBRS0518",
+        "sku": "MKTL0518",
         "available": true
       },
       {
@@ -3259,7 +3259,7 @@ export const PRODUCTS: Product[] = [
         "title": "18 Mm Carbide Endmill 55 HRC 18 MM In 18 Mm Shank 4 Flutes Total Length Is 100/150 MM - 150 LONG",
         "price": "₹ 22,715.00",
         "numericPrice": 22715,
-        "sku": "JBRS0519",
+        "sku": "MKTL0519",
         "available": true
       }
     ]
@@ -3349,7 +3349,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5mmx75/100 mm long Carbide Endmill 55 HRC PACK OF 1 - 75 mm long pack of 1",
         "price": "₹ 826.00",
         "numericPrice": 826,
-        "sku": "JBRS3231",
+        "sku": "MKTL3231",
         "available": true
       },
       {
@@ -3357,7 +3357,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5mmx75/100 mm long Carbide Endmill 55 HRC PACK OF 1 - 100 mm long pack of 1",
         "price": "₹ 985.00",
         "numericPrice": 985,
-        "sku": "JBRS3404",
+        "sku": "MKTL3404",
         "available": true
       }
     ]
@@ -3708,7 +3708,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 6 MM Flute Length 12 Mm Total Length Is 50/75/100 Mm - 50 LONG",
         "price": "₹ 586.00",
         "numericPrice": 586,
-        "sku": "JBRS0536",
+        "sku": "MKTL0536",
         "available": true
       },
       {
@@ -3716,7 +3716,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 6 MM Flute Length 12 Mm Total Length Is 50/75/100 Mm - 75 LONG",
         "price": "₹ 922.00",
         "numericPrice": 922,
-        "sku": "JBRS0537",
+        "sku": "MKTL0537",
         "available": false
       },
       {
@@ -3724,7 +3724,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 6 MM Flute Length 12 Mm Total Length Is 50/75/100 Mm - 100 LONG",
         "price": "₹ 1,182.00",
         "numericPrice": 1182,
-        "sku": "JBRS0538",
+        "sku": "MKTL0538",
         "available": false
       },
       {
@@ -3732,7 +3732,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 6 MM Flute Length 12 Mm Total Length Is 50/75/100 Mm - 150 LONG",
         "price": "₹ 2,691.00",
         "numericPrice": 2691,
-        "sku": "JBRS0539",
+        "sku": "MKTL0539",
         "available": true
       }
     ]
@@ -3824,7 +3824,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Ballnose 55 HRC 2 flutes Tabikut - 50 LONG PACK OF 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0530",
+        "sku": "MKTL0530",
         "available": false
       },
       {
@@ -3832,7 +3832,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Ballnose 55 HRC 2 flutes Tabikut - 75 LONG PACK OF 1",
         "price": "₹ 712.00",
         "numericPrice": 712,
-        "sku": "JBRS0531",
+        "sku": "MKTL0531",
         "available": false
       },
       {
@@ -3840,7 +3840,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Ballnose 55 HRC 2 flutes Tabikut - 100 LONG PACK OF 1",
         "price": "₹ 870.00",
         "numericPrice": 870,
-        "sku": "JBRS0532",
+        "sku": "MKTL0532",
         "available": true
       }
     ]
@@ -3934,7 +3934,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Ballnose 55 HRC  50/75/100 2 Flutes tabikut - 3MM IN 3MM SHANK PACK OF 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0526",
+        "sku": "MKTL0526",
         "available": false
       },
       {
@@ -3942,7 +3942,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Ballnose 55 HRC  50/75/100 2 Flutes tabikut - 3MM IN 4MM SHANK PACK OF 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0527",
+        "sku": "MKTL0527",
         "available": false
       },
       {
@@ -3950,7 +3950,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Ballnose 55 HRC  50/75/100 2 Flutes tabikut - 3MM IN 3MM SHANK 75 LONG PACK OF 1",
         "price": "₹ 712.00",
         "numericPrice": 712,
-        "sku": "JBRS0528",
+        "sku": "MKTL0528",
         "available": true
       },
       {
@@ -3958,7 +3958,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Ballnose 55 HRC  50/75/100 2 Flutes tabikut - 3MM IN 3MM SHANK 100 LONG PACK OF 1",
         "price": "₹ 870.00",
         "numericPrice": 870,
-        "sku": "JBRS0562",
+        "sku": "MKTL0562",
         "available": true
       }
     ]
@@ -4057,7 +4057,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 8 MM Flute Length 16 Mm Total Length Is 60/75/100/150/200 Mm - 60 LONG",
         "price": "₹ 1,583.00",
         "numericPrice": 1583,
-        "sku": "JBRS0540",
+        "sku": "MKTL0540",
         "available": true
       },
       {
@@ -4065,7 +4065,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 8 MM Flute Length 16 Mm Total Length Is 60/75/100/150/200 Mm - 75 LONG",
         "price": "₹ 1,519.00",
         "numericPrice": 1519,
-        "sku": "JBRS0541",
+        "sku": "MKTL0541",
         "available": false
       },
       {
@@ -4073,7 +4073,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 8 MM Flute Length 16 Mm Total Length Is 60/75/100/150/200 Mm - 100 LONG",
         "price": "₹ 3,034.00",
         "numericPrice": 3034,
-        "sku": "JBRS0542",
+        "sku": "MKTL0542",
         "available": true
       },
       {
@@ -4081,7 +4081,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 8 MM Flute Length 16 Mm Total Length Is 60/75/100/150/200 Mm - 150 LONG",
         "price": "₹ 3,804.00",
         "numericPrice": 3804,
-        "sku": "JBRS0543",
+        "sku": "MKTL0543",
         "available": true
       },
       {
@@ -4089,7 +4089,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 8 MM Flute Length 16 Mm Total Length Is 60/75/100/150/200 Mm - 200 LONG",
         "price": "₹ 5,234.00",
         "numericPrice": 5234,
-        "sku": "JBRS0544",
+        "sku": "MKTL0544",
         "available": true
       }
     ]
@@ -4174,7 +4174,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 Mm Carbide Ballnose 55 HRC PACK OF 2 - 2 MM · PACK OF 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0524",
+        "sku": "MKTL0524",
         "available": true
       }
     ]
@@ -4260,7 +4260,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm Carbide Ballnose 55 Hrc Pack Of 2 - 1 MM · Pack Of 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0522",
+        "sku": "MKTL0522",
         "available": true
       }
     ]
@@ -4358,7 +4358,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 10 MM Flute Length 20 Mm Total Length Is 75/100/150/200 Mm - 75 LONG",
         "price": "₹ 3,061.00",
         "numericPrice": 3061,
-        "sku": "JBRS0545",
+        "sku": "MKTL0545",
         "available": true
       },
       {
@@ -4366,7 +4366,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 10 MM Flute Length 20 Mm Total Length Is 75/100/150/200 Mm - 100 LONG",
         "price": "₹ 4,723.00",
         "numericPrice": 4723,
-        "sku": "JBRS0546",
+        "sku": "MKTL0546",
         "available": true
       },
       {
@@ -4374,7 +4374,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 10 MM Flute Length 20 Mm Total Length Is 75/100/150/200 Mm - 150 LONG",
         "price": "₹ 5,871.00",
         "numericPrice": 5871,
-        "sku": "JBRS0547",
+        "sku": "MKTL0547",
         "available": true
       },
       {
@@ -4382,7 +4382,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 10 MM Flute Length 20 Mm Total Length Is 75/100/150/200 Mm - 200 LONG",
         "price": "₹ 7,917.00",
         "numericPrice": 7917,
-        "sku": "JBRS0548",
+        "sku": "MKTL0548",
         "available": true
       }
     ]
@@ -4479,7 +4479,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 1 mm 25 flute 50 total Length",
         "price": "₹ 975.00",
         "numericPrice": 975,
-        "sku": "JBRS4171",
+        "sku": "MKTL4171",
         "available": false
       },
       {
@@ -4487,7 +4487,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 2 mm 25 flute 50 total length",
         "price": "₹ 975.00",
         "numericPrice": 975,
-        "sku": "JBRS2523",
+        "sku": "MKTL2523",
         "available": true
       },
       {
@@ -4495,7 +4495,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 3 mm 25 flute 50 total length",
         "price": "₹ 975.00",
         "numericPrice": 975,
-        "sku": "JBRS4172",
+        "sku": "MKTL4172",
         "available": false
       },
       {
@@ -4503,7 +4503,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 4 mm 25 flute 50 total length",
         "price": "₹ 975.00",
         "numericPrice": 975,
-        "sku": "JBRS4173",
+        "sku": "MKTL4173",
         "available": false
       },
       {
@@ -4511,7 +4511,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 1 mm 40 flute 75 total length",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS4174",
+        "sku": "MKTL4174",
         "available": false
       },
       {
@@ -4519,7 +4519,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 2 mm 40 flute 75 total length",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS4175",
+        "sku": "MKTL4175",
         "available": true
       },
       {
@@ -4527,7 +4527,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 3 mm 40 flute 75 total length",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS4176",
+        "sku": "MKTL4176",
         "available": true
       },
       {
@@ -4535,7 +4535,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1,2,3,4 mm with 6 mm shank 2 flutes pack of 1 - 4 mm 40 flute 75 total length",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS4177",
+        "sku": "MKTL4177",
         "available": true
       }
     ]
@@ -4632,7 +4632,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 5 MM Flute Length 10 Mm Total Length Is 50/75/100 Mm - 50 LONG",
         "price": "₹ 792.00",
         "numericPrice": 792,
-        "sku": "JBRS0533",
+        "sku": "MKTL0533",
         "available": true
       },
       {
@@ -4640,7 +4640,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 5 MM Flute Length 10 Mm Total Length Is 50/75/100 Mm - 75 LONG",
         "price": "₹ 1,318.00",
         "numericPrice": 1318,
-        "sku": "JBRS0534",
+        "sku": "MKTL0534",
         "available": true
       },
       {
@@ -4648,7 +4648,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 5 MM Flute Length 10 Mm Total Length Is 50/75/100 Mm - 100 LONG",
         "price": "₹ 1,768.00",
         "numericPrice": 1768,
-        "sku": "JBRS0535",
+        "sku": "MKTL0535",
         "available": true
       }
     ]
@@ -4734,7 +4734,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 Mm Carbide Ballnose 55 HRC PACK OF 2 - 1.5 MM · PACK OF 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0523",
+        "sku": "MKTL0523",
         "available": true
       }
     ]
@@ -4832,7 +4832,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 12 MM Flute Length 24 Mm - 75 LONG",
         "price": "₹ 4,433.00",
         "numericPrice": 4433,
-        "sku": "JBRS0549",
+        "sku": "MKTL0549",
         "available": true
       },
       {
@@ -4840,7 +4840,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 12 MM Flute Length 24 Mm - 100 LONG",
         "price": "₹ 6,703.00",
         "numericPrice": 6703,
-        "sku": "JBRS0550",
+        "sku": "MKTL0550",
         "available": true
       },
       {
@@ -4848,7 +4848,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 12 MM Flute Length 24 Mm - 150 LONG",
         "price": "₹ 6,312.00",
         "numericPrice": 6312,
-        "sku": "JBRS0551",
+        "sku": "MKTL0551",
         "available": true
       },
       {
@@ -4856,7 +4856,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 12 MM Flute Length 24 Mm - 200 LONG",
         "price": "₹ 9,423.00",
         "numericPrice": 9423,
-        "sku": "JBRS0552",
+        "sku": "MKTL0552",
         "available": true
       }
     ]
@@ -4941,7 +4941,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 Mm Carbide Ballnose 55 HRC PACK OF 2 - 2.5 MM · PACK OF 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0525",
+        "sku": "MKTL0525",
         "available": true
       }
     ]
@@ -5031,7 +5031,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide Ballnose 55 Hrc 6 mm Shank size 50,75 and 100 mm long - 50 MM LONG",
         "price": "₹ 792.00",
         "numericPrice": 792,
-        "sku": "JBRS0294",
+        "sku": "MKTL0294",
         "available": true
       },
       {
@@ -5039,7 +5039,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide Ballnose 55 Hrc 6 mm Shank size 50,75 and 100 mm long - 75 MM LONG",
         "price": "₹ 899.00",
         "numericPrice": 899,
-        "sku": "JBRS0295",
+        "sku": "MKTL0295",
         "available": true
       },
       {
@@ -5047,7 +5047,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide Ballnose 55 Hrc 6 mm Shank size 50,75 and 100 mm long - 100 MM LONG",
         "price": "₹ 960.00",
         "numericPrice": 960,
-        "sku": "JBRS0296",
+        "sku": "MKTL0296",
         "available": true
       }
     ]
@@ -5489,7 +5489,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 Mm Carbide Ballnose 55 HRC PACK OF 2 - 3.5 MM · PACK OF 2",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS0529",
+        "sku": "MKTL0529",
         "available": true
       }
     ]
@@ -5574,7 +5574,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 3 mm with 10 mm shank pack of 1 - 3 MM (10 MM Shank)",
         "price": "₹ 2,160.00",
         "numericPrice": 2160,
-        "sku": "JBRS2524",
+        "sku": "MKTL2524",
         "available": true
       }
     ]
@@ -5657,7 +5657,7 @@ export const PRODUCTS: Product[] = [
         "title": "Taper ballnose 1.5 mm with 6 mm shank pack of 1 - 1.5 MM (6 MM Shank)",
         "price": "₹ 1,325.00",
         "numericPrice": 1325,
-        "sku": "JBRS2522",
+        "sku": "MKTL2522",
         "available": true
       }
     ]
@@ -5753,7 +5753,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 16 MM Flute Length 40 Mm Total Length Is 100/150 Mm - 100 LONG",
         "price": "₹ 7,480.00",
         "numericPrice": 7480,
-        "sku": "JBRS0553",
+        "sku": "MKTL0553",
         "available": true
       },
       {
@@ -5761,7 +5761,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 16 MM Flute Length 40 Mm Total Length Is 100/150 Mm - 150 LONG",
         "price": "₹ 14,294.00",
         "numericPrice": 14294,
-        "sku": "JBRS0554",
+        "sku": "MKTL0554",
         "available": true
       }
     ]
@@ -6196,7 +6196,7 @@ export const PRODUCTS: Product[] = [
         "title": "14 mm Carbide ballnose 55hrc 2 flutes total length Is 100 Pack of 1 - 14 MM · Pack Of 1",
         "price": "₹ 5,726.00",
         "numericPrice": 5726,
-        "sku": "JBRS1665",
+        "sku": "MKTL1665",
         "available": true
       }
     ]
@@ -6477,7 +6477,7 @@ export const PRODUCTS: Product[] = [
         "title": "18 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 18 MM Flute Length 50 Mm Total Length Is 100/150 Mm - 100 LONG",
         "price": "₹ 11,172.00",
         "numericPrice": 11172,
-        "sku": "JBRS0555",
+        "sku": "MKTL0555",
         "available": true
       },
       {
@@ -6485,7 +6485,7 @@ export const PRODUCTS: Product[] = [
         "title": "18 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 18 MM Flute Length 50 Mm Total Length Is 100/150 Mm - 150 LONG",
         "price": "₹ 18,803.00",
         "numericPrice": 18803,
-        "sku": "JBRS0556",
+        "sku": "MKTL0556",
         "available": true
       }
     ]
@@ -6702,7 +6702,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 20 MM Flute Length 60 Mm Total Length Is 100/150 Mm - 100 LONG",
         "price": "₹ 13,153.00",
         "numericPrice": 13153,
-        "sku": "JBRS0557",
+        "sku": "MKTL0557",
         "available": true
       },
       {
@@ -6710,7 +6710,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 Mm Carbide Ballnose 55 HRC 2 Flutes ,Shank 20 MM Flute Length 60 Mm Total Length Is 100/150 Mm - 150 LONG",
         "price": "₹ 21,882.00",
         "numericPrice": 21882,
-        "sku": "JBRS0558",
+        "sku": "MKTL0558",
         "available": true
       }
     ]
@@ -6799,7 +6799,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide Endmill 60 HRC 4 Flutes pack of 1 - 60 MM LONG FLUTE LENGTH 20MM",
         "price": "₹ 1,593.00",
         "numericPrice": 1593,
-        "sku": "JBRS1231",
+        "sku": "MKTL1231",
         "available": false
       },
       {
@@ -6807,7 +6807,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide Endmill 60 HRC 4 Flutes pack of 1 - 75 MM LONG FLUTE LENGTH 25MM",
         "price": "₹ 2,096.00",
         "numericPrice": 2096,
-        "sku": "JBRS3149",
+        "sku": "MKTL3149",
         "available": false
       },
       {
@@ -6815,7 +6815,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide Endmill 60 HRC 4 Flutes pack of 1 - 100 MM LONG FLUTE LENGTH 35MM",
         "price": "₹ 2,775.00",
         "numericPrice": 2775,
-        "sku": "JBRS1367",
+        "sku": "MKTL1367",
         "available": true
       }
     ]
@@ -6905,7 +6905,7 @@ export const PRODUCTS: Product[] = [
         "title": "4mm Carbide Endmill 60 HRC 4 Flutes - 50 mm long pack of 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS1229",
+        "sku": "MKTL1229",
         "available": true
       },
       {
@@ -6913,7 +6913,7 @@ export const PRODUCTS: Product[] = [
         "title": "4mm Carbide Endmill 60 HRC 4 Flutes - 75 mm long pack of 1",
         "price": "₹ 592.00",
         "numericPrice": 592,
-        "sku": "JBRS3148",
+        "sku": "MKTL3148",
         "available": true
       }
     ]
@@ -7004,7 +7004,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 Mm -3/4mm SHANK Carbide Endmill 60 HRC 4 Flutes - 3 mm in 3mm shank pack of 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS1247",
+        "sku": "MKTL1247",
         "available": true
       },
       {
@@ -7012,7 +7012,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 Mm -3/4mm SHANK Carbide Endmill 60 HRC 4 Flutes - 3 mm in 4 mm shank pack of 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS2112",
+        "sku": "MKTL2112",
         "available": false
       },
       {
@@ -7020,7 +7020,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 Mm -3/4mm SHANK Carbide Endmill 60 HRC 4 Flutes - 3 mm in 3 mm shank 75 mm long pack of 1",
         "price": "₹ 650.00",
         "numericPrice": 650,
-        "sku": "JBRS3147",
+        "sku": "MKTL3147",
         "available": true
       },
       {
@@ -7028,7 +7028,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 Mm -3/4mm SHANK Carbide Endmill 60 HRC 4 Flutes - 3 mm in 4 mm shank 75 mm long pack of 1",
         "price": "₹ 650.00",
         "numericPrice": 650,
-        "sku": "JBRS3350",
+        "sku": "MKTL3350",
         "available": true
       }
     ]
@@ -7117,7 +7117,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 60 HRC 4 Flutes - 75MM LONG FLUTE LENGTH 25MM",
         "price": "₹ 3,130.00",
         "numericPrice": 3130,
-        "sku": "JBRS1232",
+        "sku": "MKTL1232",
         "available": true
       },
       {
@@ -7125,7 +7125,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 60 HRC 4 Flutes - 100MM LONG FLUTE LENGTH 40MM",
         "price": "₹ 4,279.00",
         "numericPrice": 4279,
-        "sku": "JBRS1368",
+        "sku": "MKTL1368",
         "available": false
       }
     ]
@@ -7214,7 +7214,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 MM Carbide Endmill 60 HRC  4 Flutes - 50 mm long pack of 2",
         "price": "₹ 1,536.00",
         "numericPrice": 1536,
-        "sku": "JBRS1230",
+        "sku": "MKTL1230",
         "available": true
       },
       {
@@ -7222,7 +7222,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 MM Carbide Endmill 60 HRC  4 Flutes - 75 mm long pack of 1",
         "price": "₹ 1,210.00",
         "numericPrice": 1210,
-        "sku": "JBRS2302",
+        "sku": "MKTL2302",
         "available": true
       }
     ]
@@ -7310,7 +7310,7 @@ export const PRODUCTS: Product[] = [
         "title": "12mm Carbide Endmill 60 HRC 4 Flutes - 75MM LONG",
         "price": "₹ 4,724.00",
         "numericPrice": 4724,
-        "sku": "JBRS1233",
+        "sku": "MKTL1233",
         "available": true
       },
       {
@@ -7318,7 +7318,7 @@ export const PRODUCTS: Product[] = [
         "title": "12mm Carbide Endmill 60 HRC 4 Flutes - 100 MM LONG",
         "price": "₹ 6,021.00",
         "numericPrice": 6021,
-        "sku": "JBRS1521",
+        "sku": "MKTL1521",
         "available": false
       }
     ]
@@ -7404,7 +7404,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm Carbide Endmill 60 HRC 4 Flutes , PACK OF 2 - 1 MM · PACK OF 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS1243",
+        "sku": "MKTL1243",
         "available": true
       }
     ]
@@ -7488,7 +7488,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 Mm Carbide Endmill 60 HRC 4 Flutes , PACK OF 2 - 2 MM · PACK OF 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS1245",
+        "sku": "MKTL1245",
         "available": true
       }
     ]
@@ -7574,7 +7574,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 Mm Carbide Endmill 60 HRC 4 Flutes , PACK OF 2 - 1.5 MM · PACK OF 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS1244",
+        "sku": "MKTL1244",
         "available": true
       }
     ]
@@ -7664,7 +7664,7 @@ export const PRODUCTS: Product[] = [
         "title": "5mm Carbide Endmill 60 HRC 4 Flutes pack of 1 - 50MM LONG FLUTE LENGTH 15MM",
         "price": "₹ 768.00",
         "numericPrice": 768,
-        "sku": "JBRS2246",
+        "sku": "MKTL2246",
         "available": true
       },
       {
@@ -7672,7 +7672,7 @@ export const PRODUCTS: Product[] = [
         "title": "5mm Carbide Endmill 60 HRC 4 Flutes pack of 1 - 75MM LONG FLUTE LENGTH 21MM",
         "price": "₹ 1,210.00",
         "numericPrice": 1210,
-        "sku": "JBRS2247",
+        "sku": "MKTL2247",
         "available": true
       }
     ]
@@ -7756,7 +7756,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 Mm Carbide Endmill 60 HRC 4 Flutes , PACK OF 2 - 2.5 MM · PACK OF 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS1246",
+        "sku": "MKTL1246",
         "available": true
       }
     ]
@@ -8403,7 +8403,7 @@ export const PRODUCTS: Product[] = [
         "title": "25.4 mm 1 inch carbide cutter pack of 1 - 25.4 MM · Pack Of 1",
         "price": "₹ 17,700.00",
         "numericPrice": 17700,
-        "sku": "JBRS3488",
+        "sku": "MKTL3488",
         "available": true
       }
     ]
@@ -8488,7 +8488,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 Mm Carbide Endmill 60 HRC 4 Flutes , PACK OF 2 - 3.5 MM · PACK OF 2",
         "price": "₹ 736.00",
         "numericPrice": 736,
-        "sku": "JBRS4069",
+        "sku": "MKTL4069",
         "available": true
       }
     ]
@@ -8732,7 +8732,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Ballnose 60 HRC Shank 3 mm and 4 mm pack of 2 - 3MM IN 3MM SHANK PACK OF 2",
         "price": "₹ 945.00",
         "numericPrice": 945,
-        "sku": "JBRS1253",
+        "sku": "MKTL1253",
         "available": true
       },
       {
@@ -8740,7 +8740,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm Carbide Ballnose 60 HRC Shank 3 mm and 4 mm pack of 2 - 3MM IN 4MM SHANK PACK OF 2",
         "price": "₹ 945.00",
         "numericPrice": 945,
-        "sku": "JBRS1252",
+        "sku": "MKTL1252",
         "available": false
       }
     ]
@@ -8826,7 +8826,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm Carbide Ballnose 60 Hrc Pack Of 2 - 1 MM · Pack Of 2",
         "price": "₹ 945.00",
         "numericPrice": 945,
-        "sku": "JBRS1248",
+        "sku": "MKTL1248",
         "available": true
       }
     ]
@@ -8912,7 +8912,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Ballnose 2 Flutes 60 HRC pack of 2 - 4 MM · Pack Of 2",
         "price": "₹ 945.00",
         "numericPrice": 945,
-        "sku": "JBRS1497",
+        "sku": "MKTL1497",
         "available": true
       }
     ]
@@ -8997,7 +8997,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 Mm Carbide Ballnose 60 HRC PACK OF 2 - 2 MM · PACK OF 2",
         "price": "₹ 945.00",
         "numericPrice": 945,
-        "sku": "JBRS1250",
+        "sku": "MKTL1250",
         "available": true
       }
     ]
@@ -9084,7 +9084,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 x50 mm Carbide Ballnose 60 HRC PACK OF 2 - PACK OF 2",
         "price": "₹ 1,858.00",
         "numericPrice": 1858,
-        "sku": "JBRS1369",
+        "sku": "MKTL1369",
         "available": true
       }
     ]
@@ -9170,7 +9170,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 Mm Carbide Ballnose 60 HRC PACK OF 2 - 1.5 MM · PACK OF 2",
         "price": "₹ 945.00",
         "numericPrice": 945,
-        "sku": "JBRS1249",
+        "sku": "MKTL1249",
         "available": true
       }
     ]
@@ -9256,7 +9256,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 x60 mm Carbide Ballnose 60 HRC PACK OF 1 - PACK OF 1",
         "price": "₹ 1,506.00",
         "numericPrice": 1506,
-        "sku": "JBRS1370",
+        "sku": "MKTL1370",
         "available": true
       }
     ]
@@ -9342,7 +9342,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 x75 mm Carbide Ballnose 60 HRC PACK OF 1 - PACK OF 1",
         "price": "₹ 3,276.00",
         "numericPrice": 3276,
-        "sku": "JBRS1371",
+        "sku": "MKTL1371",
         "available": true
       }
     ]
@@ -9427,7 +9427,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 Mm Carbide Ballnose 60 HRC PACK OF 2 - 2.5 MM · PACK OF 2",
         "price": "₹ 945.00",
         "numericPrice": 945,
-        "sku": "JBRS1251",
+        "sku": "MKTL1251",
         "available": true
       }
     ]
@@ -9512,7 +9512,7 @@ export const PRODUCTS: Product[] = [
         "title": "12mmX100 long Carbide Ballnose 2 flute 60 HRC PACK OF 1 - PACK OF 1",
         "price": "₹ 6,347.00",
         "numericPrice": 6347,
-        "sku": "JBRS1372",
+        "sku": "MKTL1372",
         "available": true
       }
     ]
@@ -10020,7 +10020,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Endmill 50/75/100 LONG 65 HRC 4 Flutes PACK OF 1 - Dia 4 mm in 4 mm shank 50 mm long",
         "price": "₹ 1,152.00",
         "numericPrice": 1152,
-        "sku": "JBRS2408",
+        "sku": "MKTL2408",
         "available": false
       },
       {
@@ -10028,7 +10028,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Endmill 50/75/100 LONG 65 HRC 4 Flutes PACK OF 1 - Dia 4 mm in 4 mm shank 75 mm long",
         "price": "₹ 1,356.00",
         "numericPrice": 1356,
-        "sku": "JBRS3157",
+        "sku": "MKTL3157",
         "available": false
       },
       {
@@ -10036,7 +10036,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide Endmill 50/75/100 LONG 65 HRC 4 Flutes PACK OF 1 - Dia 4 mm in 4 mm shank 100 mm long",
         "price": "₹ 1,559.00",
         "numericPrice": 1559,
-        "sku": "JBRS3158",
+        "sku": "MKTL3158",
         "available": true
       }
     ]
@@ -10130,7 +10130,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 3 in 3 MM shank 50 lomg",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS2405",
+        "sku": "MKTL2405",
         "available": false
       },
       {
@@ -10138,7 +10138,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 3 in 4 MM shank 50 long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS2406",
+        "sku": "MKTL2406",
         "available": false
       },
       {
@@ -10146,7 +10146,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 3 in 3 mm shank 75 long",
         "price": "₹ 1,356.00",
         "numericPrice": 1356,
-        "sku": "JBRS3156",
+        "sku": "MKTL3156",
         "available": false
       },
       {
@@ -10154,7 +10154,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 3 in 3 mm shank 100 long",
         "price": "₹ 1,559.00",
         "numericPrice": 1559,
-        "sku": "JBRS3209",
+        "sku": "MKTL3209",
         "available": true
       }
     ]
@@ -10247,7 +10247,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 6 mm in 6 mm shank 50 long",
         "price": "₹ 1,944.00",
         "numericPrice": 1944,
-        "sku": "JBRS2410",
+        "sku": "MKTL2410",
         "available": true
       },
       {
@@ -10255,7 +10255,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 6 mm in 6 mm shank 75 long",
         "price": "₹ 2,106.00",
         "numericPrice": 2106,
-        "sku": "JBRS3161",
+        "sku": "MKTL3161",
         "available": true
       },
       {
@@ -10263,7 +10263,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 6 mm in 6 mm shank 100 long",
         "price": "₹ 2,844.00",
         "numericPrice": 2844,
-        "sku": "JBRS3162",
+        "sku": "MKTL3162",
         "available": true
       }
     ]
@@ -10357,7 +10357,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide Endmill 65 HRC 4 Flutes LONG PACK OF 1 - Dia 8 in 8 mm shank 60 long",
         "price": "₹ 4,020.00",
         "numericPrice": 4020,
-        "sku": "JBRS2411",
+        "sku": "MKTL2411",
         "available": true
       },
       {
@@ -10365,7 +10365,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide Endmill 65 HRC 4 Flutes LONG PACK OF 1 - Dia 8 in 8 mm shank 75 long",
         "price": "₹ 4,248.00",
         "numericPrice": 4248,
-        "sku": "JBRS3163",
+        "sku": "MKTL3163",
         "available": true
       },
       {
@@ -10373,7 +10373,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide Endmill 65 HRC 4 Flutes LONG PACK OF 1 - Dia 8 in 8 mm shank 100 long",
         "price": "₹ 5,279.00",
         "numericPrice": 5279,
-        "sku": "JBRS3164",
+        "sku": "MKTL3164",
         "available": true
       }
     ]
@@ -10466,7 +10466,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 5mm in 5 mm shank 50 long",
         "price": "₹ 1,944.00",
         "numericPrice": 1944,
-        "sku": "JBRS2409",
+        "sku": "MKTL2409",
         "available": false
       },
       {
@@ -10474,7 +10474,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 5 mm in 5 mm shank 75 long",
         "price": "₹ 2,106.00",
         "numericPrice": 2106,
-        "sku": "JBRS3159",
+        "sku": "MKTL3159",
         "available": true
       },
       {
@@ -10482,7 +10482,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - Dia 5 mm in 5 mm shank 100 long",
         "price": "₹ 2,844.00",
         "numericPrice": 2844,
-        "sku": "JBRS3160",
+        "sku": "MKTL3160",
         "available": false
       }
     ]
@@ -10575,7 +10575,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 65 HRC 4 Flutes LONG  PACK OF 1 - Dia 10 in 10 mm shank 75 long",
         "price": "₹ 5,670.00",
         "numericPrice": 5670,
-        "sku": "JBRS2412",
+        "sku": "MKTL2412",
         "available": true
       },
       {
@@ -10583,7 +10583,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide Endmill 65 HRC 4 Flutes LONG  PACK OF 1 - Dia 10 in 10 mm shank 100 long",
         "price": "₹ 6,318.00",
         "numericPrice": 6318,
-        "sku": "JBRS3165",
+        "sku": "MKTL3165",
         "available": false
       }
     ]
@@ -10676,7 +10676,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Endmill 65 HRC 4 Flutes LONG PACK OF 1 - Dia 12 in 12mm shank 75 long",
         "price": "₹ 7,452.00",
         "numericPrice": 7452,
-        "sku": "JBRS2413",
+        "sku": "MKTL2413",
         "available": true
       },
       {
@@ -10684,7 +10684,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Endmill 65 HRC 4 Flutes LONG PACK OF 1 - Dia 12 in 12 mm shank 100 long",
         "price": "₹ 9,012.00",
         "numericPrice": 9012,
-        "sku": "JBRS3166",
+        "sku": "MKTL3166",
         "available": false
       }
     ]
@@ -10771,7 +10771,7 @@ export const PRODUCTS: Product[] = [
         "title": "1mm Carbide Endmill 65 HRC 4 Flutes  PACK OF 1 - 1MM · PACK OF 1",
         "price": "₹ 1,164.00",
         "numericPrice": 1164,
-        "sku": "JBRS2401",
+        "sku": "MKTL2401",
         "available": true
       }
     ]
@@ -10857,7 +10857,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - 1.5 MM · PACK OF 1",
         "price": "₹ 1,164.00",
         "numericPrice": 1164,
-        "sku": "JBRS2402",
+        "sku": "MKTL2402",
         "available": true
       }
     ]
@@ -11633,7 +11633,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - 2 MM · PACK OF 1",
         "price": "₹ 1,164.00",
         "numericPrice": 1164,
-        "sku": "JBRS2403",
+        "sku": "MKTL2403",
         "available": true
       }
     ]
@@ -11719,7 +11719,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - 2.5 MM · PACK OF 1",
         "price": "₹ 1,164.00",
         "numericPrice": 1164,
-        "sku": "JBRS2404",
+        "sku": "MKTL2404",
         "available": true
       }
     ]
@@ -11997,7 +11997,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 mm Carbide Endmill 65 HRC 4 Flutes PACK OF 1 - 3.5 MM · PACK OF 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS2407",
+        "sku": "MKTL2407",
         "available": true
       }
     ]
@@ -12087,7 +12087,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 4mm in 4mm shank 50 long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3177",
+        "sku": "MKTL3177",
         "available": false
       },
       {
@@ -12095,7 +12095,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 4 mm in 4 mm shank 75 long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3178",
+        "sku": "MKTL3178",
         "available": false
       },
       {
@@ -12103,7 +12103,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 4 mm in 4 mm shank 100 long",
         "price": "₹ 1,572.00",
         "numericPrice": 1572,
-        "sku": "JBRS3179",
+        "sku": "MKTL3179",
         "available": true
       }
     ]
@@ -12193,7 +12193,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 6 mm in 6 mm shank 50 long",
         "price": "₹ 1,908.00",
         "numericPrice": 1908,
-        "sku": "JBRS3183",
+        "sku": "MKTL3183",
         "available": false
       },
       {
@@ -12201,7 +12201,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 6 mm in 6 mm shank 75 long",
         "price": "₹ 2,279.00",
         "numericPrice": 2279,
-        "sku": "JBRS3184",
+        "sku": "MKTL3184",
         "available": false
       },
       {
@@ -12209,7 +12209,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 6 mm in 6 mm shank 100 long",
         "price": "₹ 3,060.00",
         "numericPrice": 3060,
-        "sku": "JBRS3185",
+        "sku": "MKTL3185",
         "available": true
       }
     ]
@@ -12299,7 +12299,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 3 mm in 3 mm shank 50 long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3172",
+        "sku": "MKTL3172",
         "available": false
       },
       {
@@ -12307,7 +12307,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 3 mm in 4 mm shank 50 long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3175",
+        "sku": "MKTL3175",
         "available": false
       },
       {
@@ -12315,7 +12315,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 3 mm in 3 mm shank 75 long",
         "price": "₹ 1,824.00",
         "numericPrice": 1824,
-        "sku": "JBRS3173",
+        "sku": "MKTL3173",
         "available": true
       },
       {
@@ -12323,7 +12323,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 3 mm in 3 mm shank 100 long",
         "price": "₹ 1,439.00",
         "numericPrice": 1439,
-        "sku": "JBRS3174",
+        "sku": "MKTL3174",
         "available": true
       }
     ]
@@ -12693,7 +12693,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 2 MM · PACK OF 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3170",
+        "sku": "MKTL3170",
         "available": true
       }
     ]
@@ -12778,7 +12778,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 1 MM · PACK OF 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3168",
+        "sku": "MKTL3168",
         "available": true
       }
     ]
@@ -13191,7 +13191,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 8mm in 8mm shank 60 long",
         "price": "₹ 3,084.00",
         "numericPrice": 3084,
-        "sku": "JBRS3186",
+        "sku": "MKTL3186",
         "available": true
       },
       {
@@ -13199,7 +13199,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 8 mm in 8 mm shank 75 long",
         "price": "₹ 3,468.00",
         "numericPrice": 3468,
-        "sku": "JBRS3187",
+        "sku": "MKTL3187",
         "available": true
       },
       {
@@ -13207,7 +13207,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 8 mm in 8 mm shank 100 long",
         "price": "₹ 4,584.00",
         "numericPrice": 4584,
-        "sku": "JBRS3188",
+        "sku": "MKTL3188",
         "available": true
       }
     ]
@@ -13297,7 +13297,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 5mm in 5 mm shank 50 long",
         "price": "₹ 1,919.00",
         "numericPrice": 1919,
-        "sku": "JBRS3180",
+        "sku": "MKTL3180",
         "available": true
       },
       {
@@ -13305,7 +13305,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 5mm in 5 mm shank 75 long",
         "price": "₹ 2,279.00",
         "numericPrice": 2279,
-        "sku": "JBRS3181",
+        "sku": "MKTL3181",
         "available": true
       },
       {
@@ -13313,7 +13313,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 5mm in 5 mm shank 100 long",
         "price": "₹ 3,060.00",
         "numericPrice": 3060,
-        "sku": "JBRS3182",
+        "sku": "MKTL3182",
         "available": true
       }
     ]
@@ -13398,7 +13398,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 1.5 MM · PACK OF 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3169",
+        "sku": "MKTL3169",
         "available": true
       }
     ]
@@ -13483,7 +13483,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 2.5 MM · PACK OF 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3171",
+        "sku": "MKTL3171",
         "available": true
       }
     ]
@@ -13573,7 +13573,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 12 mm in 12 mm shank 75 mm long",
         "price": "₹ 6,599.00",
         "numericPrice": 6599,
-        "sku": "JBRS3191",
+        "sku": "MKTL3191",
         "available": true
       },
       {
@@ -13581,7 +13581,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 12 mm in 12 mm shank 100 mm long",
         "price": "₹ 8,544.00",
         "numericPrice": 8544,
-        "sku": "JBRS3192",
+        "sku": "MKTL3192",
         "available": true
       }
     ]
@@ -13671,7 +13671,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 10 mm in 10 mm shank 75 mm long",
         "price": "₹ 5,039.00",
         "numericPrice": 5039,
-        "sku": "JBRS3189",
+        "sku": "MKTL3189",
         "available": true
       },
       {
@@ -13679,7 +13679,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 10 mm in 10 mm shank 100 mm long",
         "price": "₹ 6,564.00",
         "numericPrice": 6564,
-        "sku": "JBRS3190",
+        "sku": "MKTL3190",
         "available": true
       }
     ]
@@ -13764,7 +13764,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 16 MM · PACK OF 1",
         "price": "₹ 15,336.00",
         "numericPrice": 15336,
-        "sku": "JBRS3194",
+        "sku": "MKTL3194",
         "available": true
       }
     ]
@@ -13849,7 +13849,7 @@ export const PRODUCTS: Product[] = [
         "title": "14 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 14 MM · PACK OF 1",
         "price": "₹ 11,891.00",
         "numericPrice": 11891,
-        "sku": "JBRS3193",
+        "sku": "MKTL3193",
         "available": true
       }
     ]
@@ -13934,7 +13934,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 mm Carbide ballnose 65 HRC 2 Flutes PACK OF 1 - 3.5 MM · PACK OF 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3176",
+        "sku": "MKTL3176",
         "available": true
       }
     ]
@@ -14017,7 +14017,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Endmill 4 flute different flute length and total length pack of 1 - D6XSH6-FL15-50L-4F",
         "price": "₹ 1,079.00",
         "numericPrice": 1079,
-        "sku": "JBRS3299",
+        "sku": "MKTL3299",
         "available": true
       },
       {
@@ -14025,7 +14025,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Endmill 4 flute different flute length and total length pack of 1 - D6XSH6-FL20-75L-4F",
         "price": "₹ 1,206.00",
         "numericPrice": 1206,
-        "sku": "JBRS3300",
+        "sku": "MKTL3300",
         "available": true
       },
       {
@@ -14033,7 +14033,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Endmill 4 flute different flute length and total length pack of 1 - D6X SHANK6 MM-FL38-100L-4F",
         "price": "₹ 1,559.00",
         "numericPrice": 1559,
-        "sku": "JBRS3301",
+        "sku": "MKTL3301",
         "available": false
       },
       {
@@ -14041,7 +14041,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Endmill 4 flute different flute length and total length pack of 1 - D6X SHANK6 MM-FL30-120L-4F",
         "price": "₹ 2,039.00",
         "numericPrice": 2039,
-        "sku": "JBRS3302",
+        "sku": "MKTL3302",
         "available": true
       }
     ]
@@ -14124,7 +14124,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Endmill 4 flute different flute length and total length pack of 1 - D4XSH4-FL10-50L-4F",
         "price": "₹ 743.00",
         "numericPrice": 743,
-        "sku": "JBRS3309",
+        "sku": "MKTL3309",
         "available": true
       },
       {
@@ -14132,7 +14132,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Endmill 4 flute different flute length and total length pack of 1 - D4X SHANK6 MM-FL9-50L-4F",
         "price": "₹ 959.00",
         "numericPrice": 959,
-        "sku": "JBRS3311",
+        "sku": "MKTL3311",
         "available": false
       },
       {
@@ -14140,7 +14140,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Endmill 4 flute different flute length and total length pack of 1 - D4X SHANK6 MM-FL16-75L-4F",
         "price": "₹ 1,152.00",
         "numericPrice": 1152,
-        "sku": "JBRS3313",
+        "sku": "MKTL3313",
         "available": false
       }
     ]
@@ -14225,7 +14225,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5,3,3.5 mm Endmill 6 mm shank pack of 1 - D2.5XShank 6mm -FL13-75L-4F",
         "price": "₹ 693.00",
         "numericPrice": 693,
-        "sku": "JBRS4835",
+        "sku": "MKTL4835",
         "available": true
       },
       {
@@ -14233,7 +14233,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5,3,3.5 mm Endmill 6 mm shank pack of 1 - D3XShank 6mm -FL12-75L-4F",
         "price": "₹ 693.00",
         "numericPrice": 693,
-        "sku": "JBRS4836",
+        "sku": "MKTL4836",
         "available": false
       },
       {
@@ -14241,7 +14241,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5,3,3.5 mm Endmill 6 mm shank pack of 1 - D3.5XShank 6mm -FL18-75L-4F",
         "price": "₹ 693.00",
         "numericPrice": 693,
-        "sku": "JBRS4837",
+        "sku": "MKTL4837",
         "available": true
       }
     ]
@@ -14324,7 +14324,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Endmill 4 flute different flute length and total length pack of 1 - D12XSH12-FL35-75L-4F",
         "price": "₹ 3,660.00",
         "numericPrice": 3660,
-        "sku": "JBRS3317",
+        "sku": "MKTL3317",
         "available": true
       },
       {
@@ -14332,7 +14332,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Endmill 4 flute different flute length and total length pack of 1 - D12XSH12-FL50-100L-4F",
         "price": "₹ 4,764.00",
         "numericPrice": 4764,
-        "sku": "JBRS3318",
+        "sku": "MKTL3318",
         "available": true
       },
       {
@@ -14340,7 +14340,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Endmill 4 flute different flute length and total length pack of 1 - D12XSH12-FL55-150L-4F",
         "price": "₹ 4,944.00",
         "numericPrice": 4944,
-        "sku": "JBRS3319",
+        "sku": "MKTL3319",
         "available": false
       }
     ]
@@ -14423,7 +14423,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Endmill 4 flute different flute length and total length pack of 1 - D8XSH8-FL20-60L-4F",
         "price": "₹ 1,512.00",
         "numericPrice": 1512,
-        "sku": "JBRS3303",
+        "sku": "MKTL3303",
         "available": true
       },
       {
@@ -14431,7 +14431,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Endmill 4 flute different flute length and total length pack of 1 - D8XSH8-FL24-75L-4F",
         "price": "₹ 1,679.00",
         "numericPrice": 1679,
-        "sku": "JBRS3304",
+        "sku": "MKTL3304",
         "available": false
       },
       {
@@ -14439,7 +14439,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Endmill 4 flute different flute length and total length pack of 1 - D8X SH8-FL45-100L-4F",
         "price": "₹ 2,028.00",
         "numericPrice": 2028,
-        "sku": "JBRS3305",
+        "sku": "MKTL3305",
         "available": false
       },
       {
@@ -14447,7 +14447,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Endmill 4 flute different flute length and total length pack of 1 - D8X SH8-FL35-100L-4F",
         "price": "₹ 2,016.00",
         "numericPrice": 2016,
-        "sku": "JBRS3307",
+        "sku": "MKTL3307",
         "available": false
       },
       {
@@ -14455,7 +14455,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Endmill 4 flute different flute length and total length pack of 1 - D8X SH8-FL50-150L-4F",
         "price": "₹ 2,754.00",
         "numericPrice": 2754,
-        "sku": "JBRS3308",
+        "sku": "MKTL3308",
         "available": true
       }
     ]
@@ -14538,7 +14538,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Endmill 4 flute different flute length and total length pack of 1 - D10XSH10-FL25-75L-4F",
         "price": "₹ 2,460.00",
         "numericPrice": 2460,
-        "sku": "JBRS3314",
+        "sku": "MKTL3314",
         "available": false
       },
       {
@@ -14546,7 +14546,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Endmill 4 flute different flute length and total length pack of 1 - D10XSH10-FL50-100L-4F",
         "price": "₹ 3,203.00",
         "numericPrice": 3203,
-        "sku": "JBRS3315",
+        "sku": "MKTL3315",
         "available": true
       }
     ]
@@ -14629,7 +14629,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Endmill 4 flute different flute length and total length pack of 1 - D5XShank 6mm -FL16-50L-4F",
         "price": "₹ 876.00",
         "numericPrice": 876,
-        "sku": "JBRS3320",
+        "sku": "MKTL3320",
         "available": true
       },
       {
@@ -14637,7 +14637,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Endmill 4 flute different flute length and total length pack of 1 - D5XShank 6mm -FL30-75L-4F",
         "price": "₹ 1,134.00",
         "numericPrice": 1134,
-        "sku": "JBRS3322",
+        "sku": "MKTL3322",
         "available": true
       },
       {
@@ -14645,7 +14645,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Endmill 4 flute different flute length and total length pack of 1 - D5XShank 6mm -FL40-120L-4F",
         "price": "₹ 1,308.00",
         "numericPrice": 1308,
-        "sku": "JBRS3323",
+        "sku": "MKTL3323",
         "available": true
       }
     ]
@@ -14728,7 +14728,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Endmill 4 flute different flute length and total length pack of 1 - D16XSH16-FL36-100L-4F",
         "price": "₹ 10,710.00",
         "numericPrice": 10710,
-        "sku": "JBRS3355",
+        "sku": "MKTL3355",
         "available": true
       },
       {
@@ -14736,7 +14736,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Endmill 4 flute different flute length and total length pack of 1 - D16XSH16-FL45-100L-4F",
         "price": "₹ 10,710.00",
         "numericPrice": 10710,
-        "sku": "JBRS3356",
+        "sku": "MKTL3356",
         "available": true
       },
       {
@@ -14744,7 +14744,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Endmill 4 flute different flute length and total length pack of 1 - D16XSH16-FL55-100L-4F",
         "price": "₹ 10,710.00",
         "numericPrice": 10710,
-        "sku": "JBRS3357",
+        "sku": "MKTL3357",
         "available": true
       },
       {
@@ -14752,7 +14752,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Endmill 4 flute different flute length and total length pack of 1 - D16XSH16-FL60-120L-4F",
         "price": "₹ 11,832.00",
         "numericPrice": 11832,
-        "sku": "JBRS3358",
+        "sku": "MKTL3358",
         "available": true
       },
       {
@@ -14760,7 +14760,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Endmill 4 flute different flute length and total length pack of 1 - D16XSH16-FL70-150L-4F",
         "price": "₹ 14,399.00",
         "numericPrice": 14399,
-        "sku": "JBRS3359",
+        "sku": "MKTL3359",
         "available": true
       },
       {
@@ -14768,7 +14768,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm Endmill 4 flute different flute length and total length pack of 1 - D16XSH16-FL75-150L-4F",
         "price": "₹ 11,460.00",
         "numericPrice": 11460,
-        "sku": "JBRS3360",
+        "sku": "MKTL3360",
         "available": false
       }
     ]
@@ -14856,7 +14856,7 @@ export const PRODUCTS: Product[] = [
         "title": "6.5 mm Endmill 8 mm shank 4 flute different flute length and total length pack of 1 - 6.5 MM (8 MM Shank)",
         "price": "₹ 1,572.00",
         "numericPrice": 1572,
-        "sku": "JBRS3325",
+        "sku": "MKTL3325",
         "available": true
       }
     ]
@@ -14944,7 +14944,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm 3 mm shank 4 flute 50 mm long hrc63 nano coating pack of 1 - 3 MM · Pack Of 1",
         "price": "₹ 684.00",
         "numericPrice": 684,
-        "sku": "JBRS4547",
+        "sku": "MKTL4547",
         "available": true
       }
     ]
@@ -15032,7 +15032,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm 4 mm shank 4 flute 50 mm long hrc63 nano coating pack of 1 - 3 MM (4 MM Shank)",
         "price": "₹ 684.00",
         "numericPrice": 684,
-        "sku": "JBRS4545",
+        "sku": "MKTL4545",
         "available": true
       }
     ]
@@ -15120,7 +15120,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm 4 mm shank 4 flute 50 mm long hrc63 nano coating pack of 1 - 1.5 MM (4 MM Shank)",
         "price": "₹ 684.00",
         "numericPrice": 684,
-        "sku": "JBRS4542",
+        "sku": "MKTL4542",
         "available": true
       }
     ]
@@ -15208,7 +15208,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm 4 mm shank 4 flute 50 mm long hrc63 nano coating pack of 1 - 1 MM (4 MM Shank)",
         "price": "₹ 684.00",
         "numericPrice": 684,
-        "sku": "JBRS4541",
+        "sku": "MKTL4541",
         "available": true
       }
     ]
@@ -15296,7 +15296,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm 4 mm shank 4 flute 50 mm long hrc63 nano coating pack of 1 - 2 MM (4 MM Shank)",
         "price": "₹ 684.00",
         "numericPrice": 684,
-        "sku": "JBRS4543",
+        "sku": "MKTL4543",
         "available": true
       }
     ]
@@ -15379,7 +15379,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 mm Endmill 4 flute different flute length and total length pack of 1 - D20XSH20-FL45-100L-4F",
         "price": "₹ 11,664.00",
         "numericPrice": 11664,
-        "sku": "JBRS3363",
+        "sku": "MKTL3363",
         "available": false
       },
       {
@@ -15387,7 +15387,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 mm Endmill 4 flute different flute length and total length pack of 1 - D20XSH20-FL50-112L-4F",
         "price": "₹ 12,150.00",
         "numericPrice": 12150,
-        "sku": "JBRS3364",
+        "sku": "MKTL3364",
         "available": false
       },
       {
@@ -15395,7 +15395,7 @@ export const PRODUCTS: Product[] = [
         "title": "20 mm Endmill 4 flute different flute length and total length pack of 1 - D20XSH20-FL70-100L-4F",
         "price": "₹ 16,140.00",
         "numericPrice": 16140,
-        "sku": "JBRS3365",
+        "sku": "MKTL3365",
         "available": true
       }
     ]
@@ -15483,7 +15483,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 mm 4 mm shank 4 flute 50 mm long hrc63 nano coating pack of 1 - 2.5 MM (4 MM Shank)",
         "price": "₹ 684.00",
         "numericPrice": 684,
-        "sku": "JBRS4544",
+        "sku": "MKTL4544",
         "available": true
       }
     ]
@@ -15571,7 +15571,7 @@ export const PRODUCTS: Product[] = [
         "title": "14 mm Endmill 14 mm shank 4 flute pack of 1 - 14 MM · Pack Of 1",
         "price": "₹ 6,062.00",
         "numericPrice": 6062,
-        "sku": "JBRS4838",
+        "sku": "MKTL4838",
         "available": true
       }
     ]
@@ -15654,7 +15654,7 @@ export const PRODUCTS: Product[] = [
         "title": "18 mm Endmill 4 flute different flute length and total length pack of 1 - D18XSH18-FL45-100L-4F",
         "price": "₹ 9,804.00",
         "numericPrice": 9804,
-        "sku": "JBRS3361",
+        "sku": "MKTL3361",
         "available": false
       },
       {
@@ -15662,7 +15662,7 @@ export const PRODUCTS: Product[] = [
         "title": "18 mm Endmill 4 flute different flute length and total length pack of 1 - D18XSH18-FL70-150L-4F",
         "price": "₹ 14,700.00",
         "numericPrice": 14700,
-        "sku": "JBRS3362",
+        "sku": "MKTL3362",
         "available": true
       }
     ]
@@ -15750,7 +15750,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 mm 4 mm shank 4 flute 50 mm long hrc63 nano coating pack of 1 - 3.5 MM (4 MM Shank)",
         "price": "₹ 684.00",
         "numericPrice": 684,
-        "sku": "JBRS4546",
+        "sku": "MKTL4546",
         "available": true
       }
     ]
@@ -15838,7 +15838,7 @@ export const PRODUCTS: Product[] = [
         "title": "13 mm Endmill 14 mm shank 4 flute different flute length and total length pack of 1 - 13 MM (14 MM Shank)",
         "price": "₹ 6,300.00",
         "numericPrice": 6300,
-        "sku": "JBRS3327",
+        "sku": "MKTL3327",
         "available": true
       }
     ]
@@ -15933,7 +15933,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm 3 flute endmill 50/75 mm long DLC coated pack of 1 - 50 mm Long",
         "price": "₹ 591.00",
         "numericPrice": 591,
-        "sku": "JBRS2100",
+        "sku": "MKTL2100",
         "available": true
       },
       {
@@ -15941,7 +15941,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm 3 flute endmill 50/75 mm long DLC coated pack of 1 - 75 mm Long",
         "price": "₹ 924.00",
         "numericPrice": 924,
-        "sku": "JBRS2101",
+        "sku": "MKTL2101",
         "available": true
       },
       {
@@ -15949,7 +15949,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm 3 flute endmill 50/75 mm long DLC coated pack of 1 - 100 mm Long",
         "price": "₹ 1,214.00",
         "numericPrice": 1214,
-        "sku": "JBRS3048",
+        "sku": "MKTL3048",
         "available": true
       },
       {
@@ -15957,7 +15957,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm 3 flute endmill 50/75 mm long DLC coated pack of 1 - 150 MM Long",
         "price": "₹ 1,930.00",
         "numericPrice": 1930,
-        "sku": "JBRS2394",
+        "sku": "MKTL2394",
         "available": true
       }
     ]
@@ -16052,7 +16052,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm 3 flute endmill 60/100 mm long DLC coated pack of 1 - 60 mm Long",
         "price": "₹ 1,202.00",
         "numericPrice": 1202,
-        "sku": "JBRS2102",
+        "sku": "MKTL2102",
         "available": true
       },
       {
@@ -16060,7 +16060,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm 3 flute endmill 60/100 mm long DLC coated pack of 1 - 100 mm Long",
         "price": "₹ 3,241.00",
         "numericPrice": 3241,
-        "sku": "JBRS2103",
+        "sku": "MKTL2103",
         "available": true
       },
       {
@@ -16068,7 +16068,7 @@ export const PRODUCTS: Product[] = [
         "title": "8mm 3 flute endmill 60/100 mm long DLC coated pack of 1 - 150 mm Long",
         "price": "₹ 3,184.00",
         "numericPrice": 3184,
-        "sku": "JBRS2395",
+        "sku": "MKTL2395",
         "available": true
       }
     ]
@@ -16163,7 +16163,7 @@ export const PRODUCTS: Product[] = [
         "title": "10mm 3 flute endmill 75/100 mm long DLC coated pack of 1 - 75 mm Long",
         "price": "₹ 2,314.00",
         "numericPrice": 2314,
-        "sku": "JBRS2104",
+        "sku": "MKTL2104",
         "available": true
       },
       {
@@ -16171,7 +16171,7 @@ export const PRODUCTS: Product[] = [
         "title": "10mm 3 flute endmill 75/100 mm long DLC coated pack of 1 - 100 mm Long",
         "price": "₹ 3,241.00",
         "numericPrice": 3241,
-        "sku": "JBRS2105",
+        "sku": "MKTL2105",
         "available": true
       },
       {
@@ -16179,7 +16179,7 @@ export const PRODUCTS: Product[] = [
         "title": "10mm 3 flute endmill 75/100 mm long DLC coated pack of 1 - 150 mm Long",
         "price": "₹ 4,890.00",
         "numericPrice": 4890,
-        "sku": "JBRS2396",
+        "sku": "MKTL2396",
         "available": true
       }
     ]
@@ -16274,7 +16274,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm 3 flute endmill 75/100 mm long DLC coated pack of 1 - 75 mm Long",
         "price": "₹ 3,355.00",
         "numericPrice": 3355,
-        "sku": "JBRS2106",
+        "sku": "MKTL2106",
         "available": true
       },
       {
@@ -16282,7 +16282,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm 3 flute endmill 75/100 mm long DLC coated pack of 1 - 100 mm Long",
         "price": "₹ 4,632.00",
         "numericPrice": 4632,
-        "sku": "JBRS2107",
+        "sku": "MKTL2107",
         "available": true
       },
       {
@@ -16290,7 +16290,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm 3 flute endmill 75/100 mm long DLC coated pack of 1 - 150 mm Long",
         "price": "₹ 6,975.00",
         "numericPrice": 6975,
-        "sku": "JBRS2397",
+        "sku": "MKTL2397",
         "available": true
       }
     ]
@@ -16378,7 +16378,7 @@ export const PRODUCTS: Product[] = [
         "title": "4mm 3 flute endmill DLC coated pack of 1 - 4MM · Pack Of 1",
         "price": "₹ 282.00",
         "numericPrice": 282,
-        "sku": "JBRS2098",
+        "sku": "MKTL2098",
         "available": true
       }
     ]
@@ -16466,7 +16466,7 @@ export const PRODUCTS: Product[] = [
         "title": "3mm 3 flute endmill DLC coated pack of 1 - 3MM · Pack Of 1",
         "price": "₹ 282.00",
         "numericPrice": 282,
-        "sku": "JBRS2097",
+        "sku": "MKTL2097",
         "available": true
       }
     ]
@@ -16560,7 +16560,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm 3 flute endmill 100/150 mm long DLC coated pack of 1 - 100 MM LONG",
         "price": "₹ 8,246.00",
         "numericPrice": 8246,
-        "sku": "JBRS2108",
+        "sku": "MKTL2108",
         "available": false
       },
       {
@@ -16568,7 +16568,7 @@ export const PRODUCTS: Product[] = [
         "title": "16 mm 3 flute endmill 100/150 mm long DLC coated pack of 1 - 150 MM LONG",
         "price": "₹ 11,999.00",
         "numericPrice": 11999,
-        "sku": "JBRS2398",
+        "sku": "MKTL2398",
         "available": true
       }
     ]
@@ -16656,7 +16656,7 @@ export const PRODUCTS: Product[] = [
         "title": "5mm 3 flute endmill DLC coated pack of 1 - 5MM · Pack Of 1",
         "price": "₹ 591.00",
         "numericPrice": 591,
-        "sku": "JBRS2099",
+        "sku": "MKTL2099",
         "available": true
       }
     ]
@@ -16744,7 +16744,7 @@ export const PRODUCTS: Product[] = [
         "title": "1mm 3 flute endmill DLC coated pack of 1 - 1MM · Pack Of 1",
         "price": "₹ 282.00",
         "numericPrice": 282,
-        "sku": "JBRS2390",
+        "sku": "MKTL2390",
         "available": true
       }
     ]
@@ -16832,7 +16832,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm 3 flute endmill DLC coated pack of 1 - 2 MM · Pack Of 1",
         "price": "₹ 282.00",
         "numericPrice": 282,
-        "sku": "JBRS2392",
+        "sku": "MKTL2392",
         "available": true
       }
     ]
@@ -16920,7 +16920,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5mm 3 flute endmill DLC coated pack of 1 - 1.5MM · Pack Of 1",
         "price": "₹ 282.00",
         "numericPrice": 282,
-        "sku": "JBRS2391",
+        "sku": "MKTL2391",
         "available": true
       }
     ]
@@ -17008,7 +17008,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 mm 3 flute endmill DLC coated pack of 1 - 2.5 MM · Pack Of 1",
         "price": "₹ 282.00",
         "numericPrice": 282,
-        "sku": "JBRS2393",
+        "sku": "MKTL2393",
         "available": true
       }
     ]
@@ -17105,7 +17105,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 2 flute cutter 45/55 hrc pack of 1 - 55 HRC BRONZE COATED 50 LONG",
         "price": "₹ 330.00",
         "numericPrice": 330,
-        "sku": "JBRS3056",
+        "sku": "MKTL3056",
         "available": true
       },
       {
@@ -17113,7 +17113,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 2 flute cutter 45/55 hrc pack of 1 - 45 HRC BLACK COATED 50 LONG",
         "price": "₹ 310.00",
         "numericPrice": 310,
-        "sku": "JBRS3372",
+        "sku": "MKTL3372",
         "available": true
       },
       {
@@ -17121,7 +17121,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 2 flute cutter 45/55 hrc pack of 1 - 45 HRC PURPLE COATED 50 LONG",
         "price": "₹ 310.00",
         "numericPrice": 310,
-        "sku": "JBRS3373",
+        "sku": "MKTL3373",
         "available": true
       },
       {
@@ -17129,7 +17129,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 2 flute cutter 45/55 hrc pack of 1 - 55 HRC BRONZE COATED 150 LONG",
         "price": "₹ 850.00",
         "numericPrice": 850,
-        "sku": "JBRS3580",
+        "sku": "MKTL3580",
         "available": false
       },
       {
@@ -17137,7 +17137,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 2 flute cutter 45/55 hrc pack of 1 - 45 HRC Purple CORNER RADIUS 0.5 -150 long",
         "price": "₹ 850.00",
         "numericPrice": 850,
-        "sku": "JBRS3581",
+        "sku": "MKTL3581",
         "available": true
       }
     ]
@@ -17235,7 +17235,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 2 flute cutter 45/55 hrc pack of 1 - 45 HRC PURPLE -50 MM LONG",
         "price": "₹ 693.00",
         "numericPrice": 693,
-        "sku": "JBRS3264",
+        "sku": "MKTL3264",
         "available": true
       },
       {
@@ -17243,7 +17243,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 2 flute cutter 45/55 hrc pack of 1 - 55 HRC BRONZE -50 MM LONG",
         "price": "₹ 793.00",
         "numericPrice": 793,
-        "sku": "JBRS3057",
+        "sku": "MKTL3057",
         "available": true
       },
       {
@@ -17251,7 +17251,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 2 flute cutter 45/55 hrc pack of 1 - 45 HRC BLACK -50 MM LONG",
         "price": "₹ 693.00",
         "numericPrice": 693,
-        "sku": "JBRS3351",
+        "sku": "MKTL3351",
         "available": true
       }
     ]
@@ -17347,7 +17347,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 MM 2 flute cutter 45 hrc - 45 Hrc Black- 50 mm Long pack of 2",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS3593",
+        "sku": "MKTL3593",
         "available": true
       },
       {
@@ -17355,7 +17355,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 MM 2 flute cutter 45 hrc - 45 Hrc Purple 50 mm long pack of 2",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS3594",
+        "sku": "MKTL3594",
         "available": true
       },
       {
@@ -17363,7 +17363,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 MM 2 flute cutter 45 hrc - Uncoated 50 mm long pack of 2",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS3596",
+        "sku": "MKTL3596",
         "available": false
       },
       {
@@ -17371,7 +17371,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 MM 2 flute cutter 45 hrc - 55 Hrc bronze  75 mm long pack of 1",
         "price": "₹ 325.00",
         "numericPrice": 325,
-        "sku": "JBRS3597",
+        "sku": "MKTL3597",
         "available": true
       }
     ]
@@ -17459,7 +17459,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm2 flute cutter 3 MM SHANK 55 hrc pack of 2 - 3 MM · Pack Of 2",
         "price": "₹ 440.00",
         "numericPrice": 440,
-        "sku": "JBRS3590",
+        "sku": "MKTL3590",
         "available": true
       }
     ]
@@ -17546,7 +17546,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 MM 2 flute cutter in 10 mm shank 45/55 hrc pack of 1 - 100 MM LONG HRC45 PURPLE",
         "price": "₹ 1,652.00",
         "numericPrice": 1652,
-        "sku": "JBRS3564",
+        "sku": "MKTL3564",
         "available": true
       },
       {
@@ -17554,7 +17554,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 MM 2 flute cutter in 10 mm shank 45/55 hrc pack of 1 - 150 MM LONG HRC45 PURPLE",
         "price": "₹ 2,478.00",
         "numericPrice": 2478,
-        "sku": "JBRS3565",
+        "sku": "MKTL3565",
         "available": true
       }
     ]
@@ -17642,7 +17642,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 MM 2 flute cutter 45 hrc pack of 2 - 4 mm shank 45 Hrc purple -50 mm Long",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS3587",
+        "sku": "MKTL3587",
         "available": true
       }
     ]
@@ -17729,7 +17729,7 @@ export const PRODUCTS: Product[] = [
         "title": "7 MM 2 flute cutter in 8 mm shank 55 hrc pack of 1 - 60 MM LONG HRC55 BRONZE",
         "price": "₹ 1,200.00",
         "numericPrice": 1200,
-        "sku": "JBRS3349",
+        "sku": "MKTL3349",
         "available": true
       },
       {
@@ -17737,7 +17737,7 @@ export const PRODUCTS: Product[] = [
         "title": "7 MM 2 flute cutter in 8 mm shank 55 hrc pack of 1 - 75 MM LONG HRC55 BRONZE",
         "price": "₹ 1,400.00",
         "numericPrice": 1400,
-        "sku": "JBRS3386",
+        "sku": "MKTL3386",
         "available": true
       }
     ]
@@ -17824,7 +17824,7 @@ export const PRODUCTS: Product[] = [
         "title": "9 MM 2 flute cutter in 10 mm shank 45/55 hrc total length 75 mm pack of 1 - UNCOATED",
         "price": "₹ 1,652.00",
         "numericPrice": 1652,
-        "sku": "JBRS3389",
+        "sku": "MKTL3389",
         "available": true
       },
       {
@@ -17832,7 +17832,7 @@ export const PRODUCTS: Product[] = [
         "title": "9 MM 2 flute cutter in 10 mm shank 45/55 hrc total length 75 mm pack of 1 - HRC45 Black Coated",
         "price": "₹ 1,652.00",
         "numericPrice": 1652,
-        "sku": "JBRS3390",
+        "sku": "MKTL3390",
         "available": true
       },
       {
@@ -17840,7 +17840,7 @@ export const PRODUCTS: Product[] = [
         "title": "9 MM 2 flute cutter in 10 mm shank 45/55 hrc total length 75 mm pack of 1 - HRC 55 Bronze Coated",
         "price": "₹ 1,852.00",
         "numericPrice": 1852,
-        "sku": "JBRS3391",
+        "sku": "MKTL3391",
         "available": true
       }
     ]
@@ -17927,7 +17927,7 @@ export const PRODUCTS: Product[] = [
         "title": "13 MM 2 flute cutter in 14 mm shank 55 hrc pack of 1 - 13 MM (14 MM Shank)",
         "price": "₹ 3,319.00",
         "numericPrice": 3319,
-        "sku": "JBRS3294",
+        "sku": "MKTL3294",
         "available": true
       }
     ]
@@ -18018,7 +18018,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm 4 flute Ballnose 55 hrc pack of 1 - 50 mm long",
         "price": "₹ 465.00",
         "numericPrice": 465,
-        "sku": "JBRS3249",
+        "sku": "MKTL3249",
         "available": false
       },
       {
@@ -18026,7 +18026,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm 4 flute Ballnose 55 hrc pack of 1 - 75 mm long",
         "price": "₹ 917.00",
         "numericPrice": 917,
-        "sku": "JBRS3250",
+        "sku": "MKTL3250",
         "available": true
       },
       {
@@ -18034,7 +18034,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm 4 flute Ballnose 55 hrc pack of 1 - 100 mm long",
         "price": "₹ 1,029.00",
         "numericPrice": 1029,
-        "sku": "JBRS3251",
+        "sku": "MKTL3251",
         "available": true
       }
     ]
@@ -18120,7 +18120,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm 4 flute Ballnose 55 hrc pack of 1 - 3 MM · Pack Of 1",
         "price": "₹ 465.00",
         "numericPrice": 465,
-        "sku": "JBRS3248",
+        "sku": "MKTL3248",
         "available": true
       }
     ]
@@ -18214,7 +18214,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 4 flute Ballnose 55 hrc pack of 1 - 60 mm long",
         "price": "₹ 1,820.00",
         "numericPrice": 1820,
-        "sku": "JBRS3256",
+        "sku": "MKTL3256",
         "available": true
       },
       {
@@ -18222,7 +18222,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 4 flute Ballnose 55 hrc pack of 1 - 75 mm long",
         "price": "₹ 2,507.00",
         "numericPrice": 2507,
-        "sku": "JBRS3257",
+        "sku": "MKTL3257",
         "available": true
       },
       {
@@ -18230,7 +18230,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 4 flute Ballnose 55 hrc pack of 1 - 75 mm long extra flute length 30 mm",
         "price": "₹ 2,507.00",
         "numericPrice": 2507,
-        "sku": "JBRS4760",
+        "sku": "MKTL4760",
         "available": true
       },
       {
@@ -18238,7 +18238,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 4 flute Ballnose 55 hrc pack of 1 - 100 mm long",
         "price": "₹ 3,219.00",
         "numericPrice": 3219,
-        "sku": "JBRS3258",
+        "sku": "MKTL3258",
         "available": true
       },
       {
@@ -18246,7 +18246,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm 4 flute Ballnose 55 hrc pack of 1 - 150 mm long",
         "price": "₹ 4,882.00",
         "numericPrice": 4882,
-        "sku": "JBRS3259",
+        "sku": "MKTL3259",
         "available": false
       }
     ]
@@ -18332,7 +18332,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm 4 flute Ballnose 55 hrc pack of 1 - 1 MM · Pack Of 1",
         "price": "₹ 465.00",
         "numericPrice": 465,
-        "sku": "JBRS3244",
+        "sku": "MKTL3244",
         "available": true
       }
     ]
@@ -18418,7 +18418,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm 4 flute Ballnose 55 hrc pack of 1 - 2 MM · Pack Of 1",
         "price": "₹ 465.00",
         "numericPrice": 465,
-        "sku": "JBRS3246",
+        "sku": "MKTL3246",
         "available": true
       }
     ]
@@ -18513,7 +18513,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 4 flute Ballnose 55 hrc pack of 1 - 75 mm long",
         "price": "₹ 1,530.00",
         "numericPrice": 1530,
-        "sku": "JBRS3254",
+        "sku": "MKTL3254",
         "available": true
       },
       {
@@ -18521,7 +18521,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 4 flute Ballnose 55 hrc pack of 1 - 100 mm long",
         "price": "₹ 1,979.00",
         "numericPrice": 1979,
-        "sku": "JBRS3255",
+        "sku": "MKTL3255",
         "available": true
       },
       {
@@ -18529,7 +18529,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm 4 flute Ballnose 55 hrc pack of 1 - 50 mm long",
         "price": "₹ 923.00",
         "numericPrice": 923,
-        "sku": "JBRS4297",
+        "sku": "MKTL4297",
         "available": true
       }
     ]
@@ -18615,7 +18615,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm 4 flute Ballnose 55 hrc pack of 1 - 1.5 MM · Pack Of 1",
         "price": "₹ 465.00",
         "numericPrice": 465,
-        "sku": "JBRS3245",
+        "sku": "MKTL3245",
         "available": true
       }
     ]
@@ -18706,7 +18706,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm 4 flute Ballnose 55 hrc pack of 1 - 50 mm long",
         "price": "₹ 923.00",
         "numericPrice": 923,
-        "sku": "JBRS3252",
+        "sku": "MKTL3252",
         "available": false
       },
       {
@@ -18714,7 +18714,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm 4 flute Ballnose 55 hrc pack of 1 - 75 mm long",
         "price": "₹ 1,530.00",
         "numericPrice": 1530,
-        "sku": "JBRS3253",
+        "sku": "MKTL3253",
         "available": true
       }
     ]
@@ -18800,7 +18800,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm 4 flute Ballnose 55 hrc -100 mm long pack of 1 - 10 MM · Pack Of 1",
         "price": "₹ 3,325.00",
         "numericPrice": 3325,
-        "sku": "JBRS3260",
+        "sku": "MKTL3260",
         "available": true
       }
     ]
@@ -18886,7 +18886,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm 4 flute Ballnose 55 hrc  pack of 1 - BN-R6-FL24-D12-75L-4F",
         "price": "₹ 4,618.00",
         "numericPrice": 4618,
-        "sku": "JBRS4761",
+        "sku": "MKTL4761",
         "available": true
       },
       {
@@ -18894,7 +18894,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm 4 flute Ballnose 55 hrc  pack of 1 - BN-R6-24-D12-100L-4F",
         "price": "₹ 6,914.00",
         "numericPrice": 6914,
-        "sku": "JBRS3261",
+        "sku": "MKTL3261",
         "available": true
       }
     ]
@@ -18980,7 +18980,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 mm 4 flute Ballnose 55 hrc pack of 1 - 2.5 MM · Pack Of 1",
         "price": "₹ 465.00",
         "numericPrice": 465,
-        "sku": "JBRS3247",
+        "sku": "MKTL3247",
         "available": true
       }
     ]
@@ -19071,7 +19071,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 12MM TOTAL LENGTH 45MM",
         "price": "₹ 600.00",
         "numericPrice": 600,
-        "sku": "JBRS1275",
+        "sku": "MKTL1275",
         "available": true
       },
       {
@@ -19079,7 +19079,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 17MM TOTAL LENGTH 45MM",
         "price": "₹ 600.00",
         "numericPrice": 600,
-        "sku": "JBRS1276",
+        "sku": "MKTL1276",
         "available": true
       },
       {
@@ -19087,7 +19087,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 22MM TOTAL LENGTH 45MM",
         "price": "₹ 768.00",
         "numericPrice": 768,
-        "sku": "JBRS1277",
+        "sku": "MKTL1277",
         "available": true
       },
       {
@@ -19095,7 +19095,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 25MM TOTAL LENGTH 50MM",
         "price": "₹ 625.00",
         "numericPrice": 625,
-        "sku": "JBRS1278",
+        "sku": "MKTL1278",
         "available": true
       },
       {
@@ -19103,7 +19103,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 30MM TOTAL LENGTH 53MM",
         "price": "₹ 871.00",
         "numericPrice": 871,
-        "sku": "JBRS1279",
+        "sku": "MKTL1279",
         "available": true
       }
     ]
@@ -19194,7 +19194,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 25 TOTAL LENGTH 50",
         "price": "₹ 1,170.00",
         "numericPrice": 1170,
-        "sku": "JBRS1281",
+        "sku": "MKTL1281",
         "available": true
       },
       {
@@ -19202,7 +19202,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 32 TOTAL LENGTH 60",
         "price": "₹ 2,040.00",
         "numericPrice": 2040,
-        "sku": "JBRS1282",
+        "sku": "MKTL1282",
         "available": true
       },
       {
@@ -19210,7 +19210,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 40 TOTAL LENGTH 75",
         "price": "₹ 2,855.00",
         "numericPrice": 2855,
-        "sku": "JBRS1283",
+        "sku": "MKTL1283",
         "available": true
       },
       {
@@ -19218,7 +19218,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Single Flute Endmill Carbide Pack Of 1 - Flute Length 50 total Length 100 mm",
         "price": "₹ 1,674.00",
         "numericPrice": 1674,
-        "sku": "JBRS4295",
+        "sku": "MKTL4295",
         "available": false
       }
     ]
@@ -19310,7 +19310,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3 mm Shank Dia Carbide Pack Of 1 - FLUTE LENGTH 12MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS4452",
+        "sku": "MKTL4452",
         "available": true
       },
       {
@@ -19318,7 +19318,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3 mm Shank Dia Carbide Pack Of 1 - FLUTE LENGTH 17MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS4453",
+        "sku": "MKTL4453",
         "available": true
       },
       {
@@ -19326,7 +19326,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3 mm Shank Dia Carbide Pack Of 1 - FLUTE LENGTH 22 TOTAL LENGTH 45MM",
         "price": "₹ 407.00",
         "numericPrice": 407,
-        "sku": "JBRS4454",
+        "sku": "MKTL4454",
         "available": true
       },
       {
@@ -19334,7 +19334,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3 mm Shank Dia Carbide Pack Of 1 - FLUTE LENGTH 25MM TOTAL LENGTH 50 MM",
         "price": "₹ 462.00",
         "numericPrice": 462,
-        "sku": "JBRS4296",
+        "sku": "MKTL4296",
         "available": true
       },
       {
@@ -19342,7 +19342,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3 mm Shank Dia Carbide Pack Of 1 - FLUTE LENGTH 28MM TOTAL LENGTH 55MM",
         "price": "₹ 544.00",
         "numericPrice": 544,
-        "sku": "JBRS4455",
+        "sku": "MKTL4455",
         "available": true
       },
       {
@@ -19350,7 +19350,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3 mm Shank Dia Carbide Pack Of 1 - FLUTE LENGTH 8MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS4451",
+        "sku": "MKTL4451",
         "available": true
       },
       {
@@ -19358,7 +19358,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3 mm Shank Dia Carbide Pack Of 1 - FLUTE LENGTH 15 MM TOTAL LENGTH 38 MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS4581",
+        "sku": "MKTL4581",
         "available": true
       }
     ]
@@ -19451,7 +19451,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D3-SH3.175-FL8-38L",
         "price": "₹ 392.00",
         "numericPrice": 392,
-        "sku": "JBRS4611",
+        "sku": "MKTL4611",
         "available": false
       },
       {
@@ -19459,7 +19459,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D3-SH3.175-FL22-45L",
         "price": "₹ 522.00",
         "numericPrice": 522,
-        "sku": "JBRS4612",
+        "sku": "MKTL4612",
         "available": false
       },
       {
@@ -19467,7 +19467,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D4-SH4-FL25-50L",
         "price": "₹ 651.00",
         "numericPrice": 651,
-        "sku": "JBRS4613",
+        "sku": "MKTL4613",
         "available": true
       },
       {
@@ -19475,7 +19475,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D4-SH4-FL32-60L",
         "price": "₹ 880.00",
         "numericPrice": 880,
-        "sku": "JBRS4614",
+        "sku": "MKTL4614",
         "available": true
       },
       {
@@ -19483,7 +19483,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D5-SH5-FL22-50L",
         "price": "₹ 1,043.00",
         "numericPrice": 1043,
-        "sku": "JBRS4615",
+        "sku": "MKTL4615",
         "available": false
       },
       {
@@ -19491,7 +19491,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D6-SH6-FL25-50L",
         "price": "₹ 1,206.00",
         "numericPrice": 1206,
-        "sku": "JBRS4616",
+        "sku": "MKTL4616",
         "available": true
       },
       {
@@ -19499,7 +19499,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D6-SH6-FL42-70L",
         "price": "₹ 1,402.00",
         "numericPrice": 1402,
-        "sku": "JBRS4617",
+        "sku": "MKTL4617",
         "available": true
       },
       {
@@ -19507,7 +19507,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D8-SH8-FL25-60L",
         "price": "₹ 2,183.00",
         "numericPrice": 2183,
-        "sku": "JBRS4618",
+        "sku": "MKTL4618",
         "available": true
       },
       {
@@ -19515,7 +19515,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D8-SH8-FL42-80L",
         "price": "₹ 2,768.00",
         "numericPrice": 2768,
-        "sku": "JBRS4619",
+        "sku": "MKTL4619",
         "available": true
       },
       {
@@ -19523,7 +19523,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D10-SH10-FL32-70L",
         "price": "₹ 3,453.00",
         "numericPrice": 3453,
-        "sku": "JBRS4620",
+        "sku": "MKTL4620",
         "available": true
       },
       {
@@ -19531,7 +19531,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D10-SH10-FL52-100L",
         "price": "₹ 5,277.00",
         "numericPrice": 5277,
-        "sku": "JBRS4621",
+        "sku": "MKTL4621",
         "available": true
       },
       {
@@ -19539,7 +19539,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D12-SH12-FL32-70L",
         "price": "₹ 4,951.00",
         "numericPrice": 4951,
-        "sku": "JBRS4622",
+        "sku": "MKTL4622",
         "available": true
       },
       {
@@ -19547,7 +19547,7 @@ export const PRODUCTS: Product[] = [
         "title": "Single flute endmill for aluminium pack of 1 - EN-D12-SH12-FL52-100L",
         "price": "₹ 6,287.00",
         "numericPrice": 6287,
-        "sku": "JBRS4623",
+        "sku": "MKTL4623",
         "available": true
       }
     ]
@@ -19639,7 +19639,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm Single Flute Endmill Carbide pack of 1 - FLUTE LENGTH 6MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1265",
+        "sku": "MKTL1265",
         "available": true
       },
       {
@@ -19647,7 +19647,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm Single Flute Endmill Carbide pack of 1 - FLUTE LENGTH 12MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1266",
+        "sku": "MKTL1266",
         "available": true
       }
     ]
@@ -19739,7 +19739,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.175 mm  1/8\" inch Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 17MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1271",
+        "sku": "MKTL1271",
         "available": true
       },
       {
@@ -19747,7 +19747,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.175 mm  1/8\" inch Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 28 MM TOTAL LENGTH 55MM",
         "price": "₹ 572.00",
         "numericPrice": 572,
-        "sku": "JBRS1274",
+        "sku": "MKTL1274",
         "available": true
       }
     ]
@@ -19839,7 +19839,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3.175 Shank dia Pack Of 1 - FLUTE LENGTH 8MM TOTAL LENGTH 38MM",
         "price": "₹ 407.00",
         "numericPrice": 407,
-        "sku": "JBRS1269",
+        "sku": "MKTL1269",
         "available": true
       },
       {
@@ -19847,7 +19847,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3.175 Shank dia Pack Of 1 - FLUTE LENGTH 12MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1270",
+        "sku": "MKTL1270",
         "available": true
       },
       {
@@ -19855,7 +19855,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3.175 Shank dia Pack Of 1 - FLUTE LENGTH 17MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1272",
+        "sku": "MKTL1272",
         "available": false
       },
       {
@@ -19863,7 +19863,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Single Flute Endmill 3.175 Shank dia Pack Of 1 - FLUTE LENGTH 22MM TOTAL LENGTH 45MM",
         "price": "₹ 407.00",
         "numericPrice": 407,
-        "sku": "JBRS1273",
+        "sku": "MKTL1273",
         "available": false
       }
     ]
@@ -19958,7 +19958,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 8MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1267",
+        "sku": "MKTL1267",
         "available": true
       },
       {
@@ -19966,7 +19966,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 17MM TOTAL LENGTH 38MM",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1268",
+        "sku": "MKTL1268",
         "available": true
       }
     ]
@@ -20061,7 +20061,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm Single Flute Endmill Carbide flute length 3.5 mm pack of 1 - 1 MM · Pack Of 1",
         "price": "₹ 354.00",
         "numericPrice": 354,
-        "sku": "JBRS1264",
+        "sku": "MKTL1264",
         "available": true
       }
     ]
@@ -20152,7 +20152,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 25 TOTAL LENGTH 50",
         "price": "₹ 2,006.00",
         "numericPrice": 2006,
-        "sku": "JBRS1284",
+        "sku": "MKTL1284",
         "available": false
       },
       {
@@ -20160,7 +20160,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Single Flute Endmill Carbide Pack Of 1 - FLUTE LENGTH 42 TOTAL LENGTH 80",
         "price": "₹ 3,942.00",
         "numericPrice": 3942,
-        "sku": "JBRS1286",
+        "sku": "MKTL1286",
         "available": true
       }
     ]
@@ -20251,7 +20251,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Single Flute Endmill Carbide Pack Of 1 - Flute Length 30 Total Length 70",
         "price": "₹ 4,212.00",
         "numericPrice": 4212,
-        "sku": "JBRS4178",
+        "sku": "MKTL4178",
         "available": true
       },
       {
@@ -20259,7 +20259,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Single Flute Endmill Carbide Pack Of 1 - Flute Length 50 Total Length 90",
         "price": "₹ 3,872.00",
         "numericPrice": 3872,
-        "sku": "JBRS4179",
+        "sku": "MKTL4179",
         "available": true
       }
     ]
@@ -20350,7 +20350,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Uncoated endmill pack of 1 - 2 FLUTE 50 LONG PACK OF 1",
         "price": "₹ 719.00",
         "numericPrice": 719,
-        "sku": "JBRS3428",
+        "sku": "MKTL3428",
         "available": true
       },
       {
@@ -20358,7 +20358,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Uncoated endmill pack of 1 - 3 FLUTE 50 LONG PACK OF 1",
         "price": "₹ 688.00",
         "numericPrice": 688,
-        "sku": "JBRS3429",
+        "sku": "MKTL3429",
         "available": true
       },
       {
@@ -20366,7 +20366,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Uncoated endmill pack of 1 - left hand flute 3 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 912.00",
         "numericPrice": 912,
-        "sku": "JBRS3430",
+        "sku": "MKTL3430",
         "available": false
       },
       {
@@ -20374,7 +20374,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Uncoated endmill pack of 1 - left hand flute 3 FLUTE 100 LONG PACK OF 1",
         "price": "₹ 912.00",
         "numericPrice": 912,
-        "sku": "JBRS3474",
+        "sku": "MKTL3474",
         "available": true
       },
       {
@@ -20382,7 +20382,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Uncoated endmill pack of 1 - 2 FLUTE 60 LONG PACK OF 1",
         "price": "₹ 696.00",
         "numericPrice": 696,
-        "sku": "JBRS3472",
+        "sku": "MKTL3472",
         "available": false
       },
       {
@@ -20390,7 +20390,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Uncoated endmill pack of 1 - 4 FLUTE 50 LONG PACK OF 1",
         "price": "₹ 696.00",
         "numericPrice": 696,
-        "sku": "JBRS3473",
+        "sku": "MKTL3473",
         "available": false
       }
     ]
@@ -20477,7 +20477,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm unocated endmill 4/6 mm shank - 3 mm 2 flute 4 mm shank pack of 2",
         "price": "₹ 540.00",
         "numericPrice": 540,
-        "sku": "JBRS3423",
+        "sku": "MKTL3423",
         "available": false
       },
       {
@@ -20485,7 +20485,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm unocated endmill 4/6 mm shank - 3 mm 3 flute 6 mm shank pack of 1",
         "price": "₹ 732.00",
         "numericPrice": 732,
-        "sku": "JBRS3978",
+        "sku": "MKTL3978",
         "available": true
       }
     ]
@@ -20576,7 +20576,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Uncoated endmill pack of 1 - 3 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 2,676.00",
         "numericPrice": 2676,
-        "sku": "JBRS3440",
+        "sku": "MKTL3440",
         "available": false
       },
       {
@@ -20584,7 +20584,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Uncoated endmill pack of 1 - 4 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 2,676.00",
         "numericPrice": 2676,
-        "sku": "JBRS3442",
+        "sku": "MKTL3442",
         "available": false
       },
       {
@@ -20592,7 +20592,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Uncoated endmill pack of 1 - 2 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 2,676.00",
         "numericPrice": 2676,
-        "sku": "JBRS3467",
+        "sku": "MKTL3467",
         "available": true
       }
     ]
@@ -20683,7 +20683,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Uncoated endmill pack of 1 - 3 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 2,364.00",
         "numericPrice": 2364,
-        "sku": "JBRS3436",
+        "sku": "MKTL3436",
         "available": true
       },
       {
@@ -20691,7 +20691,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Uncoated endmill pack of 1 - 3 FLUTE 100 LONG PACK OF 1",
         "price": "₹ 2,592.00",
         "numericPrice": 2592,
-        "sku": "JBRS3437",
+        "sku": "MKTL3437",
         "available": false
       },
       {
@@ -20699,7 +20699,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Uncoated endmill pack of 1 - 4 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 2,364.00",
         "numericPrice": 2364,
-        "sku": "JBRS3438",
+        "sku": "MKTL3438",
         "available": false
       },
       {
@@ -20707,7 +20707,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Uncoated endmill pack of 1 - 4 FLUTE 100 LONG PACK OF 1",
         "price": "₹ 2,592.00",
         "numericPrice": 2592,
-        "sku": "JBRS3439",
+        "sku": "MKTL3439",
         "available": false
       },
       {
@@ -20715,7 +20715,7 @@ export const PRODUCTS: Product[] = [
         "title": "10 mm Uncoated endmill pack of 1 - 2 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 2,592.00",
         "numericPrice": 2592,
-        "sku": "JBRS3475",
+        "sku": "MKTL3475",
         "available": true
       }
     ]
@@ -20806,7 +20806,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Uncoated endmill Different length and flute types - 50 mm long 3 FLUTE Pack of 2",
         "price": "₹ 648.00",
         "numericPrice": 648,
-        "sku": "JBRS3424",
+        "sku": "MKTL3424",
         "available": true
       },
       {
@@ -20814,7 +20814,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Uncoated endmill Different length and flute types - Left hand Flute 100 mm long 3 FLUTE Pack of 2",
         "price": "₹ 1,319.00",
         "numericPrice": 1319,
-        "sku": "JBRS3471",
+        "sku": "MKTL3471",
         "available": true
       },
       {
@@ -20822,7 +20822,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Uncoated endmill Different length and flute types - 50 mm long 4 FLUTE  Pack OF 2",
         "price": "₹ 648.00",
         "numericPrice": 648,
-        "sku": "JBRS3469",
+        "sku": "MKTL3469",
         "available": true
       },
       {
@@ -20830,7 +20830,7 @@ export const PRODUCTS: Product[] = [
         "title": "4 mm Uncoated endmill Different length and flute types - 50 mm long 2 FLUTE Pack of 2",
         "price": "₹ 648.00",
         "numericPrice": 648,
-        "sku": "JBRS3470",
+        "sku": "MKTL3470",
         "available": true
       }
     ]
@@ -20921,7 +20921,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Uncoated endmill pack of 1 - 2 FLUTE 60 LONG PACK OF 1",
         "price": "₹ 1,620.00",
         "numericPrice": 1620,
-        "sku": "JBRS3433",
+        "sku": "MKTL3433",
         "available": true
       },
       {
@@ -20929,7 +20929,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Uncoated endmill pack of 1 - 3 FLUTE 60 LONG PACK OF 1",
         "price": "₹ 1,620.00",
         "numericPrice": 1620,
-        "sku": "JBRS3432",
+        "sku": "MKTL3432",
         "available": true
       },
       {
@@ -20937,7 +20937,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Uncoated endmill pack of 1 - Left hand flute 3 FLUTE 75 LONG PACK OF 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3434",
+        "sku": "MKTL3434",
         "available": true
       },
       {
@@ -20945,7 +20945,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Uncoated endmill pack of 1 - 3 FLUTE 100 LONG PACK OF 1",
         "price": "₹ 2,712.00",
         "numericPrice": 2712,
-        "sku": "JBRS3435",
+        "sku": "MKTL3435",
         "available": true
       },
       {
@@ -20953,7 +20953,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Uncoated endmill pack of 1 - 4 FLUTE 60 LONG PACK OF 1",
         "price": "₹ 1,620.00",
         "numericPrice": 1620,
-        "sku": "JBRS3468",
+        "sku": "MKTL3468",
         "available": false
       },
       {
@@ -20961,7 +20961,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Uncoated endmill pack of 1 - 3 FLUTE 60 LONG ROUGHER PACK OF 1",
         "price": "₹ 1,824.00",
         "numericPrice": 1824,
-        "sku": "JBRS3482",
+        "sku": "MKTL3482",
         "available": true
       }
     ]
@@ -21052,7 +21052,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm endmill uncoated in 6/4 mm shank pack of 1 - 1x6mm shank 3 flute-50 mm long pack of 1",
         "price": "₹ 839.00",
         "numericPrice": 839,
-        "sku": "JBRS3419",
+        "sku": "MKTL3419",
         "available": false
       },
       {
@@ -21060,7 +21060,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm endmill uncoated in 6/4 mm shank pack of 1 - 1x6mm shank 2 flute-50 mm long pack of 1",
         "price": "₹ 810.00",
         "numericPrice": 810,
-        "sku": "JBRS3420",
+        "sku": "MKTL3420",
         "available": false
       },
       {
@@ -21068,7 +21068,7 @@ export const PRODUCTS: Product[] = [
         "title": "1 mm endmill uncoated in 6/4 mm shank pack of 1 - 1X4mm Shank 3 Flute 50 mm Long pack of 2",
         "price": "₹ 810.00",
         "numericPrice": 810,
-        "sku": "JBRS3343",
+        "sku": "MKTL3343",
         "available": true
       }
     ]
@@ -21152,7 +21152,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 mm unocated endmill 6 mm shank pack of 1 - 3.5 MM (6 MM Shank)",
         "price": "₹ 762.00",
         "numericPrice": 762,
-        "sku": "JBRS3979",
+        "sku": "MKTL3979",
         "available": true
       }
     ]
@@ -21238,7 +21238,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm endmill 3 flute uncoated in 4/6 mm shank - 6 mm shank pack of 1",
         "price": "₹ 990.00",
         "numericPrice": 990,
-        "sku": "JBRS3466",
+        "sku": "MKTL3466",
         "available": true
       },
       {
@@ -21246,7 +21246,7 @@ export const PRODUCTS: Product[] = [
         "title": "2 mm endmill 3 flute uncoated in 4/6 mm shank - 4 mm shank pack of 2",
         "price": "₹ 990.00",
         "numericPrice": 990,
-        "sku": "JBRS3344",
+        "sku": "MKTL3344",
         "available": false
       }
     ]
@@ -21337,7 +21337,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm 3 FLUTES Uncoated endmill pack of 1 - 5 MM SHANK 50 LONG PACK OF 1",
         "price": "₹ 959.00",
         "numericPrice": 959,
-        "sku": "JBRS3426",
+        "sku": "MKTL3426",
         "available": true
       },
       {
@@ -21345,7 +21345,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm 3 FLUTES Uncoated endmill pack of 1 - Left Hand Flute 6 MM SHANK 50 LONG PACK OF 1",
         "price": "₹ 959.00",
         "numericPrice": 959,
-        "sku": "JBRS3427",
+        "sku": "MKTL3427",
         "available": false
       },
       {
@@ -21353,7 +21353,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm 3 FLUTES Uncoated endmill pack of 1 - 5 MM SHANK 75 LONG PACK OF 1",
         "price": "₹ 959.00",
         "numericPrice": 959,
-        "sku": "JBRS3476",
+        "sku": "MKTL3476",
         "available": false
       }
     ]
@@ -21439,7 +21439,7 @@ export const PRODUCTS: Product[] = [
         "title": "7 mm Uncoated endmill pack of 1 - 7 MM · Pack Of 1",
         "price": "₹ 1,824.00",
         "numericPrice": 1824,
-        "sku": "JBRS3431",
+        "sku": "MKTL3431",
         "available": true
       }
     ]
@@ -21521,7 +21521,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.5 Mm 4mm Shank 2 Flutes (60 HRC) - 0.5 MM (4MM Shank)",
         "price": "₹ 750.00",
         "numericPrice": 750,
-        "sku": "JBRS1226",
+        "sku": "MKTL1226",
         "available": true
       }
     ]
@@ -21603,7 +21603,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.3 Mm 4mm Shank 2 Flutes (60 HRC) - 0.3 MM (4MM Shank)",
         "price": "₹ 750.00",
         "numericPrice": 750,
-        "sku": "JBRS1225",
+        "sku": "MKTL1225",
         "available": true
       }
     ]
@@ -21685,7 +21685,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.8 Mm 4mm Shank 2 Flutes (60 HRC) - 0.8 MM (4MM Shank)",
         "price": "₹ 750.00",
         "numericPrice": 750,
-        "sku": "JBRS1227",
+        "sku": "MKTL1227",
         "available": true
       }
     ]
@@ -21767,7 +21767,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.2 Mm 4mm Shank 2 Flutes (60 HRC) - 0.2 MM (4MM Shank)",
         "price": "₹ 1,080.00",
         "numericPrice": 1080,
-        "sku": "JBRS1417",
+        "sku": "MKTL1417",
         "available": true
       }
     ]
@@ -21849,7 +21849,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.4 Mm 4mm Shank 2 Flutes (60 HRC) - 0.4 MM (4MM Shank)",
         "price": "₹ 972.00",
         "numericPrice": 972,
-        "sku": "JBRS1418",
+        "sku": "MKTL1418",
         "available": true
       }
     ]
@@ -21931,7 +21931,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.6 Mm 4mm Shank 2 Flutes (60 HRC) - 0.6 MM (4MM Shank)",
         "price": "₹ 750.00",
         "numericPrice": 750,
-        "sku": "JBRS1419",
+        "sku": "MKTL1419",
         "available": true
       }
     ]
@@ -22014,7 +22014,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.7 Mm 4mm Shank 2 Flutes (60 HRC) - 0.7 MM (4MM Shank)",
         "price": "₹ 750.00",
         "numericPrice": 750,
-        "sku": "JBRS1420",
+        "sku": "MKTL1420",
         "available": true
       }
     ]
@@ -22096,7 +22096,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.1 Mm 4mm Shank 2 Flutes (60 HRC) - 0.1 MM (4MM Shank)",
         "price": "₹ 2,200.00",
         "numericPrice": 2200,
-        "sku": "JBRS1416",
+        "sku": "MKTL1416",
         "available": true
       }
     ]
@@ -22178,7 +22178,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Ballnose R0.3 Dia 0.6mm 4mm Shank 2 Flutes (60 HRC) - 0.6MM (4MM Shank)",
         "price": "₹ 750.00",
         "numericPrice": 750,
-        "sku": "JBRS1228",
+        "sku": "MKTL1228",
         "available": true
       }
     ]
@@ -22261,7 +22261,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Ballnose R0.2 Dia 0.4mm 3 mm Shank 2 Flutes pack of 1 - 0.4MM (3 MM Shank)",
         "price": "₹ 480.00",
         "numericPrice": 480,
-        "sku": "JBRS4578",
+        "sku": "MKTL4578",
         "available": true
       }
     ]
@@ -22343,7 +22343,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Ballnose R0.15 Dia 0.3mm 4mm Shank 2 Flutes (60 HRC) - 0.3MM (4MM Shank)",
         "price": "₹ 850.00",
         "numericPrice": 850,
-        "sku": "JBRS1235",
+        "sku": "MKTL1235",
         "available": true
       }
     ]
@@ -22425,7 +22425,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Endmill 0.9 Mm 4mm Shank 2 Flutes (60 HRC) - 0.9 MM (4MM Shank)",
         "price": "₹ 750.00",
         "numericPrice": 750,
-        "sku": "JBRS1716",
+        "sku": "MKTL1716",
         "available": true
       }
     ]
@@ -22508,7 +22508,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Ballnose R0.15 Dia 0.3mm 3 mm Shank 2 Flutes pack of 1 - 0.3MM (3 MM Shank)",
         "price": "₹ 480.00",
         "numericPrice": 480,
-        "sku": "JBRS4579",
+        "sku": "MKTL4579",
         "available": true
       }
     ]
@@ -22590,7 +22590,7 @@ export const PRODUCTS: Product[] = [
         "title": "Micro Ballnose R0.4 Dia 0.8mm 4mm Shank 2 Flutes (60 HRC) - 0.8MM (4MM Shank)",
         "price": "₹ 1,019.00",
         "numericPrice": 1019,
-        "sku": "JBRS1731",
+        "sku": "MKTL1731",
         "available": true
       }
     ]
@@ -22674,7 +22674,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 10 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1904",
+        "sku": "MKTL1904",
         "available": true
       },
       {
@@ -22682,7 +22682,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 12 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1905",
+        "sku": "MKTL1905",
         "available": true
       },
       {
@@ -22690,7 +22690,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 14 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1906",
+        "sku": "MKTL1906",
         "available": true
       },
       {
@@ -22698,7 +22698,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 16 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1907",
+        "sku": "MKTL1907",
         "available": true
       },
       {
@@ -22706,7 +22706,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 20 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS2414",
+        "sku": "MKTL2414",
         "available": true
       },
       {
@@ -22714,7 +22714,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 10 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3973",
+        "sku": "MKTL3973",
         "available": true
       },
       {
@@ -22722,7 +22722,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 14 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3974",
+        "sku": "MKTL3974",
         "available": true
       },
       {
@@ -22730,7 +22730,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 16 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3975",
+        "sku": "MKTL3975",
         "available": true
       },
       {
@@ -22738,7 +22738,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 2 mm- 2/4 flute 55 hrc pack of 1 - 2 mm 20 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3976",
+        "sku": "MKTL3976",
         "available": true
       }
     ]
@@ -22822,7 +22822,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 8 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1899",
+        "sku": "MKTL1899",
         "available": true
       },
       {
@@ -22830,7 +22830,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 10 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1900",
+        "sku": "MKTL1900",
         "available": true
       },
       {
@@ -22838,7 +22838,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 12 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1901",
+        "sku": "MKTL1901",
         "available": true
       },
       {
@@ -22846,7 +22846,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 14 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1902",
+        "sku": "MKTL1902",
         "available": true
       },
       {
@@ -22854,7 +22854,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 16 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1903",
+        "sku": "MKTL1903",
         "available": false
       },
       {
@@ -22862,7 +22862,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 12 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3970",
+        "sku": "MKTL3970",
         "available": true
       },
       {
@@ -22870,7 +22870,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 14 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3971",
+        "sku": "MKTL3971",
         "available": true
       },
       {
@@ -22878,7 +22878,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1.5 mm- 2/4 flute 55 hrc pack of 1 - 1.5 mm 16 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3972",
+        "sku": "MKTL3972",
         "available": true
       }
     ]
@@ -22962,7 +22962,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1 mm- 2/4 flute 55 hrc pack of 1 - 1 mm 8 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1896",
+        "sku": "MKTL1896",
         "available": false
       },
       {
@@ -22970,7 +22970,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1 mm- 2/4 flute 55 hrc pack of 1 - 1 mm 10 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1897",
+        "sku": "MKTL1897",
         "available": true
       },
       {
@@ -22978,7 +22978,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1 mm- 2/4 flute 55 hrc pack of 1 - 1 mm 12 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS1898",
+        "sku": "MKTL1898",
         "available": false
       },
       {
@@ -22986,7 +22986,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1 mm- 2/4 flute 55 hrc pack of 1 - 1 mm 14 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3197",
+        "sku": "MKTL3197",
         "available": true
       },
       {
@@ -22994,7 +22994,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1 mm- 2/4 flute 55 hrc pack of 1 - 1 mm 16 mm long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3198",
+        "sku": "MKTL3198",
         "available": true
       },
       {
@@ -23002,7 +23002,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1 mm- 2/4 flute 55 hrc pack of 1 - 1 mm 8 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3968",
+        "sku": "MKTL3968",
         "available": true
       },
       {
@@ -23010,7 +23010,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 1 mm- 2/4 flute 55 hrc pack of 1 - 1 mm 16 mm long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3969",
+        "sku": "MKTL3969",
         "available": true
       }
     ]
@@ -23094,7 +23094,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 2 mm- 2 flute 55 hrc pack of 1 - 2 mm 10 mm long",
         "price": "₹ 1,152.00",
         "numericPrice": 1152,
-        "sku": "JBRS1908",
+        "sku": "MKTL1908",
         "available": false
       },
       {
@@ -23102,7 +23102,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 2 mm- 2 flute 55 hrc pack of 1 - 2 mm 12 mm long",
         "price": "₹ 1,152.00",
         "numericPrice": 1152,
-        "sku": "JBRS1909",
+        "sku": "MKTL1909",
         "available": false
       },
       {
@@ -23110,7 +23110,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 2 mm- 2 flute 55 hrc pack of 1 - 2 mm 14 mm long",
         "price": "₹ 1,152.00",
         "numericPrice": 1152,
-        "sku": "JBRS1910",
+        "sku": "MKTL1910",
         "available": false
       },
       {
@@ -23118,7 +23118,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 2 mm- 2 flute 55 hrc pack of 1 - 2 mm 16 mm long",
         "price": "₹ 1,152.00",
         "numericPrice": 1152,
-        "sku": "JBRS3207",
+        "sku": "MKTL3207",
         "available": false
       },
       {
@@ -23126,7 +23126,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 2 mm- 2 flute 55 hrc pack of 1 - 2 mm 20 mm long",
         "price": "₹ 1,380.00",
         "numericPrice": 1380,
-        "sku": "JBRS3208",
+        "sku": "MKTL3208",
         "available": true
       }
     ]
@@ -23210,7 +23210,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 0.5 mm- 2/4 flute 55 hrc pack of 1 - 0.5mm  6 mm Long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3195",
+        "sku": "MKTL3195",
         "available": false
       },
       {
@@ -23218,7 +23218,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 0.5 mm- 2/4 flute 55 hrc pack of 1 - 0.5mm 10 mm Long -4 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3196",
+        "sku": "MKTL3196",
         "available": false
       },
       {
@@ -23226,7 +23226,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 0.5 mm- 2/4 flute 55 hrc pack of 1 - 0.5mm  6 mm Long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3966",
+        "sku": "MKTL3966",
         "available": true
       },
       {
@@ -23234,7 +23234,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter endmill 0.5 mm- 2/4 flute 55 hrc pack of 1 - 0.5mm 10 mm Long -2 flutes",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3967",
+        "sku": "MKTL3967",
         "available": false
       }
     ]
@@ -23813,7 +23813,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1 mm- 2 flute 55 hrc pack of 1 - 1 mm 8 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3199",
+        "sku": "MKTL3199",
         "available": false
       },
       {
@@ -23821,7 +23821,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1 mm- 2 flute 55 hrc pack of 1 - 1 mm 10 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3200",
+        "sku": "MKTL3200",
         "available": false
       },
       {
@@ -23829,7 +23829,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1 mm- 2 flute 55 hrc pack of 1 - 1 mm 12 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3201",
+        "sku": "MKTL3201",
         "available": false
       },
       {
@@ -23837,7 +23837,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1 mm- 2 flute 55 hrc pack of 1 - 1 mm 16 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3202",
+        "sku": "MKTL3202",
         "available": true
       }
     ]
@@ -23921,7 +23921,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1.5 mm- 2 flute 55 hrc pack of 1 - 1.5 mm 8 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3203",
+        "sku": "MKTL3203",
         "available": true
       },
       {
@@ -23929,7 +23929,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1.5 mm- 2 flute 55 hrc pack of 1 - 1.5 mm 10 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3204",
+        "sku": "MKTL3204",
         "available": true
       },
       {
@@ -23937,7 +23937,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1.5 mm- 2 flute 55 hrc pack of 1 - 1.5 mm 12 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3205",
+        "sku": "MKTL3205",
         "available": false
       },
       {
@@ -23945,7 +23945,7 @@ export const PRODUCTS: Product[] = [
         "title": "Rib Cutter ballnose 1.5 mm- 2 flute 55 hrc pack of 1 - 1.5 mm 16 mm long",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS3206",
+        "sku": "MKTL3206",
         "available": true
       }
     ]
@@ -24034,7 +24034,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Rougher cutter in 50&75 mm length pack of 1 - 50 mm Long",
         "price": "₹ 1,020.00",
         "numericPrice": 1020,
-        "sku": "JBRS2015",
+        "sku": "MKTL2015",
         "available": true
       },
       {
@@ -24042,7 +24042,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Rougher cutter in 50&75 mm length pack of 1 - 75 mm Long",
         "price": "₹ 1,470.00",
         "numericPrice": 1470,
-        "sku": "JBRS2016",
+        "sku": "MKTL2016",
         "available": true
       }
     ]
@@ -24130,7 +24130,7 @@ export const PRODUCTS: Product[] = [
         "title": "12mm Rougher cutter in 75&100 mm length pack of 1 - 75 mm Long",
         "price": "₹ 4,068.00",
         "numericPrice": 4068,
-        "sku": "JBRS2021",
+        "sku": "MKTL2021",
         "available": true
       },
       {
@@ -24138,7 +24138,7 @@ export const PRODUCTS: Product[] = [
         "title": "12mm Rougher cutter in 75&100 mm length pack of 1 - 100 mm Long",
         "price": "₹ 4,992.00",
         "numericPrice": 4992,
-        "sku": "JBRS2022",
+        "sku": "MKTL2022",
         "available": true
       }
     ]
@@ -24227,7 +24227,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Rougher cutter in 60&100 mm length pack of 1 - 60 mm Long",
         "price": "₹ 1,919.00",
         "numericPrice": 1919,
-        "sku": "JBRS2017",
+        "sku": "MKTL2017",
         "available": true
       },
       {
@@ -24235,7 +24235,7 @@ export const PRODUCTS: Product[] = [
         "title": "8 mm Rougher cutter in 60&100 mm length pack of 1 - 100 mm Long",
         "price": "₹ 2,580.00",
         "numericPrice": 2580,
-        "sku": "JBRS2018",
+        "sku": "MKTL2018",
         "available": true
       }
     ]
@@ -24323,7 +24323,7 @@ export const PRODUCTS: Product[] = [
         "title": "10mm Rougher cutter in 75&100 mm length pack of 1 - 75 mm Long",
         "price": "₹ 2,952.00",
         "numericPrice": 2952,
-        "sku": "JBRS2019",
+        "sku": "MKTL2019",
         "available": true
       },
       {
@@ -24331,7 +24331,7 @@ export const PRODUCTS: Product[] = [
         "title": "10mm Rougher cutter in 75&100 mm length pack of 1 - 100 mm Long",
         "price": "₹ 3,624.00",
         "numericPrice": 3624,
-        "sku": "JBRS2020",
+        "sku": "MKTL2020",
         "available": true
       }
     ]
@@ -24414,7 +24414,7 @@ export const PRODUCTS: Product[] = [
         "title": "16mm Rougher cutter in 100 mm length pack of 1 - 16MM · Pack Of 1",
         "price": "₹ 9,300.00",
         "numericPrice": 9300,
-        "sku": "JBRS2023",
+        "sku": "MKTL2023",
         "available": true
       }
     ]
@@ -24503,7 +24503,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 6 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5 MM 50mm long",
         "price": "₹ 1,079.00",
         "numericPrice": 1079,
-        "sku": "JBRS2026",
+        "sku": "MKTL2026",
         "available": false
       },
       {
@@ -24511,7 +24511,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 6 mm in 0.5 and 1 mm radius pack of 1 - Radius 1 MM 50 mm long",
         "price": "₹ 1,079.00",
         "numericPrice": 1079,
-        "sku": "JBRS2027",
+        "sku": "MKTL2027",
         "available": false
       },
       {
@@ -24519,7 +24519,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 6 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5 mm 75 mm long",
         "price": "₹ 1,319.00",
         "numericPrice": 1319,
-        "sku": "JBRS3240",
+        "sku": "MKTL3240",
         "available": false
       },
       {
@@ -24527,7 +24527,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 6 mm in 0.5 and 1 mm radius pack of 1 - Radius 1 mm 75 mm long",
         "price": "₹ 1,319.00",
         "numericPrice": 1319,
-        "sku": "JBRS3241",
+        "sku": "MKTL3241",
         "available": false
       },
       {
@@ -24535,7 +24535,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 6 mm in 0.5 and 1 mm radius pack of 1 - Radius 1 mm 100 mm long",
         "price": "₹ 1,710.00",
         "numericPrice": 1710,
-        "sku": "JBRS3242",
+        "sku": "MKTL3242",
         "available": true
       }
     ]
@@ -24624,7 +24624,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 8 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5 mm-60 mm long",
         "price": "₹ 1,679.00",
         "numericPrice": 1679,
-        "sku": "JBRS2028",
+        "sku": "MKTL2028",
         "available": true
       },
       {
@@ -24632,7 +24632,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 8 mm in 0.5 and 1 mm radius pack of 1 - Radius 1 mm-60 mm long",
         "price": "₹ 1,679.00",
         "numericPrice": 1679,
-        "sku": "JBRS2029",
+        "sku": "MKTL2029",
         "available": true
       },
       {
@@ -24640,7 +24640,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 8 mm in 0.5 and 1 mm radius pack of 1 - Radius 1 mm -75 mm long",
         "price": "₹ 1,799.00",
         "numericPrice": 1799,
-        "sku": "JBRS3243",
+        "sku": "MKTL3243",
         "available": false
       }
     ]
@@ -24724,7 +24724,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 4 mm in 0.5 and 1 mm radius pack of 1 - RADIUS 0.5 MM",
         "price": "₹ 612.00",
         "numericPrice": 612,
-        "sku": "JBRS2024",
+        "sku": "MKTL2024",
         "available": true
       },
       {
@@ -24732,7 +24732,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 4 mm in 0.5 and 1 mm radius pack of 1 - RADIUS 1 MM",
         "price": "₹ 612.00",
         "numericPrice": 612,
-        "sku": "JBRS2025",
+        "sku": "MKTL2025",
         "available": true
       }
     ]
@@ -24821,7 +24821,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 10 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5mm x 75 mm long",
         "price": "₹ 2,519.00",
         "numericPrice": 2519,
-        "sku": "JBRS2030",
+        "sku": "MKTL2030",
         "available": true
       },
       {
@@ -24829,7 +24829,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 10 mm in 0.5 and 1 mm radius pack of 1 - Radius 1 mm x75 mm long",
         "price": "₹ 2,519.00",
         "numericPrice": 2519,
-        "sku": "JBRS2031",
+        "sku": "MKTL2031",
         "available": false
       },
       {
@@ -24837,7 +24837,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 10 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5 mm x 100 mm long",
         "price": "₹ 2,879.00",
         "numericPrice": 2879,
-        "sku": "JBRS3406",
+        "sku": "MKTL3406",
         "available": false
       },
       {
@@ -24845,7 +24845,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 10 mm in 0.5 and 1 mm radius pack of 1 - Radius 1 mm x 100 mm long",
         "price": "₹ 2,879.00",
         "numericPrice": 2879,
-        "sku": "JBRS3446",
+        "sku": "MKTL3446",
         "available": false
       },
       {
@@ -24853,7 +24853,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 10 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5 mm x100 mm Long Extra Flute Length 50 mm",
         "price": "₹ 2,879.00",
         "numericPrice": 2879,
-        "sku": "JBRS4759",
+        "sku": "MKTL4759",
         "available": true
       }
     ]
@@ -24942,7 +24942,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 12 mm in 0.5 and 1 mm radius pack of 1 - RADIUS 0.5 MM TOTAL LENGTH 75MM",
         "price": "₹ 3,599.00",
         "numericPrice": 3599,
-        "sku": "JBRS2032",
+        "sku": "MKTL2032",
         "available": true
       },
       {
@@ -24950,7 +24950,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 12 mm in 0.5 and 1 mm radius pack of 1 - RADIUS 1 MM",
         "price": "₹ 3,599.00",
         "numericPrice": 3599,
-        "sku": "JBRS2033",
+        "sku": "MKTL2033",
         "available": false
       },
       {
@@ -24958,7 +24958,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 12 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5 - Total 70 MM Long 25 MM Cutting Length",
         "price": "₹ 3,180.00",
         "numericPrice": 3180,
-        "sku": "JBRS3489",
+        "sku": "MKTL3489",
         "available": false
       },
       {
@@ -24966,7 +24966,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 12 mm in 0.5 and 1 mm radius pack of 1 - Radius 0.5 - Total 100 MM Long 30 MM Cutting Length",
         "price": "₹ 3,599.00",
         "numericPrice": 3599,
-        "sku": "JBRS4758",
+        "sku": "MKTL4758",
         "available": false
       }
     ]
@@ -25050,7 +25050,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 3 mm in 0.5 and 1 mm radius pack of 1 - RADIUS 0.5 MM",
         "price": "₹ 612.00",
         "numericPrice": 612,
-        "sku": "JBRS3237",
+        "sku": "MKTL3237",
         "available": true
       },
       {
@@ -25058,7 +25058,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 3 mm in 0.5 and 1 mm radius pack of 1 - RADIUS 1 MM",
         "price": "₹ 612.00",
         "numericPrice": 612,
-        "sku": "JBRS3238",
+        "sku": "MKTL3238",
         "available": true
       }
     ]
@@ -25147,7 +25147,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Corner Radius Endmill in 0.5 and 1 mm radius pack of 1 - Radius 1mmm Flute Length 30 mm Total 75 mm",
         "price": "₹ 2,580.00",
         "numericPrice": 2580,
-        "sku": "JBRS3336",
+        "sku": "MKTL3336",
         "available": true
       },
       {
@@ -25155,7 +25155,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Corner Radius Endmill in 0.5 and 1 mm radius pack of 1 - Radius 1mm Flute Length 30 mm Total 100 mm",
         "price": "₹ 3,072.00",
         "numericPrice": 3072,
-        "sku": "JBRS3337",
+        "sku": "MKTL3337",
         "available": true
       },
       {
@@ -25255,7 +25255,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 2 mm in 0.5 mm radius pack of 1 - 2 MM · Pack Of 1",
         "price": "₹ 612.00",
         "numericPrice": 612,
-        "sku": "JBRS3236",
+        "sku": "MKTL3236",
         "available": true
       }
     ]
@@ -25339,7 +25339,7 @@ export const PRODUCTS: Product[] = [
         "title": "Corner Radius Endmill 5 mm in 1 mm radius pack of 1 - 5 MM · Pack Of 1",
         "price": "₹ 1,079.00",
         "numericPrice": 1079,
-        "sku": "JBRS3239",
+        "sku": "MKTL3239",
         "available": true
       }
     ]
@@ -25528,7 +25528,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank 4 mm Endmill 55 HRC Tabikut pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS1496",
+        "sku": "MKTL1496",
         "available": true
       }
     ]
@@ -25612,7 +25612,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank 3 mm Endmill 55 HRC Tabikut pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 584.00",
         "numericPrice": 584,
-        "sku": "JBRS1495",
+        "sku": "MKTL1495",
         "available": true
       }
     ]
@@ -25696,7 +25696,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank 2 mm Endmill 55 HRC Tabikut pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS1494",
+        "sku": "MKTL1494",
         "available": true
       }
     ]
@@ -25787,7 +25787,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank Endmill with 0.3 mm corner radius 55 HRC Tabikut pack of 1 - 3mm -6mm Shank 50 Long",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS3490",
+        "sku": "MKTL3490",
         "available": true
       },
       {
@@ -25795,7 +25795,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank Endmill with 0.3 mm corner radius 55 HRC Tabikut pack of 1 - 4mm -6mm Shank 50 Long",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS3491",
+        "sku": "MKTL3491",
         "available": true
       },
       {
@@ -25803,7 +25803,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank Endmill with 0.3 mm corner radius 55 HRC Tabikut pack of 1 - 5mm -6mm Shank 50 Long",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS3492",
+        "sku": "MKTL3492",
         "available": true
       }
     ]
@@ -25887,7 +25887,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank 1 mm Endmill 55 HRC Tabikut pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS1493",
+        "sku": "MKTL1493",
         "available": true
       }
     ]
@@ -25976,7 +25976,7 @@ export const PRODUCTS: Product[] = [
         "title": "7 mm tabikut Carbide Endmill 55 HRC 4 Flutes Total Length Is 60 MM pack of 1 - 7 MM · Pack Of 1",
         "price": "₹ 1,250.00",
         "numericPrice": 1250,
-        "sku": "JBRS1490",
+        "sku": "MKTL1490",
         "available": true
       }
     ]
@@ -26225,7 +26225,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Shank 4 mm ballnose 4 Flute 55 HRC Tabikut pack of 1 - 6MM · Pack Of 1",
         "price": "₹ 610.00",
         "numericPrice": 610,
-        "sku": "JBRS3451",
+        "sku": "MKTL3451",
         "available": true
       }
     ]
@@ -26309,7 +26309,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank 3 mm ballnose 55 HRC Tabikut pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 610.00",
         "numericPrice": 610,
-        "sku": "JBRS2238",
+        "sku": "MKTL2238",
         "available": true
       }
     ]
@@ -26394,7 +26394,7 @@ export const PRODUCTS: Product[] = [
         "title": "2.5 mm in 6 mm Shank Endmill 55 HRC Tabikut pack of 1 - 2.5 MM (6 MM Shank)",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS3382",
+        "sku": "MKTL3382",
         "available": true
       }
     ]
@@ -26478,7 +26478,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank 2 mm ballnose 55 HRC Tabikut pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 611.00",
         "numericPrice": 611,
-        "sku": "JBRS2236",
+        "sku": "MKTL2236",
         "available": true
       }
     ]
@@ -26567,7 +26567,7 @@ export const PRODUCTS: Product[] = [
         "title": "11 mm Carbide Endmill 55 HRC 4 Flutes Total Length 75mm pack of 1 - 11 MM · Pack Of 1",
         "price": "₹ 5,700.00",
         "numericPrice": 5700,
-        "sku": "JBRS1492",
+        "sku": "MKTL1492",
         "available": true
       }
     ]
@@ -26651,7 +26651,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Shank 3 mm ballnose 4 Flute 55 HRC Tabikut pack of 1 - 6MM · Pack Of 1",
         "price": "₹ 610.00",
         "numericPrice": 610,
-        "sku": "JBRS3055",
+        "sku": "MKTL3055",
         "available": true
       }
     ]
@@ -26736,7 +26736,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm in 6 mm Shank 55 HRC Tabikut pack of 1 - 1.5 MM (6 MM Shank)",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS3381",
+        "sku": "MKTL3381",
         "available": true
       }
     ]
@@ -26825,7 +26825,7 @@ export const PRODUCTS: Product[] = [
         "title": "9 mm Carbide Endmill 55 HRC 4 Flutes Total Length 75mm pack of 1 - 9 MM · Pack Of 1",
         "price": "₹ 5,100.00",
         "numericPrice": 5100,
-        "sku": "JBRS1491",
+        "sku": "MKTL1491",
         "available": true
       }
     ]
@@ -26909,7 +26909,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Shank 1 mm ballnose 4 Flute 55 HRC Tabikut pack of 1 - 6MM · Pack Of 1",
         "price": "₹ 610.00",
         "numericPrice": 610,
-        "sku": "JBRS3447",
+        "sku": "MKTL3447",
         "available": true
       }
     ]
@@ -26998,7 +26998,7 @@ export const PRODUCTS: Product[] = [
         "title": "13 mm Carbide Endmill 55 HRC 4 Flutes Total Length 100mm pack of 1 - 13 MM · Pack Of 1",
         "price": "₹ 10,711.00",
         "numericPrice": 10711,
-        "sku": "JBRS2014",
+        "sku": "MKTL2014",
         "available": true
       }
     ]
@@ -27082,7 +27082,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Shank 2 mm ballnose 4 Flute 55 HRC Tabikut pack of 1 - 6MM · Pack Of 1",
         "price": "₹ 610.00",
         "numericPrice": 610,
-        "sku": "JBRS3449",
+        "sku": "MKTL3449",
         "available": true
       }
     ]
@@ -27171,7 +27171,7 @@ export const PRODUCTS: Product[] = [
         "title": "7 mm tabikut Carbide Endmill 45 HRC 4 Flutes Total Length Is 60 MM pack of 1 - 7 MM · Pack Of 1",
         "price": "₹ 1,548.00",
         "numericPrice": 1548,
-        "sku": "JBRS3265",
+        "sku": "MKTL3265",
         "available": true
       }
     ]
@@ -27255,7 +27255,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Shank 2.5 mm ballnose 4 Flute 55 HRC Tabikut pack of 1 - 6MM · Pack Of 1",
         "price": "₹ 610.00",
         "numericPrice": 610,
-        "sku": "JBRS3450",
+        "sku": "MKTL3450",
         "available": true
       }
     ]
@@ -27339,7 +27339,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm Shank 2.5 mm ballnose 55 HRC Tabikut pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 1,046.00",
         "numericPrice": 1046,
-        "sku": "JBRS2237",
+        "sku": "MKTL2237",
         "available": true
       }
     ]
@@ -27429,7 +27429,7 @@ export const PRODUCTS: Product[] = [
         "title": "6.5 mm Endmill 55 HRC 4 Flutes Total Length Is 60 MM pack of 1 - 6.5 MM · Pack Of 1",
         "price": "₹ 2,639.00",
         "numericPrice": 2639,
-        "sku": "JBRS3452",
+        "sku": "MKTL3452",
         "available": true
       }
     ]
@@ -27519,7 +27519,7 @@ export const PRODUCTS: Product[] = [
         "title": "5.5 mm Endmill 55 HRC 4 Flutes Total Length Is 75 MM pack of 1 - 5.5 MM · Pack Of 1",
         "price": "₹ 2,639.00",
         "numericPrice": 2639,
-        "sku": "JBRS3465",
+        "sku": "MKTL3465",
         "available": true
       }
     ]
@@ -27609,7 +27609,7 @@ export const PRODUCTS: Product[] = [
         "title": "8.5 mm Endmill 55 HRC 4 Flutes Total Length Is 75 MM pack of 1 - 8.5 MM · Pack Of 1",
         "price": "₹ 4,740.00",
         "numericPrice": 4740,
-        "sku": "JBRS3454",
+        "sku": "MKTL3454",
         "available": true
       }
     ]
@@ -27699,7 +27699,7 @@ export const PRODUCTS: Product[] = [
         "title": "7.5 mm Endmill 55 HRC 4 Flutes Total Length Is 60 MM pack of 1 - 7.5 MM · Pack Of 1",
         "price": "₹ 3,239.00",
         "numericPrice": 3239,
-        "sku": "JBRS3453",
+        "sku": "MKTL3453",
         "available": true
       }
     ]
@@ -27783,7 +27783,7 @@ export const PRODUCTS: Product[] = [
         "title": "6mm Shank 1.5 mm ballnose 4 Flute 55 HRC Tabikut pack of 1 - 6MM · Pack Of 1",
         "price": "₹ 610.00",
         "numericPrice": 610,
-        "sku": "JBRS3448",
+        "sku": "MKTL3448",
         "available": true
       }
     ]
@@ -27872,7 +27872,7 @@ export const PRODUCTS: Product[] = [
         "title": "5 mm Endmill long flute length 55 HRC 4 Flutes Total Length Is 75 MM pack of 1 - 5 MM · Pack Of 1",
         "price": "₹ 2,639.00",
         "numericPrice": 2639,
-        "sku": "JBRS3464",
+        "sku": "MKTL3464",
         "available": true
       }
     ]
@@ -27962,7 +27962,7 @@ export const PRODUCTS: Product[] = [
         "title": "9.5 mm Endmill 55 HRC 4 Flutes Total Length Is 75 MM pack of 1 - 9.5 MM · Pack Of 1",
         "price": "₹ 5,999.00",
         "numericPrice": 5999,
-        "sku": "JBRS3455",
+        "sku": "MKTL3455",
         "available": true
       }
     ]
@@ -28058,7 +28058,7 @@ export const PRODUCTS: Product[] = [
         "title": "OTHER EDGE Chamfer Cutter 45 Degree APMT11/APMT16 pack of 1 - 4-15mm Range Shank-16mm 120L-1T (Suitable insert APMT11)",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS3787",
+        "sku": "MKTL3787",
         "available": true
       },
       {
@@ -28066,7 +28066,7 @@ export const PRODUCTS: Product[] = [
         "title": "OTHER EDGE Chamfer Cutter 45 Degree APMT11/APMT16 pack of 1 - 8-21mm Range Shank-20mm 120L-1T (Suitable insert APMT16)",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS3788",
+        "sku": "MKTL3788",
         "available": true
       },
       {
@@ -28074,7 +28074,7 @@ export const PRODUCTS: Product[] = [
         "title": "OTHER EDGE Chamfer Cutter 45 Degree APMT11/APMT16 pack of 1 - 25-40mm Range Shank-25mm 120L-2T (Suitable insert APMT16)",
         "price": "₹ 2,200.00",
         "numericPrice": 2200,
-        "sku": "JBRS3789",
+        "sku": "MKTL3789",
         "available": true
       },
       {
@@ -28082,7 +28082,7 @@ export const PRODUCTS: Product[] = [
         "title": "OTHER EDGE Chamfer Cutter 45 Degree APMT11/APMT16 pack of 1 - 2-13mm Range Shank-16mm 120L-1T (Suitable insert APMT11)",
         "price": "₹ 1,593.00",
         "numericPrice": 1593,
-        "sku": "JBRS4078",
+        "sku": "MKTL4078",
         "available": false
       },
       {
@@ -28090,7 +28090,7 @@ export const PRODUCTS: Product[] = [
         "title": "OTHER EDGE Chamfer Cutter 45 Degree APMT11/APMT16 pack of 1 - 6-24mm Range Shank-20mm 130L-1T (Suitable insert APMT16)",
         "price": "₹ 1,858.00",
         "numericPrice": 1858,
-        "sku": "JBRS4079",
+        "sku": "MKTL4079",
         "available": true
       }
     ]
@@ -28184,7 +28184,7 @@ export const PRODUCTS: Product[] = [
         "title": "Pneumatic Chamfer tool chamfer cutter pack of 1 - Pack Of 1",
         "price": "₹ 2,360.00",
         "numericPrice": 2360,
-        "sku": "JBRS4967",
+        "sku": "MKTL4967",
         "available": true
       }
     ]
@@ -28280,7 +28280,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT16T3 pack of 1 - 20-40mm Range Shank-25mm 120L-2T",
         "price": "₹ 1,805.00",
         "numericPrice": 1805,
-        "sku": "JBRS1176",
+        "sku": "MKTL1176",
         "available": true
       },
       {
@@ -28288,7 +28288,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT16T3 pack of 1 - 14-30mm Range Shank-20mm 120L-2T",
         "price": "₹ 1,980.00",
         "numericPrice": 1980,
-        "sku": "JBRS1177",
+        "sku": "MKTL1177",
         "available": false
       },
       {
@@ -28296,7 +28296,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT16T3 pack of 1 - 8-25mm Range Shank-20mm 120L-1T",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS1178",
+        "sku": "MKTL1178",
         "available": false
       },
       {
@@ -28304,7 +28304,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT16T3 pack of 1 - 6-24mm Range Shank-16mm 100L-1T",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS1375",
+        "sku": "MKTL1375",
         "available": false
       },
       {
@@ -28312,7 +28312,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT16T3 pack of 1 - 22-40mm Range Shank-20mm 100L-2T",
         "price": "₹ 1,805.00",
         "numericPrice": 1805,
-        "sku": "JBRS1376",
+        "sku": "MKTL1376",
         "available": false
       }
     ]
@@ -28412,7 +28412,7 @@ export const PRODUCTS: Product[] = [
         "title": "Pneumatic Chamfer tool chamfer cutter pack of 1 - Chamfer Cutter",
         "price": "₹ 4,212.00",
         "numericPrice": 4212,
-        "sku": "JBRS4570",
+        "sku": "MKTL4570",
         "available": false
       },
       {
@@ -28420,7 +28420,7 @@ export const PRODUCTS: Product[] = [
         "title": "Pneumatic Chamfer tool chamfer cutter pack of 1 - Spare Insert for chamfer cutter Pack of 2",
         "price": "₹ 649.00",
         "numericPrice": 649,
-        "sku": "JBRS4879",
+        "sku": "MKTL4879",
         "available": true
       },
       {
@@ -28428,7 +28428,7 @@ export const PRODUCTS: Product[] = [
         "title": "Pneumatic Chamfer tool chamfer cutter pack of 1 - Accessories spare set",
         "price": "₹ 404.00",
         "numericPrice": 404,
-        "sku": "JBRS4880",
+        "sku": "MKTL4880",
         "available": false
       }
     ]
@@ -28520,7 +28520,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT11 pack of 1 - 5-16mm Range Shank-16mm 120L-1T",
         "price": "₹ 1,384.00",
         "numericPrice": 1384,
-        "sku": "JBRS1258",
+        "sku": "MKTL1258",
         "available": true
       },
       {
@@ -28528,7 +28528,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT11 pack of 1 - 5-16mm Range Shank-16mm 100L-1T",
         "price": "₹ 1,384.00",
         "numericPrice": 1384,
-        "sku": "JBRS1373",
+        "sku": "MKTL1373",
         "available": true
       },
       {
@@ -28536,7 +28536,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 Degree Chamfer Cutter TCMT11 pack of 1 - 15-27mm Range Shank-16mm 100L-2T",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS1374",
+        "sku": "MKTL1374",
         "available": true
       }
     ]
@@ -28630,7 +28630,7 @@ export const PRODUCTS: Product[] = [
         "title": "Back Chamfer Cutter 45 degree pack of 1 - Range 4-9mm back chamfer from 8.1mm (SPMG05)",
         "price": "₹ 4,248.00",
         "numericPrice": 4248,
-        "sku": "JBRS4881",
+        "sku": "MKTL4881",
         "available": true
       },
       {
@@ -28638,7 +28638,7 @@ export const PRODUCTS: Product[] = [
         "title": "Back Chamfer Cutter 45 degree pack of 1 - Range 6-12mm back chamfer from 9.7mm (SPMG05)",
         "price": "₹ 4,248.00",
         "numericPrice": 4248,
-        "sku": "JBRS4882",
+        "sku": "MKTL4882",
         "available": true
       },
       {
@@ -28646,7 +28646,7 @@ export const PRODUCTS: Product[] = [
         "title": "Back Chamfer Cutter 45 degree pack of 1 - Range 8-15mm back chamfer from 14mm (SPMG06)",
         "price": "₹ 4,248.00",
         "numericPrice": 4248,
-        "sku": "JBRS2667",
+        "sku": "MKTL2667",
         "available": true
       },
       {
@@ -28654,7 +28654,7 @@ export const PRODUCTS: Product[] = [
         "title": "Back Chamfer Cutter 45 degree pack of 1 - Range 14-20mm back chamfer from 19.5mm (SPMG09)",
         "price": "₹ 2,390.00",
         "numericPrice": 2390,
-        "sku": "JBRS2668",
+        "sku": "MKTL2668",
         "available": true
       },
       {
@@ -28662,7 +28662,7 @@ export const PRODUCTS: Product[] = [
         "title": "Back Chamfer Cutter 45 degree pack of 1 - Range 17-25mm back chamfer from 25mm (SPMG07)",
         "price": "₹ 4,720.00",
         "numericPrice": 4720,
-        "sku": "JBRS2669",
+        "sku": "MKTL2669",
         "available": true
       }
     ]
@@ -28758,7 +28758,7 @@ export const PRODUCTS: Product[] = [
         "title": "Chamfer Cutter 15/60 Degree pack of 1 - 15 Degree 10-14mm Range Shank-12mm 120L-1T (Suitable insert TCMT11)",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS3785",
+        "sku": "MKTL3785",
         "available": true
       },
       {
@@ -28766,7 +28766,7 @@ export const PRODUCTS: Product[] = [
         "title": "Chamfer Cutter 15/60 Degree pack of 1 - 60 Degree 5-25mm Range Shank-20mm 120L-1T (Suitable insert TCMT16T3)",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS3786",
+        "sku": "MKTL3786",
         "available": true
       },
       {
@@ -28774,7 +28774,7 @@ export const PRODUCTS: Product[] = [
         "title": "Chamfer Cutter 15/60 Degree pack of 1 - 60 Degree 18-40mm Range Shank-25mm 120L-2T  (Suitable insert TCMT16T3)",
         "price": "₹ 2,034.00",
         "numericPrice": 2034,
-        "sku": "JBRS1179",
+        "sku": "MKTL1179",
         "available": true
       }
     ]
@@ -28864,7 +28864,7 @@ export const PRODUCTS: Product[] = [
         "title": "30 Degree Chamfer Cutter TCMT11 pack of 1 - 5-16mm Range Shank-16mm 100L-1T",
         "price": "₹ 1,926.00",
         "numericPrice": 1926,
-        "sku": "JBRS1915",
+        "sku": "MKTL1915",
         "available": true
       },
       {
@@ -28872,7 +28872,7 @@ export const PRODUCTS: Product[] = [
         "title": "30 Degree Chamfer Cutter TCMT11 pack of 1 - 7-16mm Range Shank-16mm 120L-1T",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS3784",
+        "sku": "MKTL3784",
         "available": true
       }
     ]
@@ -28970,7 +28970,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 degree TFDD chamfer cutter triangle insert pack of 1 - 0.9-20mm Range Shank-12mm 100L-1T (TFDD16T304 Suitable insert)",
         "price": "₹ 4,484.00",
         "numericPrice": 4484,
-        "sku": "JBRS2662",
+        "sku": "MKTL2662",
         "available": true
       },
       {
@@ -28978,7 +28978,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 degree TFDD chamfer cutter triangle insert pack of 1 - 0.9-16mm Range Shank-16mm 110L-1T (TFDD120408R Suitable insert)",
         "price": "₹ 3,540.00",
         "numericPrice": 3540,
-        "sku": "JBRS2664",
+        "sku": "MKTL2664",
         "available": true
       },
       {
@@ -28986,7 +28986,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 degree TFDD chamfer cutter triangle insert pack of 1 - 0.9-20mm Range Shank-20mm 130L-1T (TFDD16T304 Suitable insert)",
         "price": "₹ 3,540.00",
         "numericPrice": 3540,
-        "sku": "JBRS4070",
+        "sku": "MKTL4070",
         "available": true
       },
       {
@@ -28994,7 +28994,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 degree TFDD chamfer cutter triangle insert pack of 1 - 0.9-16mm Range Shank-16mm 110L-1T (TFDD110204 Suitable insert)",
         "price": "₹ 3,540.00",
         "numericPrice": 3540,
-        "sku": "JBRS4844",
+        "sku": "MKTL4844",
         "available": true
       },
       {
@@ -29002,7 +29002,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 degree TFDD chamfer cutter triangle insert pack of 1 - TFDD16T304 Triangle Shape Insert pack of 2",
         "price": "₹ 1,465.00",
         "numericPrice": 1465,
-        "sku": "JBRS2663",
+        "sku": "MKTL2663",
         "available": true
       },
       {
@@ -29010,7 +29010,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 degree TFDD chamfer cutter triangle insert pack of 1 - TFDD120408r  Square shape Insert pack of 2",
         "price": "₹ 1,332.00",
         "numericPrice": 1332,
-        "sku": "JBRS2665",
+        "sku": "MKTL2665",
         "available": true
       },
       {
@@ -29018,7 +29018,7 @@ export const PRODUCTS: Product[] = [
         "title": "45 degree TFDD chamfer cutter triangle insert pack of 1 - TFDD110408 Square shape Insert pack of 2",
         "price": "₹ 1,003.00",
         "numericPrice": 1003,
-        "sku": "JBRS4905",
+        "sku": "MKTL4905",
         "available": true
       }
     ]
@@ -29111,7 +29111,7 @@ export const PRODUCTS: Product[] = [
         "title": "Chamfer Cutter 30 Degree TCMT16T3 pack of 1 - 5-16mm Range Shank-20mm 100L-1T",
         "price": "₹ 1,926.00",
         "numericPrice": 1926,
-        "sku": "JBRS1916",
+        "sku": "MKTL1916",
         "available": false
       },
       {
@@ -29119,7 +29119,7 @@ export const PRODUCTS: Product[] = [
         "title": "Chamfer Cutter 30 Degree TCMT16T3 pack of 1 - 12-24mm Range Shank-20mm 120L-1T",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS3783",
+        "sku": "MKTL3783",
         "available": true
       },
       {
@@ -29127,7 +29127,7 @@ export const PRODUCTS: Product[] = [
         "title": "Chamfer Cutter 30 Degree TCMT16T3 pack of 1 - 6-18mm Range Shank-16mm 100L-1T",
         "price": "₹ 1,505.00",
         "numericPrice": 1505,
-        "sku": "JBRS4338",
+        "sku": "MKTL4338",
         "available": false
       },
       {
@@ -29135,7 +29135,7 @@ export const PRODUCTS: Product[] = [
         "title": "Chamfer Cutter 30 Degree TCMT16T3 pack of 1 - 8-20mm Range Shank-16mm 120L-1T",
         "price": "₹ 1,926.00",
         "numericPrice": 1926,
-        "sku": "JBRS4839",
+        "sku": "MKTL4839",
         "available": true
       }
     ]
@@ -29223,7 +29223,7 @@ export const PRODUCTS: Product[] = [
         "title": "Adjustable Chamfer Cutter pack of 1 - Pack Of 1",
         "price": "₹ 4,180.00",
         "numericPrice": 4180,
-        "sku": "JBRS4765",
+        "sku": "MKTL4765",
         "available": true
       }
     ]
@@ -29320,7 +29320,7 @@ export const PRODUCTS: Product[] = [
         "title": "Long Range Chamfer 30/45/60 Degree Chamfer long - 30 degree 5 to 34 mm pack of 1",
         "price": "₹ 7,080.00",
         "numericPrice": 7080,
-        "sku": "JBRS3811",
+        "sku": "MKTL3811",
         "available": true
       },
       {
@@ -29328,7 +29328,7 @@ export const PRODUCTS: Product[] = [
         "title": "Long Range Chamfer 30/45/60 Degree Chamfer long - 45 degree 5 to 46 mm pack of 1",
         "price": "₹ 7,080.00",
         "numericPrice": 7080,
-        "sku": "JBRS3812",
+        "sku": "MKTL3812",
         "available": true
       },
       {
@@ -29336,7 +29336,7 @@ export const PRODUCTS: Product[] = [
         "title": "Long Range Chamfer 30/45/60 Degree Chamfer long - 60 degree 5 to 55 mm pack of 1",
         "price": "₹ 7,080.00",
         "numericPrice": 7080,
-        "sku": "JBRS3813",
+        "sku": "MKTL3813",
         "available": true
       },
       {
@@ -29344,7 +29344,7 @@ export const PRODUCTS: Product[] = [
         "title": "Long Range Chamfer 30/45/60 Degree Chamfer long - XCET310404 INSERT bronze coated pack of 5 pcs",
         "price": "₹ 7,375.00",
         "numericPrice": 7375,
-        "sku": "JBRS3814",
+        "sku": "MKTL3814",
         "available": true
       },
       {
@@ -29352,7 +29352,7 @@ export const PRODUCTS: Product[] = [
         "title": "Long Range Chamfer 30/45/60 Degree Chamfer long - XCET310404 Insert black coated pack of 5 pcs",
         "price": "₹ 7,375.00",
         "numericPrice": 7375,
-        "sku": "JBRS4820",
+        "sku": "MKTL4820",
         "available": true
       }
     ]
@@ -29599,7 +29599,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 4 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 4mm Flute Length -12 mm 50 MM LONG",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4555",
+        "sku": "MKTL4555",
         "available": true
       },
       {
@@ -29607,7 +29607,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 4 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 4 mm Flute Length -20 mm 75 MM LONG",
         "price": "₹ 920.00",
         "numericPrice": 920,
-        "sku": "JBRS4556",
+        "sku": "MKTL4556",
         "available": false
       }
     ]
@@ -29703,7 +29703,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 12 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 12mm Flute Length -30 mm 75 MM LONG",
         "price": "₹ 3,899.00",
         "numericPrice": 3899,
-        "sku": "JBRS4565",
+        "sku": "MKTL4565",
         "available": true
       },
       {
@@ -29711,7 +29711,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 12 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 12mm Flute Length -45 mm 100 MM LONG",
         "price": "₹ 4,999.00",
         "numericPrice": 4999,
-        "sku": "JBRS4566",
+        "sku": "MKTL4566",
         "available": true
       }
     ]
@@ -29807,7 +29807,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 6 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 6 mm Shank 6 mm Flute Length -16 mm 50 MM LONG",
         "price": "₹ 1,125.00",
         "numericPrice": 1125,
-        "sku": "JBRS4559",
+        "sku": "MKTL4559",
         "available": true
       },
       {
@@ -29815,7 +29815,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 6 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 6 mm Shank 6 mm Flute Length -25 mm 75 MM LONG",
         "price": "₹ 1,520.00",
         "numericPrice": 1520,
-        "sku": "JBRS4560",
+        "sku": "MKTL4560",
         "available": true
       }
     ]
@@ -29910,7 +29910,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 2 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - 2 MM · Pack Of 1",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4550",
+        "sku": "MKTL4550",
         "available": true
       }
     ]
@@ -30006,7 +30006,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 3 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 3mm Shank 4 mm Flute Length -8 mm",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4552",
+        "sku": "MKTL4552",
         "available": true
       },
       {
@@ -30014,7 +30014,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 3 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 3 mm Shank 3 mm Flute Length -8 mm",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4554",
+        "sku": "MKTL4554",
         "available": true
       }
     ]
@@ -30110,7 +30110,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 10 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 10mm Flute Length -25 mm 75 MM LONG",
         "price": "₹ 2,930.00",
         "numericPrice": 2930,
-        "sku": "JBRS4563",
+        "sku": "MKTL4563",
         "available": false
       },
       {
@@ -30118,7 +30118,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 10 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 10mm Flute Length -40 mm 100 MM LONG",
         "price": "₹ 3,790.00",
         "numericPrice": 3790,
-        "sku": "JBRS4564",
+        "sku": "MKTL4564",
         "available": true
       }
     ]
@@ -30214,7 +30214,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 8 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 8mm Flute Length -20 mm 60 MM LONG",
         "price": "₹ 1,869.00",
         "numericPrice": 1869,
-        "sku": "JBRS4561",
+        "sku": "MKTL4561",
         "available": false
       },
       {
@@ -30222,7 +30222,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 8 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 8mm Flute Length -35 mm 100 MM LONG",
         "price": "₹ 2,999.00",
         "numericPrice": 2999,
-        "sku": "JBRS4562",
+        "sku": "MKTL4562",
         "available": true
       }
     ]
@@ -30318,7 +30318,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 5 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 5mm Shank 6 mm Flute Length -13 mm 50 MM LONG",
         "price": "₹ 1,125.00",
         "numericPrice": 1125,
-        "sku": "JBRS4557",
+        "sku": "MKTL4557",
         "available": true
       },
       {
@@ -30326,7 +30326,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 5 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - Dia 5 mm Shank 6 mm Flute Length -20 mm 75 MM LONG",
         "price": "₹ 1,520.00",
         "numericPrice": 1520,
-        "sku": "JBRS4558",
+        "sku": "MKTL4558",
         "available": true
       }
     ]
@@ -30421,7 +30421,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 3.5 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - 3.5 MM · Pack Of 1",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4553",
+        "sku": "MKTL4553",
         "available": true
       }
     ]
@@ -30516,7 +30516,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 1 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - 1 MM · Pack Of 1",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4548",
+        "sku": "MKTL4548",
         "available": true
       }
     ]
@@ -30611,7 +30611,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 2.5 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - 2.5 MM · Pack Of 1",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4551",
+        "sku": "MKTL4551",
         "available": true
       }
     ]
@@ -30706,7 +30706,7 @@ export const PRODUCTS: Product[] = [
         "title": "DSM 1.5 mm 4 Flute Endmill for Titanium and Stainless Steel Pack of 1 - 1.5 MM · Pack Of 1",
         "price": "₹ 675.00",
         "numericPrice": 675,
-        "sku": "JBRS4549",
+        "sku": "MKTL4549",
         "available": true
       }
     ]
@@ -31186,7 +31186,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - A1-SHANK DIA 6MM",
         "price": "₹ 382.00",
         "numericPrice": 382,
-        "sku": "JBRS4415",
+        "sku": "MKTL4415",
         "available": false
       },
       {
@@ -31194,7 +31194,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - A2-SHANK DIA 6MM",
         "price": "₹ 796.00",
         "numericPrice": 796,
-        "sku": "JBRS4416",
+        "sku": "MKTL4416",
         "available": true
       },
       {
@@ -31202,7 +31202,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - A3-SHANK DIA 6MM",
         "price": "₹ 844.00",
         "numericPrice": 844,
-        "sku": "JBRS4417",
+        "sku": "MKTL4417",
         "available": true
       },
       {
@@ -31210,7 +31210,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - B1-SHANK DIA 6MM",
         "price": "₹ 382.00",
         "numericPrice": 382,
-        "sku": "JBRS4418",
+        "sku": "MKTL4418",
         "available": false
       },
       {
@@ -31218,7 +31218,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - B2-SHANK DIA 6MM",
         "price": "₹ 550.00",
         "numericPrice": 550,
-        "sku": "JBRS4419",
+        "sku": "MKTL4419",
         "available": false
       },
       {
@@ -31226,7 +31226,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - B3-SHANK DIA 6MM",
         "price": "₹ 1,051.00",
         "numericPrice": 1051,
-        "sku": "JBRS4420",
+        "sku": "MKTL4420",
         "available": true
       },
       {
@@ -31234,7 +31234,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - B4-SHANK DIA 6MM",
         "price": "₹ 1,226.00",
         "numericPrice": 1226,
-        "sku": "JBRS4421",
+        "sku": "MKTL4421",
         "available": true
       },
       {
@@ -31242,7 +31242,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - B5-SHANK DIA 6MM",
         "price": "₹ 1,832.00",
         "numericPrice": 1832,
-        "sku": "JBRS4422",
+        "sku": "MKTL4422",
         "available": true
       },
       {
@@ -31250,7 +31250,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - C2-SHANK DIA 6MM",
         "price": "₹ 796.00",
         "numericPrice": 796,
-        "sku": "JBRS4423",
+        "sku": "MKTL4423",
         "available": true
       },
       {
@@ -31258,7 +31258,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - C3-SHANK DIA 6MM",
         "price": "₹ 557.00",
         "numericPrice": 557,
-        "sku": "JBRS4424",
+        "sku": "MKTL4424",
         "available": false
       },
       {
@@ -31266,7 +31266,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - C4-SHANK DIA 6MM",
         "price": "₹ 621.00",
         "numericPrice": 621,
-        "sku": "JBRS4425",
+        "sku": "MKTL4425",
         "available": false
       },
       {
@@ -31274,7 +31274,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - C5-SHANK DIA 6MM",
         "price": "₹ 1,075.00",
         "numericPrice": 1075,
-        "sku": "JBRS4426",
+        "sku": "MKTL4426",
         "available": true
       },
       {
@@ -31282,7 +31282,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - C6-SHANK DIA 6MM",
         "price": "₹ 885.00",
         "numericPrice": 885,
-        "sku": "JBRS4427",
+        "sku": "MKTL4427",
         "available": false
       },
       {
@@ -31290,7 +31290,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - K1-SHANK DIA 6MM",
         "price": "₹ 637.00",
         "numericPrice": 637,
-        "sku": "JBRS4428",
+        "sku": "MKTL4428",
         "available": true
       },
       {
@@ -31298,7 +31298,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - K2-SHANK DIA 6MM",
         "price": "₹ 716.00",
         "numericPrice": 716,
-        "sku": "JBRS4429",
+        "sku": "MKTL4429",
         "available": false
       },
       {
@@ -31306,7 +31306,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - T1-SHANK DIA 6MM",
         "price": "₹ 382.00",
         "numericPrice": 382,
-        "sku": "JBRS4430",
+        "sku": "MKTL4430",
         "available": false
       },
       {
@@ -31314,7 +31314,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - T2-SHANK DIA 6MM",
         "price": "₹ 796.00",
         "numericPrice": 796,
-        "sku": "JBRS4431",
+        "sku": "MKTL4431",
         "available": true
       },
       {
@@ -31322,7 +31322,7 @@ export const PRODUCTS: Product[] = [
         "title": "Carbide Burrs pack of 1 - T3-SHANK DIA 6MM",
         "price": "₹ 955.00",
         "numericPrice": 955,
-        "sku": "JBRS4432",
+        "sku": "MKTL4432",
         "available": true
       }
     ]
@@ -32346,7 +32346,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical roughing cutter moduler type dia 50/63/80/100 mm suitable to apmt1604 pack of 1 - BAP400R-50-22-42M-4T-12P",
         "price": "₹ 7,816.00",
         "numericPrice": 7816,
-        "sku": "JBRS4891",
+        "sku": "MKTL4891",
         "available": true
       },
       {
@@ -32354,7 +32354,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical roughing cutter moduler type dia 50/63/80/100 mm suitable to apmt1604 pack of 1 - BAP400R-50-22-60M-3T-15P",
         "price": "₹ 9,445.00",
         "numericPrice": 9445,
-        "sku": "JBRS1527",
+        "sku": "MKTL1527",
         "available": true
       },
       {
@@ -32362,7 +32362,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical roughing cutter moduler type dia 50/63/80/100 mm suitable to apmt1604 pack of 1 - BAP400R-50-22-60M-4T-20P",
         "price": "₹ 9,735.00",
         "numericPrice": 9735,
-        "sku": "JBRS4764",
+        "sku": "MKTL4764",
         "available": true
       },
       {
@@ -32370,7 +32370,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical roughing cutter moduler type dia 50/63/80/100 mm suitable to apmt1604 pack of 1 - EAP400R-63-27-60M-4T-20P",
         "price": "₹ 10,974.00",
         "numericPrice": 10974,
-        "sku": "JBRS4082",
+        "sku": "MKTL4082",
         "available": true
       },
       {
@@ -32378,7 +32378,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical roughing cutter moduler type dia 50/63/80/100 mm suitable to apmt1604 pack of 1 - EAP400R-80-27-72M-5T-25P",
         "price": "₹ 14,500.00",
         "numericPrice": 14500,
-        "sku": "JBRS4085",
+        "sku": "MKTL4085",
         "available": true
       },
       {
@@ -32386,7 +32386,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical roughing cutter moduler type dia 50/63/80/100 mm suitable to apmt1604 pack of 1 - EAP400R-100-40-70M-30T",
         "price": "₹ 19,470.00",
         "numericPrice": 19470,
-        "sku": "JBRS4130",
+        "sku": "MKTL4130",
         "available": true
       }
     ]
@@ -32485,7 +32485,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Rougher Cutter 25/32MM Suitable APMT1604 Pack of 1 - EAP400R-C25-M56-135L-8T",
         "price": "₹ 6,490.00",
         "numericPrice": 6490,
-        "sku": "JBRS4024",
+        "sku": "MKTL4024",
         "available": false
       },
       {
@@ -32493,7 +32493,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Rougher Cutter 25/32MM Suitable APMT1604 Pack of 1 - EAP400R-C32-32-100M-200-2T-14P",
         "price": "₹ 10,584.00",
         "numericPrice": 10584,
-        "sku": "JBRS4081",
+        "sku": "MKTL4081",
         "available": true
       },
       {
@@ -32501,7 +32501,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Rougher Cutter 25/32MM Suitable APMT1604 Pack of 1 - EAP400R-C32-32-55M-150-2T-8P",
         "price": "₹ 8,142.00",
         "numericPrice": 8142,
-        "sku": "JBRS3922",
+        "sku": "MKTL3922",
         "available": true
       },
       {
@@ -32509,7 +32509,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Rougher Cutter 25/32MM Suitable APMT1604 Pack of 1 - EAP400R-C32-40-100M-200-3T-21P",
         "price": "₹ 13,841.00",
         "numericPrice": 13841,
-        "sku": "JBRS4083",
+        "sku": "MKTL4083",
         "available": true
       }
     ]
@@ -32608,7 +32608,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Roughing Cutter 20/25MM Suitable APMT1135 Pack of 1 - EAP300R-C20-20-CL45-130-10T",
         "price": "₹ 6,195.00",
         "numericPrice": 6195,
-        "sku": "JBRS4129",
+        "sku": "MKTL4129",
         "available": false
       },
       {
@@ -32616,7 +32616,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Roughing Cutter 20/25MM Suitable APMT1135 Pack of 1 - EAP300R-C20-20-CL48-130-2T-12P",
         "price": "₹ 6,513.00",
         "numericPrice": 6513,
-        "sku": "JBRS4890",
+        "sku": "MKTL4890",
         "available": false
       },
       {
@@ -32624,7 +32624,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Roughing Cutter 20/25MM Suitable APMT1135 Pack of 1 - EAP300R-C25-25-48M-130-2T-12P",
         "price": "₹ 5,805.00",
         "numericPrice": 5805,
-        "sku": "JBRS4084",
+        "sku": "MKTL4084",
         "available": true
       },
       {
@@ -32632,7 +32632,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Roughing Cutter 20/25MM Suitable APMT1135 Pack of 1 - EAP300R-C25-M45-130L-10T",
         "price": "₹ 6,490.00",
         "numericPrice": 6490,
-        "sku": "JBRS4023",
+        "sku": "MKTL4023",
         "available": true
       },
       {
@@ -32640,7 +32640,7 @@ export const PRODUCTS: Product[] = [
         "title": "Helical Roughing Cutter 20/25MM Suitable APMT1135 Pack of 1 - EAP300R-C25-25-68M-200L-2T-16P",
         "price": "₹ 10,231.00",
         "numericPrice": 10231,
-        "sku": "JBRS1528",
+        "sku": "MKTL1528",
         "available": true
       }
     ]
@@ -32725,7 +32725,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Ballnose 2FLUTES/ 45 HRC PACK OF 2 - 3 MM SHANK",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS1327",
+        "sku": "MKTL1327",
         "available": true
       },
       {
@@ -32733,7 +32733,7 @@ export const PRODUCTS: Product[] = [
         "title": "3 mm Carbide Ballnose 2FLUTES/ 45 HRC PACK OF 2 - 4 MM SHANK",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS1328",
+        "sku": "MKTL1328",
         "available": true
       }
     ]
@@ -32819,7 +32819,7 @@ export const PRODUCTS: Product[] = [
         "title": "1.5 mm Carbide Ballnose 2FLUTES/ 45 HRC PACK OF 2 - 1.5 MM · PACK OF 2",
         "price": "₹ 380.00",
         "numericPrice": 380,
-        "sku": "JBRS1324",
+        "sku": "MKTL1324",
         "available": true
       }
     ]
@@ -32909,7 +32909,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Ballnose 45 HRC 2 flutes 60/100 Length PACK OF 1 - 75 MM LONG",
         "price": "₹ 1,250.00",
         "numericPrice": 1250,
-        "sku": "JBRS1336",
+        "sku": "MKTL1336",
         "available": true
       },
       {
@@ -32917,7 +32917,7 @@ export const PRODUCTS: Product[] = [
         "title": "12 mm Carbide Ballnose 45 HRC 2 flutes 60/100 Length PACK OF 1 - 100 MM LONG",
         "price": "₹ 1,550.00",
         "numericPrice": 1550,
-        "sku": "JBRS1337",
+        "sku": "MKTL1337",
         "available": true
       }
     ]
@@ -33000,7 +33000,7 @@ export const PRODUCTS: Product[] = [
         "title": "3.5 mm Carbide Endmill 45 HRC PACK OF 2 - 3.5 MM · PACK OF 2",
         "price": "₹ 312.00",
         "numericPrice": 312,
-        "sku": "JBRS3383",
+        "sku": "MKTL3383",
         "available": true
       }
     ]
@@ -33082,7 +33082,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm ballnose uncoated for wood cutting router cutting tool pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 1,199.00",
         "numericPrice": 1199,
-        "sku": "JBRS2521",
+        "sku": "MKTL2521",
         "available": true
       }
     ]
@@ -33165,7 +33165,7 @@ export const PRODUCTS: Product[] = [
         "title": "6 mm ballnose for wood cutting router cutting tool pack of 1 - 6 MM · Pack Of 1",
         "price": "₹ 738.00",
         "numericPrice": 738,
-        "sku": "JBRS2520",
+        "sku": "MKTL2520",
         "available": true
       }
     ]

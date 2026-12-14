@@ -9,15 +9,13 @@ import {
   Menu,
   X,
   Search,
-  Mic,
   User,
   ShoppingBag,
   Phone,
   ChevronDown,
-  Heart,
   ArrowRight,
 } from 'lucide-react';
-import { PRODUCTS, SUB_COLLECTIONS } from '@/lib/jaibros-data';
+import { PRODUCTS, SUB_COLLECTIONS } from '@/lib/catalog-data';
 import { SPRING_DEFAULT, SPRING_MOMENTUM, SPRING_SNAPPY, projectVelocity } from '@/lib/apple-motion';
 import { useCart } from './CartContext';
 import { useAuth } from './AuthContext';
@@ -36,7 +34,6 @@ export default function Header() {
     searchQuery,
     setSearchQuery,
     setSelectedCategory,
-    wishlist,
   } = useCart();
   const { user, openAuthModal, logout } = useAuth();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -162,7 +159,7 @@ export default function Header() {
 
   return (
     <>
-      {/* 1. Bright Yellow Announcement Bar matching jaibros.com (#ffd20a) */}
+      {/* 1. Bright Yellow Announcement Bar (#ffd20a) */}
       <div className="bg-[#ffd20a] text-[#111111] font-heading text-[13px] sm:text-[14.5px] font-bold py-2.5 px-3 sm:px-4 text-center tracking-normal overflow-hidden">
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
@@ -178,7 +175,7 @@ export default function Header() {
         </AnimatePresence>
       </div>
 
-      {/* 2. Sticky Header matching jaibros.com */}
+      {/* 2. Sticky Header */}
       <header ref={searchContainerRef} className="sticky top-0 z-40 glass-chrome shadow-[0_1px_12px_rgba(0,0,0,0.04)]">
         <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 sm:h-[74px] gap-3 sm:gap-6">
@@ -268,7 +265,7 @@ export default function Header() {
               </svg>
             </Link>
 
-            {/* Live Search Bar matching jaibros.com */}
+            {/* Live Search Bar */}
             <div className="hidden sm:flex flex-1 max-w-2xl mx-2 relative">
               <form onSubmit={handleSearchSubmit} className="relative w-full">
                 <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-[18px] h-[18px] text-neutral-500" />
@@ -280,7 +277,7 @@ export default function Header() {
                   placeholder="Search for Carbide Cutters, Endmills, Ballnose..."
                   className="w-full pl-11 pr-12 py-2.5 sm:py-3 bg-[#f4f4f4] hover:bg-neutral-200/70 focus:bg-white border border-neutral-200 rounded-[8px] text-sm font-medium text-neutral-900 placeholder-neutral-500 focus:outline-none focus:border-neutral-900 transition-all"
                 />
-                {searchQuery ? (
+                {searchQuery && (
                   <button
                     type="button"
                     onClick={() => setSearchQuery('')}
@@ -289,41 +286,14 @@ export default function Header() {
                   >
                     <X className="w-[18px] h-[18px]" />
                   </button>
-                ) : (
-                  <button
-                    type="button"
-                    className="absolute right-3.5 top-1/2 -translate-y-1/2 text-neutral-500 hover:text-neutral-800 p-0.5"
-                    title="Voice search"
-                    aria-label="Voice search"
-                  >
-                    <Mic className="w-[18px] h-[18px]" />
-                  </button>
                 )}
               </form>
 
               {searchPopover}
             </div>
 
-            {/* Header Right Actions (Clean Jaibros Outline Icons + Badges) */}
+            {/* Header Right Actions */}
             <div className="flex items-center gap-2 sm:gap-3.5">
-              {/* Wishlist indicator */}
-              <motion.button
-                type="button"
-                whileTap={{ scale: 0.92 }}
-                transition={SPRING_SNAPPY}
-                onClick={() => router.push('/carbide-cutters')}
-                className="hidden md:flex p-2.5 text-neutral-800 hover:text-red-600 hover:bg-black/[0.04] rounded-full transition-colors relative"
-                aria-label="Wishlist"
-                title="Wishlist"
-              >
-                <Heart className="w-[22px] h-[22px] stroke-[1.8]" />
-                {mounted && wishlist.length > 0 && (
-                  <span className="absolute top-1 right-1 bg-[#ffd20a] text-black text-[11px] w-[18px] h-[18px] rounded-full flex items-center justify-center font-bold">
-                    {wishlist.length}
-                  </span>
-                )}
-              </motion.button>
-
               {/* Account button */}
               <div className="relative">
                 {user ? (
@@ -450,11 +420,11 @@ export default function Header() {
           {searchPopover}
         </div>
 
-        {/* 4. Desktop Navigation Bar (Exact match to jaibros.com) */}
+        {/* 4. Desktop Navigation Bar */}
         <nav className="hidden lg:block border-t border-black/[0.06]">
           <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between h-[54px]">
-              {/* Left Navigation Links: Shop v | Deals | Wholesale | Brands v | New Arrivals */}
+              {/* Left Navigation Links: Shop v | Deals | Wholesale | Cutter Series v */}
               <div className="flex items-center gap-8 font-heading text-[15.5px] font-bold text-[#2a2b2a]">
                 <div
                   className="relative py-3 cursor-pointer"
@@ -522,29 +492,6 @@ export default function Header() {
                         >
                           3 Flute DLC (Aluminum)
                         </button>
-                        <div className="pt-1.5 mt-1.5 border-t border-black/[0.06] space-y-1">
-                          <button
-                            type="button"
-                            onClick={() => navigateToCategory('Chamfer Cutter')}
-                            className="w-full text-left block px-3.5 py-2.5 rounded-lg bg-amber-50 text-amber-900 font-bold hover:bg-amber-100 transition-colors text-[13.5px]"
-                          >
-                            Chamfer, DSM &amp; Thread Mills →
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => navigateToCategory('Micro Endmill Ballnose')}
-                            className="w-full text-left block px-3.5 py-2.5 rounded-lg hover:bg-neutral-100 text-neutral-800 font-semibold transition-colors text-[13.5px]"
-                          >
-                            Micro Endmill &amp; Ballnose →
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => navigateToCategory('Long Neck Cutters')}
-                            className="w-full text-left block px-3.5 py-2.5 rounded-lg hover:bg-neutral-100 text-neutral-800 font-semibold transition-colors text-[13.5px]"
-                          >
-                            Long Neck &amp; Corner Radius →
-                          </button>
-                        </div>
                       </motion.div>
                     )}
                   </AnimatePresence>
@@ -617,17 +564,10 @@ export default function Header() {
                     )}
                   </AnimatePresence>
                 </div>
-
-                <Link href="/carbide-cutters" className="hover:text-[#FF580D] transition-colors">
-                  New Arrivals
-                </Link>
               </div>
 
-              {/* Right Navigation Links & Call us pill matching jaibros.com */}
+              {/* Right Navigation Links & Call us pill */}
               <div className="flex items-center gap-7 font-heading text-[15px] font-medium text-[#2a2b2a]">
-                <Link href="/shipping-delivery" className="hover:text-black transition-colors">
-                  Delivery
-                </Link>
                 <Link href="/track-order" className="hover:text-black transition-colors">
                   Track your Order
                 </Link>
@@ -760,6 +700,13 @@ export default function Header() {
 
                   <div className="space-y-2.5 pt-4">
                     <Link
+                      href="/track-order"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                      className="block py-1.5 text-sm text-neutral-600 hover:text-neutral-900"
+                    >
+                      Track your Order
+                    </Link>
+                    <Link
                       href="/about-us"
                       onClick={() => setIsMobileMenuOpen(false)}
                       className="block py-1.5 text-sm text-neutral-600 hover:text-neutral-900"
@@ -772,34 +719,6 @@ export default function Header() {
                       className="block py-1.5 text-sm text-neutral-600 hover:text-neutral-900"
                     >
                       Contact Us
-                    </Link>
-                    <Link
-                      href="/shipping-delivery"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-1.5 text-sm text-neutral-600 hover:text-neutral-900"
-                    >
-                      Shipping &amp; Delivery
-                    </Link>
-                    <Link
-                      href="/track-order"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-1.5 text-sm text-neutral-600 hover:text-neutral-900"
-                    >
-                      Track your Order
-                    </Link>
-                    <Link
-                      href="/refund-policy"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-1.5 text-sm text-neutral-600 hover:text-neutral-900"
-                    >
-                      7-Day Refund Guarantee
-                    </Link>
-                    <Link
-                      href="/gst-input-credit"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-1.5 text-sm text-neutral-600 hover:text-neutral-900"
-                    >
-                      GST Invoice &amp; 18% Input Credit
                     </Link>
                   </div>
 

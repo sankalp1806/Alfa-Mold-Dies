@@ -53,7 +53,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Match jaibros.com DM Sans headings & color (#2a2b2a) */
+/* DM Sans headings & color (#2a2b2a) */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading-family);
   font-weight: 700;
@@ -65,7 +65,7 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading-family);
 }
 
-/* Jaibros-aligned Display, Section, Card & Nav typography helpers */
+/* Display, Section, Card & Nav typography helpers */
 .type-display {
   font-family: var(--font-heading-family);
   font-weight: 700;
@@ -93,7 +93,7 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: 0.02em;
 }
 
-.jb-card-vendor {
+.mk-card-vendor {
   font-family: var(--font-body-family);
   font-size: 13px;
   font-weight: 400;
@@ -101,7 +101,7 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.35;
 }
 
-.jb-card-title {
+.mk-card-title {
   font-family: var(--font-heading-family);
   font-size: 15.5px;
   font-weight: 500;
@@ -109,7 +109,7 @@ h1, h2, h3, h4, h5, h6 {
   color: #2a2b2a;
 }
 
-.jb-card-price {
+.mk-card-price {
   font-family: var(--font-body-family);
   font-size: 17.5px;
   font-weight: 400;
@@ -184,7 +184,7 @@ h1, h2, h3, h4, h5, h6 {
   animation-play-state: paused;
 }
 
-/* Exact Jaibros Slideshow Animations (circleTimer & text-overlay) */
+/* Slideshow Animations (circleTimer & text-overlay) */
 @keyframes circleTimer {
   0% {
     stroke-dashoffset: 22;
@@ -219,8 +219,8 @@ h1, h2, h3, h4, h5, h6 {
   animation: slideTextReveal 0.85s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
 }
 
-/* Exact Jaibros Custom Slider Hover Button */
-.jb-slider-btn {
+/* Custom Slider Hover Button */
+.mk-slider-btn {
   border-radius: 9999px;
   background: #2f2703;
   color: #ffffff;
@@ -230,13 +230,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (min-width: 768px) {
-  .jb-slider-btn {
+  .mk-slider-btn {
     width: 48px;
     height: 48px;
   }
 }
 
-.jb-slider-btn:hover {
+.mk-slider-btn:hover {
   background: #ffd20a;
   color: #111111;
 }
